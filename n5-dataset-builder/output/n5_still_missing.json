@@ -1,0 +1,55 @@
+[
+  {
+    "id": 243,
+    "word": "五",
+    "all_forms": [
+      "五"
+    ],
+    "reading": "ご",
+    "all_readings": [
+      "ご"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "five",
+      "5"
+    ],
+    "all_meanings": [
+      "five",
+      "5"
+    ],
+    "senses": [
+      {
+        "pos": [],
+        "meanings": [
+          "five",
+          "5"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 697,
+    "word": "ラジオカセ",
+    "all_forms": [
+      "ラジオカセ"
+    ],
+    "reading": "ラジオカセ",
+    "all_readings": [
+      "ラジオカセ"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "radio cassette player"
+    ],
+    "all_meanings": [
+      "radio cassette player"
+    ],
+    "senses": [],
+    "sentences": []
+  }
+]

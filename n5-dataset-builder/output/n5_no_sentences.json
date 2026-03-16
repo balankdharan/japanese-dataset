@@ -1,0 +1,286 @@
+[
+  {
+    "id": 166,
+    "word": "片仮名",
+    "all_forms": [
+      "片仮名"
+    ],
+    "reading": "カタカナ",
+    "all_readings": [
+      "かたかな"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "katakana",
+      "angular Japanese syllabary used primarily for loanwords"
+    ],
+    "all_meanings": [
+      "katakana",
+      "angular Japanese syllabary used primarily for loanwords"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "katakana",
+          "angular Japanese syllabary used primarily for loanwords"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 243,
+    "word": "五",
+    "all_forms": [
+      "五"
+    ],
+    "reading": "ご",
+    "all_readings": [
+      "ご"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "five",
+      "5"
+    ],
+    "all_meanings": [
+      "five",
+      "5"
+    ],
+    "senses": [
+      {
+        "pos": [],
+        "meanings": [
+          "five",
+          "5"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 266,
+    "word": "コピーする",
+    "all_forms": [
+      "コピーする"
+    ],
+    "reading": "コピーする",
+    "all_readings": [
+      "コピーする"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "to copy"
+    ],
+    "all_meanings": [
+      "to copy"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 305,
+    "word": "字引",
+    "all_forms": [
+      "字引"
+    ],
+    "reading": "じびき",
+    "all_readings": [
+      "じびき"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "dictionary"
+    ],
+    "all_meanings": [
+      "dictionary"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "dictionary"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 390,
+    "word": "煙草",
+    "all_forms": [
+      "たばこ"
+    ],
+    "reading": "タバコ",
+    "all_readings": [
+      "たばこ"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "tobacco",
+      "cigarette",
+      "cigar"
+    ],
+    "all_meanings": [
+      "tobacco",
+      "cigarette",
+      "cigar",
+      "tobacco plant (Nicotiana tabacum)"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "tobacco",
+          "cigarette",
+          "cigar"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "tobacco plant (Nicotiana tabacum)"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 572,
+    "word": "平仮名",
+    "all_forms": [
+      "平仮名"
+    ],
+    "reading": "ひらがな",
+    "all_readings": [
+      "ひらがな"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "hiragana",
+      "cursive Japanese syllabary used primarily for native Japanese words (esp. function words, inflections, etc.)"
+    ],
+    "all_meanings": [
+      "hiragana",
+      "cursive Japanese syllabary used primarily for native Japanese words (esp. function words, inflections, etc.)"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "hiragana",
+          "cursive Japanese syllabary used primarily for native Japanese words (esp. function words, inflections, etc.)"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 682,
+    "word": "ゆっくりと",
+    "all_forms": [
+      "ゆっくりと"
+    ],
+    "reading": "ゆっくりと",
+    "all_readings": [
+      "ゆっくりと"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "slowly",
+      "at ease"
+    ],
+    "all_meanings": [
+      "slowly",
+      "at ease"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 697,
+    "word": "ラジオカセ",
+    "all_forms": [
+      "ラジオカセ"
+    ],
+    "reading": "ラジオカセ",
+    "all_readings": [
+      "ラジオカセ"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "radio cassette player"
+    ],
+    "all_meanings": [
+      "radio cassette player"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 713,
+    "word": "忘れる",
+    "all_forms": [
+      "忘れる"
+    ],
+    "reading": "わすれる",
+    "all_readings": [
+      "わすれる"
+    ],
+    "level": "N5",
+    "type": "word",
+    "primary_meanings": [
+      "to forget",
+      "to leave carelessly",
+      "to be forgetful of"
+    ],
+    "all_meanings": [
+      "to forget",
+      "to leave carelessly",
+      "to be forgetful of",
+      "to forget about",
+      "to forget (an article)"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "verb (ichidan)"
+        ],
+        "meanings": [
+          "to forget",
+          "to leave carelessly",
+          "to be forgetful of",
+          "to forget about",
+          "to forget (an article)"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  }
+]

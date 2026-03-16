@@ -1,0 +1,13 @@
+# Virtual environment
+n5-dataset-builder/.venv/
+
+# Jupyter checkpoints
+**/.ipynb_checkpoints/
+
+# Large source files
+n5-dataset-builder/sentences.csv
+n5-dataset-builder/JMdict_e_examp
+n5-dataset-builder/jpn.txt
+n5-dataset-builder/jlpt-kanji.json
+n5-dataset-builder/n5.csv
+

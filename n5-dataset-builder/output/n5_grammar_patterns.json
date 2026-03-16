@@ -1,0 +1,887 @@
+[
+  {
+    "id": 94,
+    "word": "～円",
+    "all_forms": [
+      "～円"
+    ],
+    "reading": "～えん",
+    "all_readings": [
+      "～えん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "Yen"
+    ],
+    "all_meanings": [
+      "Yen"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 96,
+    "word": "お～",
+    "all_forms": [
+      "お～"
+    ],
+    "reading": "お～",
+    "all_readings": [
+      "お～"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "honorable ~ (honorific)"
+    ],
+    "all_meanings": [
+      "honorable ~ (honorific)"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 142,
+    "word": "～回",
+    "all_forms": [
+      "～回"
+    ],
+    "reading": "～かい",
+    "all_readings": [
+      "～かい"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for occurrences (~ times)"
+    ],
+    "all_meanings": [
+      "counter for occurrences (~ times)"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 143,
+    "word": "～階",
+    "all_forms": [
+      "～階"
+    ],
+    "reading": "～かい",
+    "all_readings": [
+      "～かい"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for stories (floors) of a building"
+    ],
+    "all_meanings": [
+      "counter for stories (floors) of a building"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 157,
+    "word": "～か月",
+    "all_forms": [
+      "～か月"
+    ],
+    "reading": "～かげつ",
+    "all_readings": [
+      "～かげつ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "(number of) months"
+    ],
+    "all_meanings": [
+      "(number of) months"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 167,
+    "word": "～月",
+    "all_forms": [
+      "～月"
+    ],
+    "reading": "～がつ",
+    "all_readings": [
+      "～がつ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "month of year"
+    ],
+    "all_meanings": [
+      "month of year"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 181,
+    "word": "～がる",
+    "all_forms": [
+      "～がる"
+    ],
+    "reading": "～がる",
+    "all_readings": [
+      "～がる"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "feel"
+    ],
+    "all_meanings": [
+      "feel"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 186,
+    "word": "～側",
+    "all_forms": [
+      "～側"
+    ],
+    "reading": "～がわ",
+    "all_readings": [
+      "～がわ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ side"
+    ],
+    "all_meanings": [
+      "~ side"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 227,
+    "word": "～くらい; ぐらい",
+    "all_forms": [
+      "～くらい; ぐらい"
+    ],
+    "reading": "～くらい; ぐらい",
+    "all_readings": [
+      "～くらい; ぐらい"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "approximate (quantity)"
+    ],
+    "all_meanings": [
+      "approximate (quantity)"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 242,
+    "word": "～個",
+    "all_forms": [
+      "～個"
+    ],
+    "reading": "～こ",
+    "all_readings": [
+      "～こ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for small items (e.g.",
+      "fruits",
+      "cups)"
+    ],
+    "all_meanings": [
+      "counter for small items (e.g.",
+      "fruits",
+      "cups)"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 244,
+    "word": "～語",
+    "all_forms": [
+      "～語"
+    ],
+    "reading": "～ご",
+    "all_readings": [
+      "～ご"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "word",
+      "language"
+    ],
+    "all_meanings": [
+      "word",
+      "language"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 269,
+    "word": "～ころ; ～ごろ",
+    "all_forms": [
+      "～ころ; ～ごろ"
+    ],
+    "reading": "～ころ; ～ごろ",
+    "all_readings": [
+      "～ころ; ～ごろ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "about",
+      "toward",
+      "approximately (time)"
+    ],
+    "all_meanings": [
+      "about",
+      "toward",
+      "approximately (time)"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 275,
+    "word": "～歳",
+    "all_forms": [
+      "～歳"
+    ],
+    "reading": "～さい",
+    "all_readings": [
+      "～さい"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ years old"
+    ],
+    "all_meanings": [
+      "~ years old"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 282,
+    "word": "～冊",
+    "all_forms": [
+      "～冊"
+    ],
+    "reading": "～さつ",
+    "all_readings": [
+      "～さつ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for books"
+    ],
+    "all_meanings": [
+      "counter for books"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 287,
+    "word": "～さん",
+    "all_forms": [
+      "～さん"
+    ],
+    "reading": "～さん",
+    "all_readings": [
+      "～さん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "Mr. ~",
+      "Ms. ~"
+    ],
+    "all_meanings": [
+      "Mr. ~",
+      "Ms. ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 291,
+    "word": "～時",
+    "all_forms": [
+      "～時"
+    ],
+    "reading": "～じ",
+    "all_readings": [
+      "～じ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ o'clock (time)"
+    ],
+    "all_meanings": [
+      "~ o'clock (time)"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 295,
+    "word": "～時間",
+    "all_forms": [
+      "～時間"
+    ],
+    "reading": "～じかん",
+    "all_readings": [
+      "～じかん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ hours"
+    ],
+    "all_meanings": [
+      "~ hours"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 315,
+    "word": "～中",
+    "all_forms": [
+      "～中"
+    ],
+    "reading": "～じゅう",
+    "all_readings": [
+      "～じゅう"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "during",
+      "while"
+    ],
+    "all_meanings": [
+      "during",
+      "while"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 316,
+    "word": "～週間",
+    "all_forms": [
+      "～週間"
+    ],
+    "reading": "～しゅうかん",
+    "all_readings": [
+      "～しゅうかん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ weeks"
+    ],
+    "all_meanings": [
+      "~ weeks"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 326,
+    "word": "～人",
+    "all_forms": [
+      "～人"
+    ],
+    "reading": "～じん",
+    "all_readings": [
+      "～じん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for people"
+    ],
+    "all_meanings": [
+      "counter for people"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 332,
+    "word": "～すぎ",
+    "all_forms": [
+      "～すぎ"
+    ],
+    "reading": "～すぎ",
+    "all_readings": [
+      "～すぎ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "past; to exceed",
+      "~ too much"
+    ],
+    "all_meanings": [
+      "past; to exceed",
+      "~ too much"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 337,
+    "word": "～ずつ",
+    "all_forms": [
+      "～ずつ"
+    ],
+    "reading": "～ずつ",
+    "all_readings": [
+      "～ずつ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "at a time"
+    ],
+    "all_meanings": [
+      "at a time"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 371,
+    "word": "～台",
+    "all_forms": [
+      "～台"
+    ],
+    "reading": "～だい",
+    "all_readings": [
+      "～だい"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for vehicles; machines"
+    ],
+    "all_meanings": [
+      "counter for vehicles; machines"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 380,
+    "word": "～だけ",
+    "all_forms": [
+      "～だけ"
+    ],
+    "reading": "～だけ",
+    "all_readings": [
+      "～だけ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "only ~",
+      "just ~",
+      "as ~"
+    ],
+    "all_meanings": [
+      "only ~",
+      "just ~",
+      "as ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 384,
+    "word": "～たち",
+    "all_forms": [
+      "～たち"
+    ],
+    "reading": "～たち",
+    "all_readings": [
+      "～たち"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "plural suffix"
+    ],
+    "all_meanings": [
+      "plural suffix"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 409,
+    "word": "～中",
+    "all_forms": [
+      "～中"
+    ],
+    "reading": "～ちゅう",
+    "all_readings": [
+      "～ちゅう"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "during",
+      "while ~ing"
+    ],
+    "all_meanings": [
+      "during",
+      "while ~ing"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 443,
+    "word": "～度",
+    "all_forms": [
+      "～度"
+    ],
+    "reading": "～ど",
+    "all_readings": [
+      "～ど"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for occurrences; ~ degree; ~ point"
+    ],
+    "all_meanings": [
+      "counter for occurrences; ~ degree; ~ point"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 454,
+    "word": "～時",
+    "all_forms": [
+      "～時"
+    ],
+    "reading": "～とき",
+    "all_readings": [
+      "～とき"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "at the time of ~"
+    ],
+    "all_meanings": [
+      "at the time of ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 486,
+    "word": "～など",
+    "all_forms": [
+      "～など"
+    ],
+    "reading": "～など",
+    "all_readings": [
+      "～など"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "et cetera"
+    ],
+    "all_meanings": [
+      "et cetera"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 495,
+    "word": "何～",
+    "all_forms": [
+      "何～"
+    ],
+    "reading": "なん～",
+    "all_readings": [
+      "なん～"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "what sort of ~"
+    ],
+    "all_meanings": [
+      "what sort of ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 500,
+    "word": "～日",
+    "all_forms": [
+      "～日"
+    ],
+    "reading": "～にち",
+    "all_readings": [
+      "～にち"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ day of the month",
+      "for ~ days"
+    ],
+    "all_meanings": [
+      "~ day of the month",
+      "for ~ days"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 505,
+    "word": "～人",
+    "all_forms": [
+      "～人"
+    ],
+    "reading": "～にん",
+    "all_readings": [
+      "～にん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for people"
+    ],
+    "all_meanings": [
+      "counter for people"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 511,
+    "word": "～年",
+    "all_forms": [
+      "～年"
+    ],
+    "reading": "～ねん",
+    "all_readings": [
+      "～ねん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ years"
+    ],
+    "all_meanings": [
+      "~ years"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 520,
+    "word": "～杯",
+    "all_forms": [
+      "～杯"
+    ],
+    "reading": "～はい",
+    "all_readings": [
+      "～はい"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for cupfuls"
+    ],
+    "all_meanings": [
+      "counter for cupfuls"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 551,
+    "word": "～番",
+    "all_forms": [
+      "～番"
+    ],
+    "reading": "～ばん",
+    "all_readings": [
+      "～ばん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~st; ~th best"
+    ],
+    "all_meanings": [
+      "~st; ~th best"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 558,
+    "word": "～匹",
+    "all_forms": [
+      "～匹"
+    ],
+    "reading": "～ひき",
+    "all_readings": [
+      "～ひき"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for small animals"
+    ],
+    "all_meanings": [
+      "counter for small animals"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 590,
+    "word": "～分",
+    "all_forms": [
+      "～分"
+    ],
+    "reading": "～ふん",
+    "all_readings": [
+      "～ふん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ minutes"
+    ],
+    "all_meanings": [
+      "~ minutes"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 611,
+    "word": "～本",
+    "all_forms": [
+      "～本"
+    ],
+    "reading": "～ほん",
+    "all_readings": [
+      "～ほん"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for long cylindrical things"
+    ],
+    "all_meanings": [
+      "counter for long cylindrical things"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 614,
+    "word": "～枚",
+    "all_forms": [
+      "～枚"
+    ],
+    "reading": "～まい",
+    "all_readings": [
+      "～まい"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for flat things"
+    ],
+    "all_meanings": [
+      "counter for flat things"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 622,
+    "word": "～前",
+    "all_forms": [
+      "～前"
+    ],
+    "reading": "～まえ",
+    "all_readings": [
+      "～まえ"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "in front of ~"
+    ],
+    "all_meanings": [
+      "in front of ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 666,
+    "word": "～屋",
+    "all_forms": [
+      "～屋"
+    ],
+    "reading": "～や",
+    "all_readings": [
+      "～や"
+    ],
+    "level": "N5",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ shop"
+    ],
+    "all_meanings": [
+      "~ shop"
+    ],
+    "senses": [],
+    "sentences": []
+  }
+]
