@@ -16,7 +16,7 @@
 const fs = require("fs");
 
 const VOCAB_FILE = "./output/n5_raw.json";
-const JMDICT_FILE = "./JMdict_e_examp";
+const JMDICT_FILE = "../JMdict_e_examp";
 const OUT_MATCHED = "./output/n5_with_sentences.json";
 const OUT_EMPTY = "./output/n5_no_sentences.json";
 const OUT_GRAMMAR = "./output/n5_grammar_patterns.json";

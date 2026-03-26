@@ -1,0 +1,650 @@
+[
+  {
+    "id": 2,
+    "word": "～区",
+    "all_forms": [
+      "～区"
+    ],
+    "reading": "～く",
+    "all_readings": [
+      "～く"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ district",
+      "~ ward",
+      "~ borough"
+    ],
+    "all_meanings": [
+      "~ district",
+      "~ ward",
+      "~ borough"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 19,
+    "word": "～月",
+    "all_forms": [
+      "～月"
+    ],
+    "reading": "～つき",
+    "all_readings": [
+      "～つき"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "month"
+    ],
+    "all_meanings": [
+      "month"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 21,
+    "word": "～会",
+    "all_forms": [
+      "～会"
+    ],
+    "reading": "～かい",
+    "all_readings": [
+      "～かい"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ meeting"
+    ],
+    "all_meanings": [
+      "~ meeting"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 43,
+    "word": "～ございます",
+    "all_forms": [
+      "～ございます"
+    ],
+    "reading": "～ございます",
+    "all_readings": [
+      "～ございます"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "to be (polite)",
+      "to exist"
+    ],
+    "all_meanings": [
+      "to be (polite)",
+      "to exist"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 72,
+    "word": "～製",
+    "all_forms": [
+      "～製"
+    ],
+    "reading": "～せい",
+    "all_readings": [
+      "～せい"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "made in ~"
+    ],
+    "all_meanings": [
+      "made in ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 76,
+    "word": "～軒",
+    "all_forms": [
+      "～軒"
+    ],
+    "reading": "～けん",
+    "all_readings": [
+      "～けん"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "counter for houses"
+    ],
+    "all_meanings": [
+      "counter for houses"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 88,
+    "word": "～学部",
+    "all_forms": [
+      "～学部"
+    ],
+    "reading": "～がくぶ",
+    "all_readings": [
+      "～がくぶ"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "department of a university"
+    ],
+    "all_meanings": [
+      "department of a university"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 120,
+    "word": "～式",
+    "all_forms": [
+      "～式"
+    ],
+    "reading": "～しき",
+    "all_readings": [
+      "～しき"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ ceremony; ~ style"
+    ],
+    "all_meanings": [
+      "~ ceremony; ~ style"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 122,
+    "word": "～家",
+    "all_forms": [
+      "～家"
+    ],
+    "reading": "～か",
+    "all_readings": [
+      "～か"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "person who is specialized in ~"
+    ],
+    "all_meanings": [
+      "person who is specialized in ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 152,
+    "word": "いくら～ても",
+    "all_forms": [
+      "いくら～ても"
+    ],
+    "reading": "いくら～ても",
+    "all_readings": [
+      "いくら～ても"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "however much one may ~"
+    ],
+    "all_meanings": [
+      "however much one may ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 188,
+    "word": "～(て) しまう",
+    "all_forms": [
+      "～(て) しまう"
+    ],
+    "reading": "～(て) しまう",
+    "all_readings": [
+      "～(て) しまう"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "to end up ~"
+    ],
+    "all_meanings": [
+      "to end up ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 232,
+    "word": "～員",
+    "all_forms": [
+      "～員"
+    ],
+    "reading": "～いん",
+    "all_readings": [
+      "～いん"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "member of ~"
+    ],
+    "all_meanings": [
+      "member of ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 249,
+    "word": "～ばかり",
+    "all_forms": [
+      "～ばかり"
+    ],
+    "reading": "～ばかり",
+    "all_readings": [
+      "～ばかり"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "just did ~",
+      "only"
+    ],
+    "all_meanings": [
+      "just did ~",
+      "only"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 251,
+    "word": "～だす",
+    "all_forms": [
+      "～だす"
+    ],
+    "reading": "～だす",
+    "all_readings": [
+      "～だす"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "to start doing ~"
+    ],
+    "all_meanings": [
+      "to start doing ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 361,
+    "word": "～ちゃん",
+    "all_forms": [
+      "～ちゃん"
+    ],
+    "reading": "～ちゃん",
+    "all_readings": [
+      "～ちゃん"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "suffix for familiar (female) person"
+    ],
+    "all_meanings": [
+      "suffix for familiar (female) person"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 381,
+    "word": "～続ける",
+    "all_forms": [
+      "～続ける"
+    ],
+    "reading": "～つづける",
+    "all_readings": [
+      "～つづける"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "to continue doing ~"
+    ],
+    "all_meanings": [
+      "to continue doing ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 387,
+    "word": "～やすい",
+    "all_forms": [
+      "～やすい"
+    ],
+    "reading": "～やすい",
+    "all_readings": [
+      "～やすい"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "easy to do ~"
+    ],
+    "all_meanings": [
+      "easy to do ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 419,
+    "word": "～始める",
+    "all_forms": [
+      "～始める"
+    ],
+    "reading": "～はじめる",
+    "all_readings": [
+      "～はじめる"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "to start doing ~"
+    ],
+    "all_meanings": [
+      "to start doing ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 441,
+    "word": "～まま",
+    "all_forms": [
+      "～まま"
+    ],
+    "reading": "～まま",
+    "all_readings": [
+      "～まま"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "as it is"
+    ],
+    "all_meanings": [
+      "as it is"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 444,
+    "word": "～(に) よると",
+    "all_forms": [
+      "～(に) よると"
+    ],
+    "reading": "～(に) よると",
+    "all_readings": [
+      "～(に) よると"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "according to ~"
+    ],
+    "all_meanings": [
+      "according to ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 485,
+    "word": "～おわる",
+    "all_forms": [
+      "～おわる"
+    ],
+    "reading": "～おわる",
+    "all_readings": [
+      "～おわる"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "to finish doing ~"
+    ],
+    "all_meanings": [
+      "to finish doing ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 504,
+    "word": "～様",
+    "all_forms": [
+      "～様"
+    ],
+    "reading": "～さま",
+    "all_readings": [
+      "～さま"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "Mr.",
+      "Mrs.",
+      "Ms."
+    ],
+    "all_meanings": [
+      "Mr.",
+      "Mrs.",
+      "Ms."
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 514,
+    "word": "～代",
+    "all_forms": [
+      "～代"
+    ],
+    "reading": "～だい",
+    "all_readings": [
+      "～だい"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "~ age; period"
+    ],
+    "all_meanings": [
+      "~ age; period"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 528,
+    "word": "～おき",
+    "all_forms": [
+      "～おき"
+    ],
+    "reading": "～おき",
+    "all_readings": [
+      "～おき"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "after every ~"
+    ],
+    "all_meanings": [
+      "after every ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 530,
+    "word": "御～",
+    "all_forms": [
+      "御～"
+    ],
+    "reading": "ご～",
+    "all_readings": [
+      "ご～"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "honorable ~"
+    ],
+    "all_meanings": [
+      "honorable ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 563,
+    "word": "～君",
+    "all_forms": [
+      "～君"
+    ],
+    "reading": "～くん",
+    "all_readings": [
+      "～くん"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "Mr. (junior) ~",
+      "master ~"
+    ],
+    "all_meanings": [
+      "Mr. (junior) ~",
+      "master ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 588,
+    "word": "～(に) ついて",
+    "all_forms": [
+      "～(に) ついて"
+    ],
+    "reading": "～(に) ついて",
+    "all_readings": [
+      "～(に) ついて"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "about",
+      "concerning"
+    ],
+    "all_meanings": [
+      "about",
+      "concerning"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 625,
+    "word": "～町",
+    "all_forms": [
+      "～町"
+    ],
+    "reading": "～ちょう",
+    "all_readings": [
+      "～ちょう"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "the town of ~"
+    ],
+    "all_meanings": [
+      "the town of ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 643,
+    "word": "～にくい",
+    "all_forms": [
+      "～にくい"
+    ],
+    "reading": "～にくい",
+    "all_readings": [
+      "～にくい"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "difficult to do ~"
+    ],
+    "all_meanings": [
+      "difficult to do ~"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 648,
+    "word": "～目",
+    "all_forms": [
+      "～目"
+    ],
+    "reading": "～め",
+    "all_readings": [
+      "～め"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "primary_meanings": [
+      "number ~ sequence",
+      "~nd; ~th"
+    ],
+    "all_meanings": [
+      "number ~ sequence",
+      "~nd; ~th"
+    ],
+    "senses": [],
+    "sentences": []
+  }
+]

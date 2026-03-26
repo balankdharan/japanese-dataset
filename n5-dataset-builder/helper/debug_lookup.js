@@ -1,7 +1,7 @@
 // Quick debug — check what JMdict returns for problematic words
 const fs = require("fs");
 
-const JMDICT_FILE = "./JMdict_e_examp";
+const JMDICT_FILE = "../../JMdict_e_examp";
 
 function decodeEntities(text) {
   return text.replace(/&[^;]+;/g, "").trim();

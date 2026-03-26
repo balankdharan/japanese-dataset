@@ -1,0 +1,669 @@
+id,word,reading,level,type,subtype,primary_meanings,sentence_ja,sentence_en,kanji_frequency_difficulty,kanji_usage_difficulty,kanji_in_n4_list
+1,踏む,ふむ,N4,word,,to step on; to tread on; to trample on,何をするにも順序を踏んでやりなさい。,"No matter what you do, you must follow the correct order.",9,8,false
+2,～区,～く,N4,grammar_pattern,suffix,~ district; ~ ward; ~ borough,,,,,false
+3,すっと,すっと,N4,word,,straight; quickly; directly,カタツムリがすっと角を出した。,The snail shot out its horns.,,,false
+4,盗む,ぬすむ,N4,word,,"to steal; to plagiarize; to steal (a technique, idea, etc.)",何冊かの本が盗まれた。,A number of books were stolen.,9,8,false
+5,大抵,たいてい,N4,word,,mostly; ordinarily; usually,夜はたいていの人が寝る時である。,Night is when most people go to bed.,7,6,false
+6,到頭,とうとう,N4,word,,finally; at last; in the end,とうとう、良い考えが浮かんだ。,At last a good idea struck me.,8,8,false
+7,ガソリン,ガソリン,N4,word,,gasoline; petrol,ガソリンはリットル単位で売られる。,Gasoline is sold by the liter.,,,false
+8,鳴る,なる,N4,word,,to sound; to ring; to resound,電話は繰り返し鳴っていた。,The telephone rang repeatedly.,9,8,false
+9,確り,しっかり,N4,word,,tightly (holding on); firmly; securely,君にはもっとしっかり仕事をしてもらいたい。,I want you to work harder.,7,8,false
+10,生きる,いきる,N4,word,,to live; to exist; to make a living,この本はまだ版権が生きている。,This book is still copyrighted.,2,2,false
+11,苦い,にがい,N4,word,,bitter,私は苦いものが好きだ。,I have a fancy for bitter things.,7,6,false
+12,沸く,わく,N4,word,,to grow hot (e.g. water); to boil; to get excited (at),薬缶のお湯が沸いている。,The kettle is boiling.,9,9,false
+13,意見,いけん,N4,word,,opinion; view; comment,ここではどんどん意見をおっしゃってかまいません。,You can speak out freely here.,4,5,false
+14,矢張り,やはり,N4,word,,as expected; sure enough; just as one thought,彼は頭がよいがやはり嫌いだ。,"He's intelligent, but I still don't like him.",9,8,false
+15,漫画,まんが,N4,word,,cartoon; comic; comic strip,僕の趣味は漫画を読む事です。,My hobby is reading comics.,8,7,false
+16,ステレオ,ステレオ,N4,word,,"stereo (sound); stereo (player, set); stereo",私はあの店で新しいステレオを買った。,I got a new stereo at that store.,,,false
+17,医学,いがく,N4,word,,medicine; medical science,二人の医者が医学の話をしていた。,Two doctors were talking shop.,5,5,false
+18,テキスト,テキスト,N4,word,,text; textbook,このテキストは初心者向きにできている。,This text is aimed at beginners.,,,false
+19,～月,～つき,N4,grammar_pattern,time,month,,,,,false
+20,折る,おる,N4,word,,to break; to fracture; to break off,折ろうとしても指が弱くなりすぎていた。,Her fingers were too weak to fold it.,9,6,false
+21,～会,～かい,N4,grammar_pattern,suffix,~ meeting,,,,,false
+22,窺う,うかがう,N4,word,,to peep (through); to peek; to examine (esp. covertly),彼は発言の機会をうかがった。,He watched for an opportunity to speak.,9,9,false
+23,聞こえる,きこえる,N4,word,,to be heard; to be audible; to reach one's ears,妙な音が聞こえた。,I heard a strange sound.,4,6,false
+24,僕,ぼく,N4,word,,I; me; you,「ぼくだいじょうぶ？」といわれました。「だいじょうぶ」とこたえました。,"I was asked, ""You OK, kid?"". I replied, ""Fine.""",7,9,false
+25,必ず,かならず,N4,word,,always; without exception; necessarily,あの歌は必ずヒットするよ。,That song's bound to be a hit.,7,8,false
+26,壊す,こわす,N4,word,,to break; to destroy; to demolish,その事が彼のすべての夢を壊した。,That destroyed all his dreams.,9,8,false
+27,怒る,おこる,N4,word,,to get angry; to get mad; to lose one's temper,それをそのままにしておきなさい。そうしないと怒られますよ。,"Leave it as it is, or you will be scolded.",9,8,false
+28,床屋,とこや,N4,word,,barbershop; barber shop; barber,おや、床屋へ行ってきたのだね。,"Oh, you've been to the barbershop.",8,6,false
+29,オートバイ,オートバイ,N4,word,,motorcycle; motorbike,オートバイに乗るのは楽しい。,It's fun to ride a motorcycle.,,,false
+30,運動,うんどう,N4,word,,exercise; physical training; workout,その運動をして若返った。,The exercise took years off me.,7,5,true
+31,止む,やむ,N4,word,,to cease; to stop; to be over,雨がやみさえすればいいのになあ。,If only it would stop raining!,7,6,true
+32,若し,もし,N4,word,,if; in case; supposing,彼を批判する人は、もしあってもごくわずかさ。,"Few, if any, will criticize him.",7,6,false
+33,表,おもて,N4,word,,"surface; face (i.e. the visible side of an object); front (of a building, etc.)",この紙はどちらが表だか見分けがつかない。,I cannot tell which is the right side of this paper.,4,5,false
+34,大学生,だいがくせい,N4,word,,university student; college student,私の兄は大学生です。,My brother is a college student.,4,4,false
+35,運転手,うんてんしゅ,N4,word,,driver; chauffeur,運転手はベルトを締めるべきだ。,Drivers should wear seat belts.,7,6,true
+36,予習,よしゅう,N4,word,,preparation for a lesson,トムは明日の授業の予習をしているらしい。,Tom seems to be preparing for tomorrow's lessons.,9,7,false
+37,心配,しんぱい,N4,word,,worry; concern; anxiety,心配してくれる人がいて幸せだ。,I'm so lucky to have someone who cares.,7,6,false
+38,別,べつ,N4,word,,distinction; difference; discrimination,また別のときにチェスをしましょう。,Let's play chess another time.,7,5,true
+39,非常に,ひじょうに,N4,word,,very; extremely; exceedingly,その頃、私は非常に貧乏だった。,I was very poor in those days.,9,6,false
+40,お宅,おたく,N4,word,,your house; your home; your family,お宅の暖房はどのようにしていますか。,How do you heat the house?,9,8,false
+41,柔らかい,やわらかい,N4,word,,soft; tender; supple,風が柔らかく木立に触れた。,The wind gently kissed the trees.,9,8,false
+42,拾う,ひろう,N4,word,,to pick up; to gather; to find (and pick up; something someone has dropped),床からペンを拾って下さい。,Please pick up the pen from the floor.,9,9,false
+43,～ございます,～ございます,N4,grammar_pattern,suffix,to be (polite); to exist,,,,,false
+44,気,き,N4,word,,spirit; mind; heart,彼は気が多いやつだ。,He's interested in many things.,2,3,false
+45,比べる,くらべる,N4,word,,to compare; to make a comparison (between); to compete (on),周りの人達と比べると彼は本当に幸せそうだった。,He looked quite happy in contrast with those around him.,9,6,false
+46,殆ど,ほとんど,N4,word,,almost; nearly; mostly,夕食の準備はほとんどできています。,The dinner is almost ready.,9,9,false
+47,積もり,つもり,N4,word,,intention; plan; purpose,私は来年留学するつもりです。,I intend to study abroad next year.,9,6,false
+48,郊外,こうがい,N4,word,,suburb; residential area on the outskirt of a city; commuter belt,私は東京の郊外に住んでいる。,I live on the outskirts of Tokyo.,8,7,false
+49,駄目,だめ,N4,word,,no good; not serving its purpose; useless,もうだめだ。,It's all over.,7,6,false
+50,売り場,うりば,N4,word,,selling area; counter; section,衛生用品売り場はどこですか。,Where is the sanitary section?,5,6,true
+51,正月,しょうがつ,N4,word,,New Year (esp. first three days); first month of the year; January,正月はすぐそこまで来ている。,New Year's Day is close at hand.,4,6,false
+52,規則,きそく,N4,word,,rule; regulation,この規則はあなたにも当てはまる。,"This rule applies to you, too.",10,7,false
+53,うん,うん,N4,word,,yes; yeah; uh huh,う〜む、相貌から判断するに上海からか。,"Hrmmm, to judge from their looks they might be from Shanghai.",,,false
+54,発音,はつおん,N4,word,,pronunciation; production of sound,あなたのお名前はどのように発音するのですか。,How do you pronounce your name?,7,6,true
+55,焼く,やく,N4,word,,to burn; to roast; to broil,２枚ずつやいてください。,I'd like two prints of each.,9,6,false
+56,屋上,おくじょう,N4,word,,rooftop,デパートの屋上にアドバルーンが上がっている。,There is an advertising balloon flying above the department store.,4,5,false
+57,失礼,しつれい,N4,word,,discourtesy; impoliteness; excuse me,それではそろそろ失礼します。,"Well, I must be going.",9,7,false
+58,塵,ゴミ,N4,word,,rubbish; trash; garbage,彼女は玄関のごみをはいた。,She swept the dirt from the porch.,9,9,false
+59,阿弗利加,アフリカ,N4,word,,Africa,私はいつの日かアフリカに行きたい。,I want to go to Africa someday.,10,9,false
+60,点,てん,N4,word,,dot; spot; point,我々のチームが２点リードしている。,Our team is two points ahead.,7,5,false
+61,一生懸命,いっしょうけんめい,N4,word,,very hard; with utmost effort; as hard as one can,もっと一生懸命勉強すべきだったのに。,You should have worked harder.,7,6,false
+62,今度,こんど,N4,word,,this time; now; next time,今度の土曜日、テニスをしませんか。,How about playing tennis next Saturday?,5,6,false
+63,機会,きかい,N4,word,,chance; opportunity; occasion,またの機会にしましょう。,Let's make it some other time.,4,4,false
+64,建てる,たてる,N4,word,,to build; to construct,この寺院は７８０年に建てられた。,This temple dates back to 780.,7,6,true
+65,複雑,ふくざつ,N4,word,,complex; complicated; intricate,あれはとても複雑な機械だ。,That is a very complex machine.,10,7,false
+66,彼,あれ,N4,word,,that; that thing; that person,あれがこの町の大通りだ。,That is the main street of this city.,4,8,false
+67,居らっしゃる,いらっしゃる,N4,word,,to come; to go; to be (somewhere),お母さんはいらっしゃいますか。,Is your mother at home?,7,6,false
+68,布団,ふとん,N4,word,,futon; Japanese bedding consisting of a mattress and a duvet; round cushion used for Zen meditation (traditionally made of woven bulrush leaves),朝になると布団を片づけます。,"In the morning, we put away our futons.",9,7,false
+69,大事,だいじ,N4,word,,important; serious; crucial,彼は私たちにとって大事な人だ。,He is precious to us.,3,3,false
+70,贈り物,おくりもの,N4,word,,present; gift,ジェニーは贈り物をありがとうと言った。,Jenny thanked me for the gift.,7,6,false
+71,泥棒,どろぼう,N4,word,,thief; burglar; robber,そこの乞食が泥棒である事がわかった。,The beggar turned out to be a thief.,10,9,false
+72,～製,～せい,N4,grammar_pattern,suffix,made in ~,,,,,false
+73,注意,ちゅうい,N4,word,,attention; notice; heed,彼に遅れないように注意した。,I cautioned him against being late.,7,6,true
+74,台風,たいふう,N4,word,,typhoon; hurricane,台風が勢いを増した。,The typhoon gathered strength.,8,6,true
+75,日,ひ,N4,word,,day; days; sun,会議の日を決めなさい。,Fix a date for the meeting.,2,3,false
+76,～軒,～けん,N4,grammar_pattern,suffix,counter for houses,,,,,false
+77,そう,そう,N4,word,,appearing that; seeming that; looking like,まもなく雨が降りそうだ。,It is going to rain soon.,,,false
+78,通る,とおる,N4,word,,to go by; to go past; to go along,弾がヘルメットを通った。,A bullet pierced the helmet.,4,3,true
+79,過ぎる,すぎる,N4,word,,to pass through; to pass by; to go beyond,このスープは、しょっぱ過ぎて飲めないよ。,This soup is too salty to eat.,7,5,false
+80,レポート,レポート,N4,word,,report; paper; reportage,いつレポートを提出するのですか。,When do we hand in the report?,,,false
+81,葉,は,N4,word,,leaf; blade (of grass); (pine) needle,こちらには大きなハスの葉があります。,We have very big lotus leaves.,7,5,false
+82,必要,ひつよう,N4,word,,necessary; needed; essential,歯医者に行く必要はないですよ。,You don't need to go to the dentist's.,7,8,false
+83,課長,かちょう,N4,word,,section manager; section chief,私は課長に任命された。,I was appointed to section chief.,7,6,false
+84,地震,じしん,N4,word,,earthquake,地震がその地域を襲った。,The earthquake shook the area.,7,6,false
+85,すると,すると,N4,word,,(and) then; and; thereupon,スージーは真夜中までおきていた。すると奇妙な物音が聞こえた。,"Susie sat up until midnight, when she heard a strange noise.",,,false
+86,止める,とめる,N4,word,,to stop; to turn off; to park,ここに車を停めるのは違法です。,It's illegal to park your car here.,7,6,true
+87,硝子,ガラス,N4,word,,glass; pane,テーブルの上にガラスのコップがある。,There is a glass on the table.,7,6,false
+88,～学部,～がくぶ,N4,grammar_pattern,suffix,department of a university,,,,,false
+89,厳しい,きびしい,N4,word,,severe; strict; rigid,彼は厳しい批判にさらされた。,He was subjected to severe criticism.,9,8,false
+90,エスカレーター,エスカレーター,N4,word,,escalator,上りのエスカレーターはどこですか？,Where's the up-escalator?,,,false
+91,人口,じんこう,N4,word,,population; common talk,紀元２０２０年までには、この市の人口は倍増しているだろう。,"By the year 2020, the population of our city will have doubled.",4,4,false
+92,月,つき,N4,word,,Moon; month; moonlight,彼は月に３０万円稼ぐ。,"He earns 300,000 yen a month.",2,5,false
+93,絹,きぬ,N4,word,,silk,この美しいドレスは絹で出来ている。,This beautiful dress is made of silk.,9,8,false
+94,些とも,ちっとも,N4,word,,(not) at all; (not) a bit; (not) in the least,最近エリザベスにちっともあってない。,I have not seen anything of Elizabeth lately.,9,9,false
+95,深い,ふかい,N4,word,,deep; profound; dense,湖の深さはどのくらいですか。,What is the depth of the lake?,7,6,false
+96,壊れる,こわれる,N4,word,,to be broken; to break; to fall apart,このイヤホンは壊れています。,These earphones don't work.,9,8,false
+97,揺れる,ゆれる,N4,word,,to shake; to sway; to rock,大地が揺れるのが感じられた。,The earth was felt to tremble.,9,8,false
+98,落ちる,おちる,N4,word,,to fall; to drop; to come down,サーバーが落ちていた。,The server was down.,7,5,false
+99,出来るだけ,できるだけ,N4,word,,as much as one can; as much as possible; if at all possible,できるだけ多くの本を読みなさい。,Read as many books as you can.,4,5,false
+100,悲しい,かなしい,N4,word,,sad; miserable; unhappy,そんな悲しい目で見ないで。,Don't give me such a sad look.,9,8,false
+101,中学校,ちゅうがっこう,N4,word,,junior high school; middle school; lower secondary school,この歌を聞くと私の中学校時代を思い出します。,This song reminds me of my junior high school days.,6,6,false
+102,瓦斯,ガス,N4,word,,gas (as a fuel); gas (state of matter); poison gas,もうガスは消した？,Have you turned off the gas yet?,10,10,false
+103,祈る,いのる,N4,word,,to pray; to say a prayer; to say grace,早くよくなられるように祈っています。,I hope you'll get well soon.,9,9,false
+104,盛ん,さかん,N4,word,,prosperous; flourishing; thriving,彼はまだ元気盛んだ。,He is still full of energy.,9,6,false
+105,アルバイト,アルバイト,N4,word,,part-time job; side job; part-time worker,あなたはアルバイトをしているの。,Do you have a part-time job?,,,false
+106,起こす,おこす,N4,word,,to raise; to raise up; to set up,これが彼にかんしゃくを起こさせた。,This flung him into a passion.,7,6,true
+107,致す,いたす,N4,word,,to do,お取り寄せいたしましょうか。,Would you like me to order it?,9,8,false
+108,噛む,かむ,N4,word,,to bite; to chew; to gnaw,噛むと痛いですか。,Does it hurt when you chew?,9,9,false
+109,赤ちゃん,あかちゃん,N4,word,,baby; infant,その赤ちゃんは歯が生えはじめている。,The baby is cutting his teeth.,7,5,true
+110,浅い,あさい,N4,word,,shallow; superficial; slight (wound),この川はあそこで浅くなっている。,This river becomes shallow at that point.,9,8,false
+111,嘘,うそ,N4,word,,lie; fib; falsehood,えっ嘘でしょ。,"Oh my God, I can't believe this.",9,9,false
+112,小説,しょうせつ,N4,word,,novel; story; (work of) fiction,トムは小説を読んでいる。,Tom is reading a novel.,4,6,false
+113,親,おや,N4,word,,parent; parents; mother and father,アナは、親が知らないうちに結婚した。,Anna married without the knowledge of her parents.,4,6,true
+114,其れに,それに,N4,word,,besides; in addition; also,それに、みんなに仲間もできるしね。,"And, we get each other's company to boot.",9,9,false
+115,西洋,せいよう,N4,word,,the West; the Occident; Western countries,それらは西洋の風呂よりずっといいです。,They are much better than Western baths.,9,7,false
+116,思う,おもう,N4,word,,to think; to consider; to believe,晴れだと思うよ。,I think it will be sunny.,2,6,true
+117,パート (タイム),パート (タイム),N4,word,,part time (esp. female part time employees),友達はパートをしています,My friend works part-time,,,false
+118,時代,じだい,N4,word,,period; epoch; era,今や時代との競争になった。,It was now a race against time.,3,5,false
+119,申し上げる,もうしあげる,N4,word,,to say; to tell; to state,お礼の申し上げようもありません。,I can never thank you enough.,5,6,false
+120,～式,～しき,N4,grammar_pattern,suffix,~ ceremony; ~ style,,,,,false
+121,出席,しゅっせき,N4,word,,attendance; presence; appearance,委員は全員出席している。,The committee are all present.,7,6,false
+122,～家,～か,N4,grammar_pattern,suffix,person who is specialized in ~,,,,,false
+123,迎える,むかえる,N4,word,,to go out to meet; to receive; to welcome,よいお年をお迎えください。,I wish you a Happy New Year.,9,8,false
+124,触る,さわる,N4,word,,to touch; to feel; to handle,触らぬ神に祟りなし。,Let sleeping dogs lie.,9,8,false
+125,建て,だて,N4,word,,"indicates storeys, structures, or materials used in a building; indicates denomination",なんだてめえ。,What's up with you?,7,6,true
+126,社長,しゃちょう,N4,word,,company president; manager; director,この会社の社長は誰ですか。,Who is the boss of this company?,4,5,false
+127,動物園,どうぶつえん,N4,word,,zoo; zoological gardens,コンドルは動物園では決して育たない。,Condors have never bred in zoos.,7,6,false
+128,捕まえる,つかまえる,N4,word,,to catch; to capture; to arrest,ここでタクシーをつかまえられますか。,Can I catch a taxi here?,9,8,false
+129,季節,きせつ,N4,word,,season; time of year,この季節は卵が安い。,Eggs are cheap this season.,10,8,false
+130,寄る,よる,N4,word,,to approach; to draw near; to come near,ちょっと寄って行きませんか。,Won't you come in for a moment?,7,6,false
+131,決まる,きまる,N4,word,,to be decided; to be settled; to be fixed,いつ始めるのかはまだ決まっていない。,It is still undecided when we will begin.,4,6,false
+132,開く,ひらく,N4,word,,to open; to undo; to unseal,庭のバラの木のつぼみが少しずつ開き始める。,"Little by little, the buds on the rosebush in my garden begin to open.",4,5,true
+133,逃げる,にげる,N4,word,,to run away; to flee; to get away (e.g. from danger),現実から逃げることはできない。,You can't escape from reality.,9,8,false
+134,だから,だから,N4,word,,so; therefore; accordingly,１日中テニスをしていたのだから。,He was playing tennis all day.,,,false
+135,残念,ざんねん,N4,word,,regrettable; unfortunate; disappointing,お伺いできないのが残念です。,I regret to say I can't come.,8,7,false
+136,畳,たたみ,N4,word,,tatami mat; Japanese straw floor coverings,彼は畳の上に大の字になった。,He lay on the mat at full length.,9,8,false
+137,丁寧,ていねい,N4,word,,polite; courteous; civil,漢字を書くときは点やはらいに気をつけて、なるべく早くていねいに書きましょう。,"When drawing kanji be careful of dots and sweeps, write as carefully and quickly as possible.",10,9,false
+138,地理,ちり,N4,word,,geography,私は地理より歴史が好きだ。,I prefer history to geography.,4,4,true
+139,先,さっき,N4,word,,a short while ago; a moment ago; just now,いいからさっき盗ったモノを、カバンの中から出しなさい。,"Never mind that, just take out what you've just nicked from your bag.",4,5,false
+140,怖い,こわい,N4,word,,scary; frightening; eerie,彼は君がヘビが恐いのかしらと思っている。,He wonders if you are afraid of snakes.,9,8,false
+141,包む,つつむ,N4,word,,to wrap up; to pack; to bundle,島は濃い霧に包まれていた。,The island was enveloped in a thick fog.,9,8,false
+142,成るべく,なるべく,N4,word,,as (much) as possible; as (much) as one can; wherever practicable,なるべく安いほうがいいです。,I would like the least expensive one.,4,5,false
+143,無理,むり,N4,word,,unreasonable; unnatural; unjustifiable,それは無理な注文だ。,Your demands are unreasonable.,5,4,true
+144,サンドイッチ,サンドイッチ,N4,word,,sandwich,サンドイッチだったらどれくらいかかりますか。,How long would a sandwich take?,,,false
+145,会議室,かいぎしつ,N4,word,,conference room; council room,会議室は現在使用中です。,The meeting room is in use now.,7,7,false
+146,品物,しなもの,N4,word,,article; item; thing,これらの品物は非売品です。,These articles are not for sale.,5,4,true
+147,人形,にんぎょう,N4,word,,doll; puppet; marionette,メアリーは私にアメリカの人形をくれた。,Mary gave me an American doll.,5,4,false
+148,利用,りよう,N4,word,,use; utilization; utilisation,休暇をできるだけ上手く利用しなさい。,Make the most of your vacation.,7,5,false
+149,飾る,かざる,N4,word,,to decorate; to ornament; to adorn,彼の絵が壁に飾られていた。,His pictures were hung on the wall.,9,8,false
+150,止める,とめる,N4,word,,to stop; to turn off; to park,ここに車を停めるのは違法です。,It's illegal to park your car here.,7,6,true
+151,恥ずかしい,はずかしい,N4,word,,embarrassing; embarrassed; ashamed,彼らははずかしくてうなだれた。,They hung their heads in shame.,9,8,false
+152,いくら～ても,いくら～ても,N4,grammar_pattern,suffix,however much one may ~,,,,,false
+153,用事,ようじ,N4,word,,business; things to do; engagement,私は街に用事がある。,I have an errand to do in town.,4,4,true
+154,ビル,ビル,N4,word,,multi-floor building; multi-storey building,私の事務所はあのグレーの６階建てのビルの４階だ。,My office is on the fourth floor of that gray six-story building.,,,false
+155,けんかする,けんかする,N4,word,,quarrel,けんか売ってんの？,Are you trying to pick a fight?,,,false
+156,頑張る,がんばる,N4,word,,to persevere; to persist; to keep at it,いや、頑張ればできるよ。,"Yes, he can, if he tries hard.",9,9,false
+157,投げる,なげる,N4,word,,to throw; to hurl; to fling,その子は犬に石を投げた。,That child threw a stone at the dog.,7,6,false
+158,故障,こしょう,N4,word,,fault; trouble; breakdown,車が故障したので遅れました。,I was late because my car broke down.,10,8,false
+159,力,ちから,N4,word,,force; strength; might,あなたは私の２倍の力がある。,You are twice as strong as I.,4,3,true
+160,受ける,うける,N4,word,,to receive; to get; to catch (e.g. a ball),冗談が受けたよ。,My joke went over very well.,4,6,false
+161,気分,きぶん,N4,word,,feeling; mood,とても気分がリフレッシュされる。,I feel like a brand new person.,3,4,false
+162,間違える,まちがえる,N4,word,,to make a mistake (in); to commit an error; to get wrong,彼は答えを三つ間違えた。,He gave three wrong answers.,5,6,false
+163,そんな,そんな,N4,word,,such; that sort of; that kind of,そんなことを言う人は嫌いだ。,I don't like those who say so.,,,false
+164,星,ほし,N4,word,,star (usu. excluding the Sun); planet (usu. excluding Earth); heavenly body,ドアには大きな金色の星がついていました。,There was a big gold star on the door.,9,6,false
+165,場合,ばあい,N4,word,,case; occasion; situation,この規則はどんな場合にでも当てはまる。,This rule applies to any case.,3,4,false
+166,漸と,やっと,N4,word,,at last; finally; barely,娘はやっと１５歳です。,My daughter is barely fifteen.,9,9,false
+167,足りる,たりる,N4,word,,to be sufficient; to be enough; to be worth doing,これだけの量の食料で一週間のキャンプに足りるでしょうか。,Will this much food do for a week's camping?,7,5,true
+168,行う,おこなう,N4,word,,to perform; to do; to conduct oneself,自分の責任において何でも行いなさい。,Do everything at your own risk.,2,2,false
+169,葡萄,ぶどう,N4,word,,grape; grapevine,このワインは葡萄から作られています。,This wine is made from grapes.,10,10,false
+170,無くなる,なくなる,N4,word,,to be lost (e.g. luggage); to be missing; to be used up,あなたの青いペンがなくなってしまいました。,I misplaced your blue pen.,4,3,true
+171,準備,じゅんび,N4,word,,preparation; arrangements; getting ready,準備ができるまでちょっと待ってくれ。,Hang on a bit until I'm ready.,9,7,false
+172,世界,せかい,N4,word,,the world; society; the universe,愛の力は世界を動かす。,Love makes the world go round.,5,6,true
+173,住所,じゅうしょ,N4,word,,"address (of a home, business, etc.); residence; domicile",あなたの名前と住所を記入しなさい。,Fill in your name and address.,7,6,false
+174,再来月,さらいげつ,N4,word,,month after next,再来月は１２月だ。,The month after next is December.,6,7,false
+175,林,はやし,N4,word,,wood; woods; forest,林に竹が目立つ。,Bamboo stands out in the woods.,9,6,false
+176,倍,ばい,N4,word,,double; twice (as much); times (as much),彼は私の倍食べた。,He ate twice as much as I did.,9,8,false
+177,痩せる,やせる,N4,word,,to become thin; to lose weight; to slim,若い頃は痩せてたんだよ。,I used to be thin when I was young.,9,9,false
+178,線,せん,N4,word,,line; stripe; stria,この線の終点はどこですか。,Where is the end of this line?,7,5,false
+179,戦争,せんそう,N4,word,,war; fighting; fierce competition,その国は戦争で荒廃してしまった。,The country was wasted by war.,7,6,false
+180,決める,きめる,N4,word,,to decide; to choose; to determine,そこに行くことに決めた。,I made up my mind to go there.,4,6,false
+181,調べる,しらべる,N4,word,,to examine; to look up; to investigate,ココの知能指数を調べるのは容易ではない。,Testing Koko's IQ is not easy.,7,5,false
+182,寝坊,ねぼう,N4,word,,sleeping in late; oversleeping; late riser,彼はときどき寝坊する。,He sometimes sleeps in.,10,8,false
+183,パパ,パパ,N4,word,,dad; daddy; papa,ママもパパもひどくいらだっているの。,Mummy and Daddy are very nervous.,,,false
+184,光る,ひかる,N4,word,,to shine; to glitter; to be bright,上部前方で何かが光っている。,Something is flashing up ahead.,7,5,false
+185,夫,おっと,N4,word,,husband,妻は夫より長生きするものだ。,Wives usually outlive husbands.,7,6,false
+186,雲,くも,N4,word,,cloud,雲がだんだん黒くなっています。,The clouds are getting darker.,9,6,false
+187,坂,さか,N4,word,,slope; incline; hill,坂を下りるときに彼女のおんぼろ自転車はキーキー音を立てた。,Her old bike squeaked as she rode down the hill.,9,9,false
+188,～(て) しまう,～(て) しまう,N4,grammar_pattern,suffix,to end up ~,,,,,false
+189,飛行場,ひこうじょう,N4,word,,airfield; airport; aerodrome,その島の飛行場は、今では草がぼうぼうだ。,The airfield on the island is now covered with weeds.,6,6,false
+190,柔道,じゅうどう,N4,word,,judo,柔道では力より技のほうが大切である。,"In judo, technique is more important than strength.",8,6,false
+191,決して,けっして,N4,word,,(not) ever; (not) by any means; (not) in the least,アンディはけっしてデートにおくれたことはない。,Andy is never late for a date.,4,6,false
+192,事務所,じむしょ,N4,word,,office,私のおじはこの事務所で働いている。,My uncle works in this office.,6,6,false
+193,連絡,れんらく,N4,word,,contacting; (making) contact; getting in touch,ここに来た時は、必ず連絡してね。,Please get in touch with me when you are here.,8,7,false
+194,小学校,しょうがっこう,N4,word,,primary school; elementary school; grade school,あなたは小学校に通っているの？,Do you go to an elementary school?,6,6,false
+195,客,きゃく,N4,word,,guest; visitor; customer,夕食にお客を招いていますか。,Do you have guests for dinner?,7,6,false
+196,昔,むかし,N4,word,,the old days; the past; former times,ここは昔、畑だった。,This place used to be a field.,9,9,false
+197,美しい,うつくしい,N4,word,,beautiful; pretty; lovely,あなたは美しい蝶々です。,You are a beautiful butterfly.,4,6,false
+198,捨てる,すてる,N4,word,,to throw away; to cast away; to dump,私はあなたの皮肉な言葉は聞き捨てにはできません。,I resent your cynical remarks.,9,8,false
+199,為さる,なさる,N4,word,,to do,ステーキの焼き方はどうなさいますか。,How would you like your steak?,9,6,false
+200,事,こと,N4,word,,thing; matter; incident,「Ｕ．Ｆ．Ｏとは何を表しているの」「未確認飛行物体のことだと思う」,"""What does U.F.O. stand for?"" ""It means Unidentified Flying Object, I guess.""",2,3,true
+201,どんどん,どんどん,N4,word,,drumming (noise); beating; pounding,だれかがドアをどんどんたたいている。,Someone is battering at the door.,,,false
+202,試合,しあい,N4,word,,match; game; bout,その試合は何時に始まりますか。,What time does the game start?,7,5,false
+203,適当,てきとう,N4,word,,suitable; proper; appropriate,ＩＮＦ社の誰か最も適当な人を教えてください。,"Can you please let me know the most suitable person in INF Co., Ltd?",8,6,false
+204,素晴らしい,すばらしい,N4,word,,wonderful; splendid; magnificent,その日は実にすばらしい日だった。,It was a really beautiful day.,9,7,false
+205,美術館,びじゅつかん,N4,word,,art museum; art gallery,このバスは美術館まで行きますか。,Does this bus go to the museum?,9,8,false
+206,文法,ぶんぽう,N4,word,,grammar,文法屋に聞きたいんですが、「be+分詞」はV Cなどのように考えることはできないんですか？,"I'd like to ask a grammarian, isn't it possible to think of 'be + participle' like you do V C and such?",5,3,false
+207,終わり,おわり,N4,word,,end; ending; close,それは授業の終わりだった。,That was the end of the class.,7,6,true
+208,壁,かべ,N4,word,,wall; partition; barrier,男はビンを壁に叩きつけた。,The man dashed the bottle against the wall.,9,8,false
+209,一度,いちど,N4,word,,once; one time; on one occasion,赤道における経度1度当たりの長さ。,Distance per degree of longitude at equator.,4,4,false
+210,お礼,おれい,N4,word,,thanks; gratitude; manners,息子に成り代わってお礼を申し上げます。,I thank you on behalf of my son.,9,6,false
+211,親切,しんせつ,N4,word,,kind; gentle; considerate,あなたの家族はきっと親切でしょう。,Your family must be very nice.,5,6,true
+212,知らせる,しらせる,N4,word,,to notify; to advise; to inform,彼女はそれをどのようにして知らせたのですか。,How did she tell them?,4,5,true
+213,歯医者,はいしゃ,N4,word,,dentist,今日歯医者へ行きました。,Today I went to the dentist's.,8,7,false
+214,熱心,ねっしん,N4,word,,zealous; enthusiastic; ardent,この本は彼の熱心な研究の成果である。,This book is a result of his enthusiastic research.,8,6,false
+215,始める,はじめる,N4,word,,to start; to begin; to commence,いつゴルフを始めたのですか。,When did you begin playing golf?,7,8,true
+216,貰う,もらう,N4,word,,to receive; to take; to accept,それじゃ、僕はチキンをもらいましょう。,"Well then, I'll have chicken.",9,9,false
+217,泣く,なく,N4,word,,to cry; to shed tears; to weep,ビルは何時間も泣き続けた。,Bill kept on crying for hours.,9,8,false
+218,治る,なおる,N4,word,,to get better; to get well; to recover (from an illness),２週間もすれば自然に治ります。,It will go away by itself in two weeks.,4,6,false
+219,熱,ねつ,N4,word,,heat; fever; temperature,１０２゜Ｆの熱があります。,I have a fever of 102 degrees.,9,6,false
+220,お祭り,おまつり,N4,word,,festival; feast; carnival,そのお祭りを見たいのですが。,I'd like to see the festival.,9,6,false
+221,水道,すいどう,N4,word,,water supply; water service; waterworks,昨日水道を止められた。,The water was cut off yesterday.,5,4,false
+222,匂い,におい,N4,word,,smell; scent; odour,あの花はにおいが強いな。,That flower has a powerful smell.,9,9,false
+223,ベル,ベル,N4,word,,bell,火事の時はベルを鳴らせよ。,"In case of fire, ring the bell.",,,false
+224,赤ん坊,あかんぼう,N4,word,,baby; infant,うちの赤ん坊は口をきくようになってきました。,Our baby is learning to speak.,9,7,false
+225,可笑しい,おかしい,N4,word,,funny; amusing; comical,君のジョークは何度聞いてもおかしい。,Your joke is funny no matter how many times I hear it.,8,7,false
+226,事故,じこ,N4,word,,accident; incident; trouble,その事故について彼に質問した。,I asked him about the accident.,7,6,false
+227,変,へん,N4,word,,strange; odd; peculiar,そのオレンジは後味が変だった。,The orange left a strange taste in my mouth.,4,5,false
+228,辞典,じてん,N4,word,,dictionary; lexicon,私はいつも辞典を３冊手元に置いています。,I always keep three dictionaries at hand.,10,8,false
+229,残る,のこる,N4,word,,to remain; to be left,もう３ページ残っている。,I have three more pages to go.,7,6,false
+230,立てる,たてる,N4,word,,to stand up; to put up; to set up,バースデーケーキにろうそくを立ててください。,Please put some candles on the birthday cake.,2,3,true
+231,呉れる,くれる,N4,word,,to give; to let (one) have; to give,友達がはがきをくれるように私に頼んだ。,A friend of mine asked me to send her a postcard.,9,9,false
+232,～員,～いん,N4,grammar_pattern,suffix,member of ~,,,,,false
+233,原因,げんいん,N4,word,,cause; origin; source,それで事故の原因が分かった。,That accounts for the accident.,8,7,false
+234,驚く,おどろく,N4,word,,to be surprised; to be taken aback; to be amazed,町の人々は地震に大変驚いた。,The townsfolk were frightened by the earthquake.,9,9,false
+235,頂く,いただく,N4,word,,to receive; to get; to accept,「もっとコーヒーはいかがですか」「もう結構です。十分頂きました」,"""Will you have some more coffee?"" ""No, thanks. I've had enough.""",9,8,false
+236,祖母,そぼ,N4,word,,grandmother,私は祖母が大好きです。,I love my grandmother very much.,9,8,false
+237,場所,ばしょ,N4,word,,place; location; spot,このソファーは場所を取りすぎる。,This sofa takes too much room.,4,5,false
+238,答え,こたえ,N4,word,,answer; reply; response,彼女の答えは間違っていた。,Her answer was incorrect.,7,8,true
+239,勿論,もちろん,N4,word,,of course; certainly; naturally,「ご一緒してもいいですか」「もちろんです」,"""May I go with you?"" ""Of course.""",9,8,false
+240,漬ける,つける,N4,word,,to soak (in); to steep; to dip,彼はスプーンをスープの中につけた。,He dipped his spoon into the soup.,9,8,false
+241,受付,うけつけ,N4,word,,reception (desk); information desk; receptionist,きれいな花が受付のデスクに飾ってありました。,There were beautiful flowers on the reception desk.,7,6,false
+242,内,うち,N4,word,,inside; within; while (e.g. one is young),「うちで働いてみたいかね」とウッドさんが尋ねました。,"""Would you like to work for me, Tony?"" asked Mr Wood.",4,3,false
+243,スクリーン,スクリーン,N4,word,,screen,それらの単語は彼のコンピューター・スクリーンに現れたのだった。,The words would appear on his computer screen.,,,false
+244,増える,ふえる,N4,word,,to increase; to multiply,ここの交通量は増えた。,The traffic has built up here.,7,6,false
+245,又は,または,N4,word,,or; either ... or ...,紅茶またはコーヒーはいかが？,Would you like some tea or coffee?,9,9,false
+246,けがする,けがする,N4,word,,injury (to animate object); hurt,トムはけがしたの？,Was Tom hurt?,,,false
+247,以下,いか,N4,word,,not exceeding ...; not more than ...; ... and under,君の要約は平均以下だね。,Your summary is not up to par.,4,6,false
+248,選ぶ,えらぶ,N4,word,,to choose; to select; to pick (out),どうやって新鮮な魚をえらぶのですか。,How can I pick out fresh fish?,7,6,false
+249,～ばかり,～ばかり,N4,grammar_pattern,suffix,just did ~; only,,,,,false
+250,心,こころ,N4,word,,mind; heart; spirit,あなたの親切な言葉は大事に心に刻みつけておきます。,I'll treasure your kind words.,4,3,true
+251,～だす,～だす,N4,grammar_pattern,suffix,to start doing ~,,,,,false
+252,サラダ,サラダ,N4,word,,salad,もう少しサラダはいかがですか。,Would you like some more salad?,,,false
+253,届ける,とどける,N4,word,,to deliver; to forward; to send,家に届けていただけますか。,Can you deliver it to my house?,9,8,false
+254,挨拶,あいさつ,N4,word,,greeting; greetings; salutation,挨拶に困った。,I was at a loss for an answer.,10,10,false
+255,景色,けしき,N4,word,,scenery; scene; landscape,その景色は言葉では表現できないほどだった。,The scenery was beyond description.,8,7,false
+256,確か,たしか,N4,word,,sure; certain; positive,彼が間違っているのは確かです。,It is certain that he is wrong.,7,8,false
+257,ステーキ,ステーキ,N4,word,,steak,ステーキの焼き方はどうなさいますか。,How would you like your steak?,,,false
+258,食料品,しょくりょうひん,N4,word,,foodstuff; groceries,日本の食料品を扱っていますか。,Do you have any Japanese foods?,8,7,false
+259,森,もり,N4,word,,forest; shrine grove,野獣は森に住んでいる。,Wild animals live in the forest.,9,9,false
+260,以内,いない,N4,word,,within; inside of; less than,１週間以内に電話します。,I'll call you within a week.,5,6,false
+261,予定,よてい,N4,word,,plans; arrangement; schedule,ご搭乗は６時４０分になる予定です。,Boarding will be at six-forty.,7,6,false
+262,オーバー,オーバー,N4,word,,overcoat; exceeding; going over,あなたはオーバーなしですますつもりですか。,Do you mean to do without an overcoat?,,,false
+263,乾く,かわく,N4,word,,to get dry,そのぬれたシャツはすぐに乾くだろう。,The wet shirt will soon dry up.,9,6,false
+264,石,いし,N4,word,,stone; rock; pebble,その子供は小さな石を拾い上げた。,The child picked up a small stone.,7,5,false
+265,思い出す,おもいだす,N4,word,,to recall; to remember; to recollect,あなたを見るとお兄さんを思い出します。,You remind me of your brother.,3,6,false
+266,踊る,おどる,N4,word,,to dance (orig. a hopping dance); to be manipulated; to dance to someone's tune,なぜ彼と踊らなかったの？,Why didn't you dance with him?,9,9,false
+267,細かい,こまかい,N4,word,,small; fine; minute,彼はひどく金に細かい。,He is very careful with his money.,7,5,false
+268,塗る,ぬる,N4,word,,to paint; to spread; to plaster,ジョンがドアにペンキを塗っていた。,John has been painting the door.,9,8,false
+269,ご主人,ごしゅじん,N4,word,,your husband; her husband,あなたのご主人は食事にうるさいのかな？,Is your husband a picky eater?,4,3,false
+270,珍しい,めずらしい,N4,word,,rare; uncommon; unusual,これは珍しい種類の魚です。,This is a strange kind of fish.,9,8,false
+271,用,よう,N4,word,,business; task; errand,何の用でここに来たのですか。,What has brought you here?,4,3,true
+272,公務員,こうむいん,N4,word,,public employee; government employee; public-sector worker,彼は２０年前、大学を卒業するとすぐに公務員になった。,He entered civil service 20 years ago right after college.,7,7,false
+273,お嬢さん,おじょうさん,N4,word,,(another's) daughter; young lady,お嬢さんは試験に合格なさったそうですね。,"Your daughter passed the examination, I hear.",9,9,false
+274,用意,ようい,N4,word,,preparation; arrangements; provision,その部屋はあなたが使えるよう用意ができています。,The room is now ready for you.,5,5,true
+275,探す,さがす,N4,word,,to search for; to look for; to hunt for,私は寝る場所を探した。,I looked for a place in which to sleep.,9,8,false
+276,形,かたち,N4,word,,(physical) form; shape; figure,物質は温度によって形を変える。,Matter changes its form according to temperature.,7,5,false
+277,運転,うんてん,N4,word,,operation (of a machine); running; working,キャロルはレンタカーを運転しています。,Carol is driving a rent-a-car.,8,6,true
+278,すっかり,すっかり,N4,word,,all; completely; totally,私はすっかり息が切れた。,I am completely out of breath.,,,false
+279,アナウンサー,アナウンサー,N4,word,,announcer; presenter; broadcaster,アナウンサーは早口が出来る。,The announcer can talk rapidly.,,,false
+280,お土産,おみやげ,N4,word,,local specialty or souvenir bought as a gift while traveling (travelling); present brought by a visitor; something unpleasant that one is given (e.g. an illness while on vacation),これは北海道からのお土産です。,This is a souvenir from Hokkaido.,8,6,false
+281,消しゴム,けしゴム,N4,word,,eraser; rubber,ちょっと消しゴムをかしてくれませんか。,Can I borrow your eraser for a moment?,7,6,false
+282,旅館,りょかん,N4,word,,ryokan; traditional Japanese inn,あの旅館は家庭的だ。,The hotel has a homey atmosphere.,10,9,true
+283,海岸,かいがん,N4,word,,seashore; coast; seaside,このバスは、海岸に行きますか。,Does this bus go to the beach?,8,7,false
+284,寂しい,さびしい,N4,word,,lonely; lonesome; solitary,それで、彼女はとてもさびしく思っています。,And she misses them very much.,9,9,false
+285,火,ひ,N4,word,,fire; flame; blaze,いすをもっと火の近くに寄せなさい。,Draw your chair closer to the fire.,7,5,false
+286,育てる,そだてる,N4,word,,to raise; to rear; to bring up,叔父が今日の私を育ててくれた。,My uncle has made me what I am.,7,6,false
+287,味噌,みそ,N4,word,,"miso; fermented condiment usu. made from soybeans; innards (from crabs, shrimps, etc.) resembling miso",この電子辞書は携帯しやすいところが味噌です。,The good thing about this electronic dictionary is that it's easy to carry.,8,9,false
+288,お祝い,おいわい,N4,word,,congratulation; congratulations; celebration,ご成功をお祝い申し上げます。,Let me congratulate you on your success.,9,8,false
+289,乗り物,のりもの,N4,word,,vehicle; conveyance; (means of) transport,乗り物は子供向けである。,Rides in the cars are for kids.,5,5,false
+290,案内,あんない,N4,word,,guidance; leading (the way); showing around,ガイドは観光客に博物館の案内をした。,A guide conducted the visitors round the museum.,8,6,false
+291,通う,かよう,N4,word,,"to go to and from (a place); to go back and forth between; to run between (e.g. bus, train, etc.)",６歳以上の子供は学校に通わなければならない。,Children of six and above should attend school.,4,3,true
+292,連れる,つれる,N4,word,,to take (someone) with one; to bring along; to go with,でもさ、母を連れて行かなくてはいけないんだ。,"But, I have to take my mother.",4,5,false
+293,技術,ぎじゅつ,N4,word,,technology; engineering; technique,私は彼の運転の技術は素晴らしいと思う。,I admire his skill at driving.,8,6,false
+294,小鳥,ことり,N4,word,,small bird; little bird,小鳥たちはたのしそうにさえずっています。,The birds are singing merrily.,7,6,false
+295,下宿,げしゅく,N4,word,,boarding; lodging; board and lodging,私は下宿を探していました。,I was on the hunt for lodgings.,7,6,false
+296,ジャム,ジャム,N4,word,,jam,イチゴはジャムに作られる。,Strawberries are made into jam.,,,false
+297,招待,しょうたい,N4,word,,invitation,ご招待をありがとうございます。,Thank you for your invitation.,9,9,false
+298,鏡,かがみ,N4,word,,mirror; looking-glass; barrel head,海は鏡のようになめらかだった。,The sea was as smooth as glass.,9,6,false
+299,筈,はず,N4,word,,should (be); bound (to be); expected (to be),その飛行機は今ごろは関西空港に当然着いているはずだ。,The plane should have arrived at Kansai Airport by now.,9,9,false
+300,法律,ほうりつ,N4,word,,law; legislation; act,この法律はすべての人に適用される。,This law applies to everybody.,8,6,false
+301,進む,すすむ,N4,word,,to advance; to go forward; to precede,あの時計は１分進んでいます。,That clock is one minute fast.,7,6,false
+302,楽しむ,たのしむ,N4,word,,to enjoy; to take pleasure in; to have a good time,グレイ先生は仕事を楽しんでいませんでした。,Mr Grey did not enjoy his job.,7,6,true
+303,貿易,ぼうえき,N4,word,,(foreign) trade; (international) commerce; importing and exporting,日本は貿易に頼っている。,Japan depends on foreign trade.,10,8,false
+304,反対,はんたい,N4,word,,opposition; resistance; antagonism,私は、その請求書を払う事に反対した。,I objected to paying the bill.,7,6,false
+305,織る,おる,N4,word,,to weave,彼女はずっとナプキンを織り続けた。,She folded napkins all the way.,9,6,false
+306,申す,もうす,N4,word,,to say; to be called; to do,こちらはスミスと申します。ジョンソンさんはおいででしょうか。,This is Mr Smith speaking. Is Mr Johnson in?,7,8,false
+307,試験,しけん,N4,word,,examination; exam; test,とにかく、試験が終わってほっとしたよ。,"Anyhow, I'm relieved the test is over.",10,7,true
+308,真面目,まじめ,N4,word,,serious; earnest; sober,サムは仕事に関してまじめです。,Sam is serious about his work.,6,6,false
+309,ご覧になる,ごらんになる,N4,word,,to see; to look; to watch,そして、宮の中に、牛や羊や鳩を売るもの達と両替人達が座っているのをご覧になった。,"In the temple courts he found men selling cattle, sheep and doves, and others sitting at tables.",9,8,false
+310,店員,てんいん,N4,word,,employee (of a store); shop assistant; clerk,店員はその荷物にラベルをつけた。,The clerk labeled the baggage.,7,6,true
+311,泊まる,とまる,N4,word,,to stay at (e.g. hotel); to be docked; to be berthed,まだ住所は決まっていませんので、友達の家にしばらく泊まります。,I don't know my address yet. I'm going to stay with my friend for a while.,9,8,false
+312,宜しい,よろしい,N4,word,,good; OK; all right,あなたに頼んでもよろしいですか。,May I request a favour of you?,9,9,false
+313,今夜,こんや,N4,word,,this evening; tonight,今夜、パーティーを開きます。,We're giving a party tonight.,7,7,false
+314,お釣り,おつり,N4,word,,change (for a purchase); toilet splashback,１ドルでおつりがありますか。,Have you got change for a dollar?,9,8,false
+315,チェックする,チェックする,N4,word,,check,チェックしてください。,"Check, please.",,,false
+316,会話,かいわ,N4,word,,conversation; talk; chat,機知は会話に趣を添える。,Wit gives zest to conversation.,4,5,false
+317,空気,くうき,N4,word,,air; atmosphere; mood,空気は音の媒体だ。,The air is a medium for sound.,5,5,false
+318,交通,こうつう,N4,word,,traffic; transportation; communication,その事故で交通は止まった。,The accident stopped the traffic.,7,5,false
+319,ワープロ,ワープロ,N4,word,,word processor,このワープロをお借りしていいですか。,May I use this word processor?,,,false
+320,喜ぶ,よろこぶ,N4,word,,to be delighted; to be glad; to be pleased,喜んで質問に答えましょう。,I'll be happy to answer your question.,9,8,false
+321,急行,きゅうこう,N4,word,,hurrying (to somewhere); rushing; hastening,急行の料金は幾らですか。,How much is the express?,5,5,false
+322,皆,みな,N4,word,,everyone; everybody; all,彼女はみんなに愛されている。,She is loved by everybody.,9,9,false
+323,味,あじ,N4,word,,flavor; flavour; taste,このチーズはピリッとした味がする。,This cheese has a sharp taste.,4,6,true
+324,空港,くうこう,N4,word,,airport,どの空港から出発しますか。,Which airport do I leave from?,9,7,false
+325,手袋,てぶくろ,N4,word,,glove; mitten; mitt,この手袋は両方がそろっていない。,Their gloves are not in pairs.,7,6,false
+326,校長,こうちょう,N4,word,,principal; head teacher; headmaster,私たちの校長先生は授業はしません。,Our principal does no teaching.,5,6,false
+327,ご馳走,ごちそう,N4,word,,treat (esp. food and drink); entertainment; treating someone (to a meal),叔母さんを訪ねた時はすごいごちそうだったね。,What a feast we had when we visited my aunt!,9,9,false
+328,踊り,おどり,N4,word,,dance,私のガールフレンドは踊りがうまい。,My girlfriend is a good dancer.,9,9,false
+329,興味,きょうみ,N4,word,,interest (in something); curiosity (about something); zest (for),あなたは花に興味がありますか。,Are you interested in flowers?,8,8,false
+330,引っ越す,ひっこす,N4,word,,to move (house); to change residence,去年の秋、私たちはニューヨークに引っ越した。,We moved to New York last fall.,8,6,false
+331,冷房,れいぼう,N4,word,,air conditioning; air cooling,冷房が効きすぎているのですが。,How do I fix the air-conditioner?,10,8,false
+332,都合,つごう,N4,word,,circumstances; condition; convenience,何時がご都合よいでしょうか。,What time will be right for you?,5,5,false
+333,遠慮,えんりょ,N4,word,,reserve; constraint; restraint,ここでのおタバコはご遠慮願います。,Please refrain from smoking here.,9,8,false
+334,亡くなる,なくなる,N4,word,,to die; to pass away,ディックは１０歳のときなくなりました。,Dick died at ten years of age.,9,8,false
+335,科学,かがく,N4,word,,science; to think about scientifically; to think in terms of science,科学は観察に基づいている。,Science rests upon observation.,7,4,false
+336,はっきり,はっきり,N4,word,,clearly; plainly; distinctly,そして書かれていることはすべて完全にはっきりと書かれている。,And then everything that was written was completely clear.,,,false
+337,差し上げる,さしあげる,N4,word,,to lift up; to hold up; to raise,飲み物を差し上げましょうか。,May I offer you a drink?,5,6,false
+338,気持ち,きもち,N4,word,,feeling; sensation; mood,やきもちを焼くなよ。,You shouldn't be jealous.,4,6,false
+339,祖父,そふ,N4,word,,grandfather; old man; kyogen mask used for the role of an old man,我々は祖父の名前を息子に名付けた。,We named my son after my grandfather.,9,9,false
+340,港,みなと,N4,word,,harbour; harbor; port,その船はいま港にある。,The ship is now in the harbor.,9,8,false
+341,予約,よやく,N4,word,,reservation; appointment; booking,「ホテルの予約はしてありますか」「すみませんが、まだなんです」,"""Have you reserved a hotel room?"" ""Sorry, not yet.""",8,7,false
+342,凄い,すごい,N4,word,,terrible; dreadful; amazing (e.g. of strength),今すごい名案がうかんだぞ。,I've just come up with a great idea.,9,9,false
+343,入学,にゅうがく,N4,word,,admission (to a school or university); entrance; enrolment,私の息子は、高校に入学した。,My son entered high school.,3,3,false
+344,片付ける,かたづける,N4,word,,to put in order; to tidy up; to clean up,おもちゃを片づけなさい。,Put away your toys.,9,6,false
+345,写す,うつす,N4,word,,to copy; to duplicate; to reproduce,このページをノートに写しておきなさい。,Copy this page in your notebook.,9,6,true
+346,パソコン,パソコン,N4,word,,personal computer; PC,パソコンを故障させてしまった。,I broke the personal computer.,,,false
+347,部長,ぶちょう,N4,word,,"head (chief, director) of a section or department; head of a (school) club; head of a (school) team",ＡＢソフトウエアの海外営業部長をご紹介いただけませんか。,Would you please put me in touch with the General Manager of Overseas Sales of AB Software Ltd?,3,5,false
+348,火事,かじ,N4,word,,fire; conflagration,火事の際は１１９番に電話してください。,"In the case of fire, dial 119.",5,5,false
+349,足す,たす,N4,word,,to add (numbers); to add (something); to top up (with something),６０にするためには１７に何を足せばよいの。,What do you have to add to 17 to get 60?,7,5,true
+350,教会,きょうかい,N4,word,,church; congregation,その教会は１１７３年までさかのぼる。,The church dates back to 1173.,4,5,true
+351,彼ら,かれら,N4,word,,they; them,間もなく彼らは結婚します。,It won't be long before they get married.,4,8,false
+352,一杯,いっぱい,N4,word,,one cup (of); one glass (of); one bowl (of),コップ１杯の水をください。,"Give me a glass of water, please.",7,6,false
+353,亜米利加,アメリカ,N4,word,,(United States of) America; United States; US,アメリカでは英語を話します。,They speak English in America.,9,8,false
+354,男性,だんせい,N4,word,,man; male; masculine gender,「一部屋に３人で泊まっていただけますか」と彼はたずねました。「ええ、かまいませんよ」と３人の男性は答えました。,"He asked the men, ""Would you share a room?"" ""Certainly, we will,"" answered the three men.",5,5,false
+355,理由,りゆう,N4,word,,reason; grounds; pretext,どうしてあなたにお詫びする理由があるのですか。,Why should I apologize to you?,7,6,false
+356,生産,せいさん,N4,word,,production; manufacture,この工場はＣＤプレーヤーを生産している。,This factory produces CD players.,5,4,false
+357,着物,きもの,N4,word,,kimono; Japanese traditional clothing (esp. full-length); clothing,彼女はその着物を着ると変に見える。,She looks odd in those clothes.,5,4,true
+358,玩具,おもちゃ,N4,word,,toy; (person or thing treated as a) plaything,その工場は玩具を製造している。,The factory manufactures toys.,10,9,false
+359,暮れる,くれる,N4,word,,"to get dark; to grow dark; to end (of a day, year, season, etc.)",冬の日は速く暮れる。,The night falls fast in winter.,9,8,false
+360,釣る,つる,N4,word,,to fish; to angle; to catch,私は昨日大きな魚を釣った。,I caught a big fish yesterday.,9,8,false
+361,～ちゃん,～ちゃん,N4,grammar_pattern,suffix,suffix for familiar (female) person,,,,,false
+362,打つ,うつ,N4,word,,to hit; to strike; to knock,雨が窓を打った。,The rain whipped against the window.,7,5,false
+363,あんな,あんな,N4,word,,that sort of; that kind of; like that,あんな男見ても胸くそが悪い。,I can't bear the sight of him.,,,false
+364,謝る,あやまる,N4,word,,to apologize (apologise); to refuse; to decline,私は彼女に謝らなければならない。,I must make an apology to her.,9,8,false
+365,昼間,ひるま,N4,word,,daytime; during the day; time from sunrise until sunset,太陽は昼間輝く。,The sun shines during the day.,7,6,false
+366,教育,きょういく,N4,word,,education; schooling; training,教育は重大な要素である。,Education is a critical element.,7,6,false
+367,女性,じょせい,N4,word,,woman; female; feminine gender,その少女は大きくなってすらりとした女性になった。,The girl has grown into a slender woman.,4,4,false
+368,米,メートル,N4,word,,metre (unit of length); meter; meter,１マイルは約１６００メートルにあたる。,"A mile is equal to about 1,600 meters.",7,6,false
+369,邪魔,じゃま,N4,word,,hindrance; obstacle; nuisance,お邪魔じゃないでしょうか。,I hope I'm not disturbing you.,10,9,false
+370,国際,こくさい,N4,word,,international; diplomatic intercourse,今月は国際貿易見本市が開かれている。,We are having an international trade fair this month.,5,6,false
+371,隅,すみ,N4,word,,corner; nook; recess,すみに誰かが隠れている。,Someone is hiding in the corner.,9,9,false
+372,伺う,うかがう,N4,word,,to call on someone; to call at a place; to pay a visit,体重をおうかがいしてもよろしいですか。,May I ask you what your weight is?,9,9,false
+373,再来週,さらいしゅう,N4,word,,week after next,再来週の木曜日はどう？,How about two weeks from Thursday?,9,8,false
+374,夢,ゆめ,N4,word,,dream; dream; hope,あなたの夢がみんな実現されますように。,May all your dreams come true!,9,8,false
+375,喉,のど,N4,word,,throat; singing voice; gutter (inner margins of a book),今日起きたら喉がいがらっぽかったです。,"When I got up today, my throat felt a little sore.",9,9,false
+376,最近,さいきん,N4,word,,recently; lately; these days,最近、彼のうわさを耳にしていない。,We haven't heard of him lately.,5,7,false
+377,周り,まわり,N4,word,,circumference; girth; surroundings,周りを見渡しなさい。,Look about you.,9,6,false
+378,歴史,れきし,N4,word,,history,私は地理より歴史が好きだ。,I prefer history to geography.,9,8,false
+379,不便,ふべん,N4,word,,inconvenience; inexpediency; unhandiness,ここは公共の乗り物が不便だ。,This place isn't convenient to public transportation.,8,6,false
+380,血,ち,N4,word,,blood; blood; ancestry,ナイフは血に塗れていた。,The knife was covered in blood.,7,5,false
+381,～続ける,～つづける,N4,grammar_pattern,suffix,to continue doing ~,,,,,false
+382,毛,け,N4,word,,hair; fur; wool,飼い猫の毛のつやが悪くなった。,Our cat's fur has lost its luster.,9,6,false
+383,酷い,ひどい,N4,word,,cruel; heartless; hard,この薬はひどい味がする。,This medicine tastes horrible.,9,9,false
+384,例えば,たとえば,N4,word,,for example; for instance; e.g.,たとえば、標本はいくつですか。,"How many samples, for example?",7,6,false
+385,中々,なかなか,N4,word,,very; considerably; easily,あいつは、なかなかいい奴だぜ！,He is a good joker.,2,3,false
+386,随分,ずいぶん,N4,word,,very; extremely; surprisingly,私たちはもうずいぶん長くここにいます。,We've been here long enough.,7,6,false
+387,～やすい,～やすい,N4,grammar_pattern,suffix,easy to do ~,,,,,false
+388,押入れ,おしいれ,N4,word,,"closet (built into the wall, usu. with sliding doors); (built-in) wardrobe",強盗はその子供を押し入れに閉じ込めた。,The burglar shut the child in the closet.,7,6,false
+389,電灯,でんとう,N4,word,,electric light,ルーシーは電灯のスイッチをつけた。,Lucy turned on the light switch.,9,6,false
+390,叱る,しかる,N4,word,,to scold; to chide; to rebuke,ママに叱られますよ。,You'll catch it from Mummy.,9,9,false
+391,サンダル,サンダル,N4,word,,sandal,あんな底の厚いサンダル履いてたら、転んで捻挫しちゃうぞ。,You're going to fall and sprain your ankle wearing sandals with such huge platforms.,,,false
+392,びっくりする,びっくりする,N4,word,,to be surprised,びっくりだ。,It's a surprise.,,,false
+393,上手い,うまい,N4,word,,skillful; skilful; skilled,それはあまりにもうますぎる話だ。,That's too good a story to be true.,3,4,false
+394,変える,かえる,N4,word,,to change; to alter; to transform,なんで彼は考えを変えたのか。,What made him change his mind?,4,5,false
+395,講堂,こうどう,N4,word,,auditorium; lecture hall,その教師は講堂に学生を集めた。,The teacher assembled the students in the hall.,10,9,false
+396,子,こ,N4,word,,child; kid; teenager,彼はきっすいのロンドン子です。,He's a genuine Londoner.,2,2,false
+397,沸かす,わかす,N4,word,,"to boil; to heat (a liquid); to prepare (a bath, hot drink)",ジェシーはコーヒーを入れる為にお湯を沸かしている。,Jessie is boiling water to make coffee.,9,9,false
+398,レジ,レジ,N4,word,,(cash) register; checkout (counter); cashier,レジはどこですか。,Where's the checkout counter?,,,false
+399,暫く,しばらく,N4,word,,for a moment; for a minute; for a while,ここしばらく彼にまるで会わない。,I haven't seen anything of him for some time.,9,9,false
+400,特に,とくに,N4,word,,particularly; especially; in particular,私は音楽、特にロックが大好きだ。,"I love music, especially rock.",7,6,true
+401,空く,すく,N4,word,,to become less crowded; to thin out; to get empty,どの車両がすいていますか。,Which car is less crowded?,7,5,true
+402,計画,けいかく,N4,word,,plan; project; schedule,その計画では彼に同調できました。,We went with him on that plan.,7,6,true
+403,通り,とおり,N4,word,,street; road; avenue,それは２通りに解釈できる。,That reads two different ways.,4,3,true
+404,下着,したぎ,N4,word,,underwear; undergarment; underclothes,私は新しい下着が気に入っている。,I'm pleased with my new underwear.,5,5,false
+405,経済,けいざい,N4,word,,economy; economics; finance,アメリカはサービス経済の国だ。,The U.S. is a service economy.,7,6,false
+406,斯う,こう,N4,word,,in this way; like this; so,違いはこうだ。つまり、彼のほうが君よりよく働くのだ。,The difference is this: he works harder than you.,9,9,false
+407,是非,ぜひ,N4,word,,certainly; without fail; right and wrong,「キャッチボールしようか」「よし、是非やろう」,"""How about playing catch?"" ""Sure, why not?""",10,8,false
+408,内,うち,N4,word,,inside; within; while (e.g. one is young),「うちで働いてみたいかね」とウッドさんが尋ねました。,"""Would you like to work for me, Tony?"" asked Mr Wood.",4,3,false
+409,為,ため,N4,word,,good; advantage; benefit,あなたのためなら喜んでどんなことでもします。,I am ready to do anything for you.,9,6,false
+410,お出でになる,おいでになる,N4,word,,to be; to come; to go,いつ旅行においでになりますか。,When will you go on a journey?,2,3,false
+411,変わる,かわる,N4,word,,to change; to be transformed; to be altered,私のE-mailアドレスが変わりました。,My e-mail address has been changed.,4,5,false
+412,以外,いがい,N4,word,,excluding; except (for); apart from,その仕事以外ならなんでもやる。,I'll do anything but that job.,5,6,false
+413,済む,すむ,N4,word,,to finish; to end; to be completed,１０時ちょっと前に仕事が済んだ。,We got through the work just before ten.,7,6,false
+414,ハンバーグ,ハンバーグ,N4,word,,Hamburg steak; hamburger steak,彼女はハンバーグの肉をたたいて平たくした。,She patted the hamburger meat into a flat shape.,,,false
+415,市,いち,N4,word,,market; fair,市は月曜ごとに立つ。,The market is held every Monday.,4,6,false
+416,引き出し,ひきだし,N4,word,,drawer; withdrawal (of money from an account); variety of knowledge and experience useful for handling things impromptu,きれいなタオルは引き出しにありますよ。,The clean towels are in the drawer.,4,5,false
+417,遊び,あそび,N4,word,,play; playing; game,今度の旅行は仕事じゃなくて遊びです。,"Our next trip is for pleasure, not for work.",9,6,false
+418,支度,したく,N4,word,,preparation; arrangements,すぐに旅の支度をしなさい。,Get ready for the trip at once.,7,6,false
+419,～始める,～はじめる,N4,grammar_pattern,suffix,to start doing ~,,,,,false
+420,見える,みえる,N4,word,,to be seen; to be visible; to be in sight,佐藤さんという方があなたの留守中にお見えになりました。,A person named Sato came to visit while you were out.,2,3,false
+421,１０分,じっぷん,N4,word,,ten minutes,いいえ、一日に十分も進むんです。,"No, it gains ten minutes a day.",2,3,false
+422,音,おと,N4,word,,sound; noise; (musical) note,ここから海の音が聞こえる。,We can hear the ocean from here.,7,5,true
+423,屹度,きっと,N4,word,,surely; undoubtedly; almost certainly,でもよー、オラのおとうさんは良い気しねーよ、きっと。,But I don't think Dad would like me to.,8,8,false
+424,先ず,まず,N4,word,,first (of all); firstly; to begin with,まず第一に私はジムを訪ねなければならない。,"First of all, I have to call on Jim.",4,5,false
+425,遠く,とおく,N4,word,,far away; distant place; a (great) distance,遠くに富士山が見えた。,Mt. Fuji could be seen in the distance.,7,6,false
+426,大体,だいたい,N4,word,,generally; on the whole; mostly,仕事はだいたい終わった。,The work is mostly done.,4,3,false
+427,折れる,おれる,N4,word,,to break; to be broken; to snap,ついにバス会社が折れた。,"At last, the bus company gave in.",9,6,false
+428,正しい,ただしい,N4,word,,right; correct; proper,これが正しいかどうか自信がないんだ。,I'm not sure if this is correct.,4,5,true
+429,輸入,ゆにゅう,N4,word,,import; importation; introduction,１９９８年日本の輸出が輸入を７７８億ドル上回った。,Japan's exports exceeded imports by $77.8 billion in 1998.,7,6,false
+430,返事,へんじ,N4,word,,reply; answer; response,すぐ返事をしてもらいたいと思っています。,I hope you will answer me soon.,5,6,false
+431,都,みやこ,N4,word,,"capital (esp. Kyoto, Japan's former capital); seat of government; capital (of music, fashion, etc.)",ロンドンはもはや霧の都ではない。,London is no longer a city of fog.,7,6,false
+432,産業,さんぎょう,N4,word,,industry; livelihood; occupation,日本は産業国である。,Japan is an industrial country.,7,5,false
+433,伝える,つたえる,N4,word,,to convey; to report; to transmit,奥様によろしくお伝えください。,Please say hello to your wife.,7,5,false
+434,お金持ち,おかねもち,N4,word,,rich person; wealthy person,叔母は非常なお金持ちだからといって、それだけ幸せというわけではない。,My aunt is none the happier for her great wealth.,5,6,false
+435,説明,せつめい,N4,word,,explanation; exposition; description,私に規則を説明して下さい。,Please explain the rule to me.,5,6,false
+436,島,しま,N4,word,,"island; one's territory (of a sex worker, organized crime gang, etc.); one's turf",その王は島を治めた。,The king reigned over the island.,4,6,false
+437,道具,どうぐ,N4,word,,tool; implement; instrument,この道具はなんの役にもたたない。,This tool is good for nothing.,8,6,false
+438,滑る,すべる,N4,word,,to slide; to glide; to skate,滑って足首を捻挫した。,I slipped and twisted my ankle.,9,8,false
+439,それ程,それほど,N4,word,,to that degree; to that extent; that much,いや、それほど混んでなかったよ。,"No, the traffic wasn't too bad.",9,6,false
+440,以上,いじょう,N4,word,,not less than ...; ... and over; ... and above,以上ですか？,Is that all?,4,6,false
+441,～まま,～まま,N4,grammar_pattern,suffix,as it is,,,,,false
+442,特急,とっきゅう,N4,word,,limited express (train for which a limited-express ticket is required); limited express (train making a limited no. of stops); great hurry,時計がおくれていたので、私は特急にのりそこねた。,"As my watch was slow, I missed the special express.",8,7,true
+443,プレゼント,プレゼント,N4,word,,present; gift,ハーモニカはお父さんからのプレゼントですか。,Is the harmonica a present from his father?,,,false
+444,～(に) よると,～(に) よると,N4,grammar_pattern,suffix,according to ~,,,,,false
+445,妻,つま,N4,word,,wife; garnish (esp. one served with sashimi); trimmings,私は妻を見舞いに病院に行った。,I went to the hospital to see my wife.,9,8,false
+446,帰り,かえり,N4,word,,return; coming back,どうして帰りがこんなに遅くなったの。,Why did you come home so late?,7,6,true
+447,具合,ぐあい,N4,word,,condition; state; health,時計の具合が悪い。,Something is the matter with my watch.,7,5,false
+448,堅,けん,N4,word,,strength; solidity; firmness,マジふざけんな！,Don't screw around with me.,9,8,false
+449,駐車場,ちゅうしゃじょう,N4,word,,parking lot; car park; carpark,その駐車場は無料だ。,The parking lot is free of charge.,8,8,false
+450,スーツ,スーツ,N4,word,,suit (clothing); suit,スーツを着て彼は目立っていた。,He was conspicuous in his suit.,,,false
+451,危険,きけん,N4,word,,danger; peril; hazard,トムは危険に直面して彼の勇気を示した。,Tom showed his courage in the face of danger.,10,8,false
+452,髪,かみ,N4,word,,hair (on the head),その洋服は彼女の赤い髪に合う。,That dress matches her red hair.,9,8,false
+453,天気予報,てんきよほう,N4,word,,weather forecast; weather report,天気予報が当たったよ。,The weather forecast was right.,6,6,false
+454,彼女,かのじょ,N4,word,,she; her; girlfriend,僕の彼女はカナダへいってしまった。,My girlfriend has gone to Canada.,4,7,false
+455,間,あいだ,N4,word,,space (between); gap; interval,彼はメアリーとトムの間に座った。,He was sitting between Mary and Tom.,2,3,false
+456,卒業,そつぎょう,N4,word,,graduation; completion (of a course); moving on (from),彼は学校を卒業したあと、ロンドンへ行った。,"After he left school, he went to London.",8,6,false
+457,其れで,それで,N4,word,,so; therefore; and,雨がひどく降ってきた、それで私たちは屋内で遊んだ。,"It was raining hard, so we played indoors.",9,9,false
+458,枝,えだ,N4,word,,branch; bough; limb,猫は枝の間に隠れた。,The cat hid among the branches.,9,8,false
+459,専門,せんもん,N4,word,,speciality; specialty; special subject of study,専門ガッコのタメだよ。,They're buddies from my technical school.,9,8,false
+460,そろそろ,そろそろ,N4,word,,soon; before long; any time now,そろそろ寝る時間だぞ。,It's time you went to bed.,,,false
+461,送る,おくる,N4,word,,to send; to dispatch; to forward,お宅までお送りしましょうか？,May I escort you home?,7,5,true
+462,上げる,あげる,N4,word,,to raise; to elevate; to move something (to a higher place),解き方を教えてあげるよ。,I will show you how to solve it.,2,3,false
+463,騒ぐ,さわぐ,N4,word,,to make noise; to make racket; to be noisy,彼は子供たちにそんなにさわがないようにと言った。,He told his children not to make so much noise.,9,8,false
+464,尋ねる,たずねる,N4,word,,to ask; to enquire; to inquire,私は彼にどこへ駐車したら良いか尋ねた。,I asked him where I should park my car.,9,9,false
+465,放送,ほうそう,N4,word,,broadcasting; broadcast; program,ニュースは毎時放送しています。,We broadcast news on the hour.,8,6,false
+466,政治,せいじ,N4,word,,politics; government,政治について討論しよう。,I suggest we discuss politics.,5,6,false
+467,市民,しみん,N4,word,,citizen (of a country); citizenry; citizen (of a city),その新しい法律が市民から自由を奪った。,The new law has deprived the citizens of their liberty.,5,6,false
+468,ＦＡＸ,ファックス,N4,word,,fax; facsimile; fax machine,この手紙を日本までファックスしてください。,I'd like to fax this to Japan.,,,false
+469,負ける,まける,N4,word,,to lose; to be defeated; to be beaten,３対０で彼には負けています。,"He's beating me, three to zip.",9,6,false
+470,指輪,ゆびわ,N4,word,,(finger) ring,この指輪をある場所で買った。,I bought this ring at a certain place.,8,6,false
+471,田舎,いなか,N4,word,,rural area; countryside; the sticks,去年の夏、父の田舎に行きました。,I visited my father's hometown last summer.,7,8,false
+472,見つける,みつける,N4,word,,to find; to discover; to come across,探していた珍本を見つけた。,I found a rare book I had been looking for.,2,3,false
+473,高校生,こうこうせい,N4,word,,senior high school student,彼らの大部分が高校生だった。,They were for the most part high school students.,6,6,false
+474,講義,こうぎ,N4,word,,lecture,その講義へ来た人はほとんどいなかった。,Few people came to the lecture.,9,7,false
+475,そんなに,そんなに,N4,word,,so much; so; like that,そんなにたくさん食べるのは異常だ。,It is abnormal to eat so much.,,,false
+476,昼休み,ひるやすみ,N4,word,,lunch break; noon recess; noon rest period,お昼休みはいつ？,When is your lunch break?,10,8,false
+477,忘れ物,わすれもの,N4,word,,lost article; thing left behind; leaving something behind,今日忘れ物をした。,I left behind something today.,7,6,false
+478,降りる,おりる,N4,word,,to descend (e.g. a mountain); to go down; to come down,ここで降りましょう。,Let's get off here.,9,6,false
+479,腕,うで,N4,word,,arm; ability; skill,あなたにいくら給料を支払うかは、あなたの腕次第ですね。,How much we pay you depends on your skill.,9,8,false
+480,訳,わけ,N4,word,,reason; cause; grounds,そういうわけで私はこんなに早く帰って来たのです。,That's why I came back so soon.,9,6,false
+481,承知,しょうち,N4,word,,knowledge; awareness; acceptance,よろしい。お申し出は承知しました。,All right. I'll accept your offer.,8,7,false
+482,日記,にっき,N4,word,,diary; journal,彼女はそのことを日記に書いた。,She wrote about it in her diary.,4,5,false
+483,高校,こうこう,N4,word,,senior high school; high school,私の息子は、高校に入学した。,My son entered high school.,7,6,false
+484,似る,にる,N4,word,,to resemble; to look like; to be like,私も似た話を聞いたことがある。,I also heard a similar story.,9,8,false
+485,～おわる,～おわる,N4,grammar_pattern,suffix,to finish doing ~,,,,,false
+486,暖房,だんぼう,N4,word,,(indoor) heating,うちにはちゃんとした暖房施設があります。,We have a good heating system.,10,9,false
+487,留守,るす,N4,word,,absence; being away from home; house-sitting,彼女に留守を頼んで外出しました。,"I went on the trip, leaving the house in her care.",9,7,false
+488,割合,わりあい,N4,word,,rate; ratio; percentage,クラスの女生徒の男生徒に対する割合は３対２だ。,The proportion of girls to boys in our class is three to two.,7,5,false
+489,寺,てら,N4,word,,temple (Buddhist),これが彼の泊っているお寺です。,This is the temple where he stays.,7,8,false
+490,慣れる,なれる,N4,word,,to get used to; to grow accustomed to; to become familiar with,学生の時は勉強することになれていた。,I was used to studying when I was a student.,9,8,false
+491,普通,ふつう,N4,word,,normal; ordinary; regular,彼女は普通９時に寝る。,She usually goes to bed at nine.,8,6,false
+492,手伝う,てつだう,N4,word,,to help; to assist; to aid,いつでもお手伝いします。,I am always ready to help you.,5,5,false
+493,成る程,なるほど,N4,word,,I see; that's right; indeed,なるほど彼は若いが、用心深い。,"Indeed he is young, but he is prudent.",8,6,false
+494,下さる,くださる,N4,word,,to give; to confer; to bestow,もう一度言ってくださいますか。,"Could you repeat that, please?",2,3,false
+495,息子,むすこ,N4,word,,son; penis,母親は息子にやかましく言って聞かせた。,The mother whipped sense into her boy.,5,6,false
+496,お子さん,おこさん,N4,word,,child,お子さんは何人おありですか。,How many children do you have?,2,2,false
+497,会場,かいじょう,N4,word,,assembly hall; meeting place; venue,私たちは会場の後ろに座った。,We sat at the back of the hall.,3,5,true
+498,笑う,わらう,N4,word,,to laugh; to smile; to sneer,しかし、彼はめったに笑いませんでした。,But he did not often smile.,7,6,false
+499,運ぶ,はこぶ,N4,word,,to carry; to transport; to move,仕事はすらすらと運んだ。,The work progressed smoothly.,7,5,true
+500,文学,ぶんがく,N4,word,,literature,彼女はフランス文学を専攻している。,She majors in French literature.,4,3,false
+501,光,ひかり,N4,word,,light; illumination; ray,光が世にやって来た。,Light has come into the world.,7,5,false
+502,お見舞い,おみまい,N4,word,,visit (to someone affected by illness or misfortune); call; inquiry (about someone's health),彼女のお見舞いに行こうよ。,Why don't we go and see her in the hospital?,7,6,false
+503,席,せき,N4,word,,"seat; location (of a gathering, etc.); place",この席を見ていてくれませんか。,Can you save this seat for me?,9,8,false
+504,～様,～さま,N4,grammar_pattern,suffix,Mr.; Mrs.; Ms.,,,,,false
+505,ご存知,ごぞんじ,N4,word,,knowing; being aware (of); (an) acquaintance,ご存知だとは思いますが、クオーターしかつかえませんよ。,"This only takes quarters, you know.",7,6,false
+506,下がる,さがる,N4,word,,to come down; to go down; to fall,ランプは天井から下がっていた。,The lamp hung from the ceiling.,2,3,false
+507,字,じ,N4,word,,character (esp. kanji); letter; written text,君は字がうまいね。,"You write very neatly, don't you?",7,5,true
+508,亜細亜,アジア,N4,word,,Asia,アジアにはたくさんの民族がいる。,There are many people in Asia.,10,8,false
+509,褒める,ほめる,N4,word,,to praise; to commend; to compliment,ヘレンはみんなにほめられて顔を赤くした。,Helen blushed at their praise.,9,9,false
+510,空く,すく,N4,word,,to become less crowded; to thin out; to get empty,どの車両がすいていますか。,Which car is less crowded?,7,5,true
+511,我,われ,N4,word,,I; me; oneself,彼も人なり我も人なり。,"What man has done, man can do.",9,8,false
+512,最も,もっとも,N4,word,,most; extremely,ケンは三人のなかでもっとも速く走ります。,Ken runs fastest of the three.,4,6,false
+513,合う,あう,N4,word,,to come together; to merge; to unite,このチョッキは前が合わない。,This waistcoat won't meet at the front.,2,2,false
+514,～代,～だい,N4,grammar_pattern,suffix,~ age; period,,,,,false
+515,最後,さいご,N4,word,,end; conclusion; last,大丈夫、誠実でいれば最後には報われるよ。,I can assure you that honesty pays in the long run.,4,6,false
+516,値段,ねだん,N4,word,,price; cost,このラジオの値段はいくらですか。,What is the price of this radio?,9,7,false
+517,退院,たいいん,N4,word,,leaving hospital; discharge from hospital,彼女は１時間前に退院しました。,She left the hospital an hour ago.,9,7,false
+518,展覧会,てんらんかい,N4,word,,exhibition,私たちは毎年展覧会を開く。,We hold an exhibition every year.,9,8,false
+519,久しぶり,ひさしぶり,N4,word,,a long time (since the last time); first in a long time; it's been a long time,やあビル、随分久しぶりだね。,"I haven't seen you for a long time, Bill.",9,8,false
+520,カーテン,カーテン,N4,word,,curtain; curtains,カーテンが風になびいた。,The curtains blew in the wind.,,,false
+521,汽車,きしゃ,N4,word,,train (esp. a long-distance train); steam train,汽車はまだ着きません。,The train has not arrived yet.,9,8,false
+522,遅れる,おくれる,N4,word,,to be late; to be delayed; to fall behind schedule,アンディはけっしてデートにおくれたことはない。,Andy is never late for a date.,9,8,false
+523,見つかる,みつかる,N4,word,,to be found; to be discovered,運悪く仕事が見つからなかった。,He had no luck in finding work.,2,3,false
+524,召し上がる,めしあがる,N4,word,,to eat; to drink,ここで召し上がりますか、それともお持ち帰りですか。,"Is this to eat here, or to go?",7,6,false
+525,太る,ふとる,N4,word,,to put on weight; to gain weight; to grow fat,あまり太ったのでカラーの前が合わなかった。,He got so stout that his collar did not meet.,4,6,false
+526,注射,ちゅうしゃ,N4,word,,injection; jab; shot,流感の予防ワクチンの注射をした。,I was vaccinated against the flu.,9,7,false
+527,様,さま,N4,word,,Mr; Mrs; Miss,このざまはどうしたんだ。,How did you get into this mess?,4,6,false
+528,～おき,～おき,N4,grammar_pattern,suffix,after every ~,,,,,false
+529,最初,さいしょ,N4,word,,beginning; outset; first,その考えは最初のうちはばかげているように思えた。,The idea seemed absurd at first.,7,7,false
+530,御～,ご～,N4,grammar_pattern,suffix,honorable ~,,,,,false
+531,安心,あんしん,N4,word,,peace of mind; relief; (sense of) security,あいつに仕事を任せておけば安心だ。,You can trust him with any job.,5,5,true
+532,直る,なおる,N4,word,,to get mended; to be repaired; to be fixed,いったい、いつになったらそのケチは直るの？,When will you ever loosen your purse strings?,7,5,false
+533,集める,あつめる,N4,word,,to collect; to assemble; to gather,趣味は切手を集めることです。,My hobby is collecting stamps.,4,5,true
+534,直す,なおす,N4,word,,to repair; to mend; to fix,その本をなおしなさい。,Put the book back where you found it.,7,5,false
+535,続く,つづく,N4,word,,to continue; to last; to go on,ホテルに続く道は狭い。,The road which leads to the hotel is narrow.,7,6,false
+536,先輩,せんぱい,N4,word,,senior (at work or school); superior; elder,私たちは彼をよき先輩として尊敬している。,We respect him as a good senior.,8,8,false
+537,約束,やくそく,N4,word,,promise; agreement; arrangement,自分が約束したことはちゃんと実行するように最善を尽くすべきだ。,You should do your best to carry out your promises.,9,8,false
+538,世話,せわ,N4,word,,care; looking after; help,私たちが留守の間、誰が犬の世話をするの？,Who'll take care of the dog while we're gone?,5,6,false
+539,近所,きんじょ,N4,word,,neighbourhood; neighborhood; vicinity,彼が近所に越してきた。,He moved into my neighborhood.,5,6,false
+540,将来,しょうらい,N4,word,,"future; (future) prospects; bringing (from abroad, another region, etc.)",これを将来使えるように取っておこう。,I'll keep this for future use.,7,7,false
+541,億,おく,N4,word,,"hundred million; 100,000,000; 10^8",１０億人の人たちが英語を話しています。,One billion people speak English.,9,9,false
+542,数学,すうがく,N4,word,,mathematics,数学は彼女の弱点です。,Mathematics is her weak point.,4,3,false
+543,文化,ぶんか,N4,word,,culture; civilization; civilisation,両地域は宗教と文化が違っている。,The two regions differ in religion and culture.,5,4,false
+544,払う,はらう,N4,word,,"to pay (e.g. money, bill); to brush off; to wipe away",払えるかどうか分からないざます。,I'm not sure I can afford it.,9,6,false
+545,習慣,しゅうかん,N4,word,,habit; (social) custom; practice,彼はたばこを吸う習慣をやめた。,He got out of the habit of smoking.,10,8,false
+546,焼ける,やける,N4,word,,to burn; to burn down; to go down in flames,このトーストはよく焼けていません。,This toast is not done enough.,9,6,false
+547,君,きみ,N4,word,,you; buddy; pal,宿題を忘れるなんて君は不注意だった。,It was careless of you to forget your homework.,9,8,false
+548,冷える,ひえる,N4,word,,to grow cold; to get chilly; to cool down,冷えたビールがあればたまらないね。,A cold beer would hit the spot!,9,6,false
+549,点く,つく,N4,word,,"to be lit (of a lamp, burner, etc.); to catch fire; to ignite",灯りが一晩中ついている。,The lights have been burning all night.,7,5,false
+550,この間,このあいだ,N4,word,,the other day; lately; recently,この間の台風で、時速２００キロの風が吹きました。,"In the last typhoon, the wind blew at over 200 kilometers per hour!",2,3,false
+551,格好,かっこう,N4,word,,shape; form; figure,あの少年は格好がいい。,The young man is a handsome figure.,8,6,false
+552,構う,かまう,N4,word,,to mind; to care about; to be concerned about,どうか私にかまわないでください。,Please don't mind me.,7,6,false
+553,続ける,つづける,N4,word,,to continue; to keep up; to keep on,ケンはその歌を歌い続けた。,Ken kept on singing that song.,7,6,false
+554,落とす,おとす,N4,word,,to drop; to lose; to let fall,彼は花瓶を落とした。,He dropped a vase.,7,5,false
+555,明日,あした,N4,word,,tomorrow; near future,あしたは一日中ひまです。,I'll be free all day tomorrow.,4,5,false
+556,出発,しゅっぱつ,N4,word,,departure; leaving; setting off,すぐに出発した方がいいですよ。,You had better depart at once.,4,5,false
+557,拝見,はいけん,N4,word,,seeing; looking at,パスポートを拝見できますか。,"May I see your passport, please?",7,6,false
+558,割れる,われる,N4,word,,to break; to be smashed; to split,プラスチックは割れにくい。,Plastic does not break easily.,9,6,false
+559,背中,せなか,N4,word,,back (of the body),このブラウスはボタンが背中にある。,This blouse buttons at the back.,5,6,false
+560,新聞社,しんぶんしゃ,N4,word,,newspaper company,どちらの新聞社にお勤めですか。,Which newspaper do you work for?,6,7,false
+561,苛める,いじめる,N4,word,,to ill-treat; to bully; to torment,私は彼をいじめたことを後悔した。,I felt bad about picking on him.,9,9,false
+562,回る、回す,まわる、まわす,N4,word,,to go around; to revolve,子どもが車を回す,The child is spinning the top,5,6,false
+563,～君,～くん,N4,grammar_pattern,suffix,Mr. (junior) ~; master ~,,,,,false
+564,仰る,おっしゃる,N4,word,,to say; to speak; to tell,ここではどんどん意見をおっしゃってかまいません。,You can speak out freely here.,9,8,false
+565,眠い,ねむい,N4,word,,sleepy; drowsy; somnolent,彼は眠くて瞼が重かった。,His eyes were heavy with sleep.,9,8,false
+566,濡れる,ぬれる,N4,word,,to get wet,ぬれた衣装が彼女の体にくっついていた。,Wet clothes clung to her body.,9,9,false
+567,倒れる,たおれる,N4,word,,"to fall (over, down); to collapse; to take a fall",彼は横にばったり倒れた。,He fell flat on the floor.,9,8,false
+568,スーパー (マーケット),スーパー (マーケット),N4,word,,supermarket,スーパーはどこ?,Where is the supermarket?,,,false
+569,アクセサリー,アクセサリー,N4,word,,"accessory (fashion); jewelry; accessory (audio, car, camera, etc.)",この服にはどんなアクセサリーを付けるの？,What sort of jewelry are you going to wear with this dress?,,,false
+570,考える,かんがえる,N4,word,,"to think (about, of); to think over; to ponder",あなたは家族の事を考えるべきです。,You must think of your family.,4,8,true
+571,向かう,むかう,N4,word,,to face; to go towards; to head towards,あなたは何処へ向かっているのですか。,Where are you bound for?,4,6,false
+572,自由,じゆう,N4,word,,freedom; liberty,お金を使うも貯めるも自由にしなさい。,You may spend or save at will.,5,6,false
+573,仕方,しかた,N4,word,,way; method; means,あなたはチェスの仕方を知っていますか。,Do you know how to play chess?,4,6,true
+574,首,くび,N4,word,,neck; head; dismissal (from a job),鳥は首をひょいと水に浸した。,The bird dipped its head into the water.,7,6,false
+575,程,ほど,N4,word,,extent; degree; measure,ここから３キロほど川上に村が１つある。,There is a village about three kilometers up the river from here.,9,6,false
+576,代わり,かわり,N4,word,,substitute; replacement; substituting,自分で行く代わりに手紙を送りました。,"Instead of going myself, I sent a letter.",2,5,true
+577,失敗,しっぱい,N4,word,,failure; mistake; blunder,１度や２度の失敗はだれにでもある。,Everybody fails once or twice.,9,8,false
+578,工業,こうぎょう,N4,word,,(manufacturing) industry,７月の工業生産は急増した。,Industrial production rose sharply in July.,7,5,true
+579,移る,うつる,N4,word,,to move (house); to transfer (department); to change the target of interest or concern,枝葉末節の議論はもうそろそろ止めにして、本筋の話に移りませんか。,Why don't we stop arguing over these piddling matters and get to the issues at hand?,9,6,false
+580,スーツケース,スーツケース,N4,word,,suitcase,私は彼にスーツケースを運ばせた。,I made him carry the suitcase.,,,false
+581,卑下,ひげ,N4,word,,self-abasement; self-depreciation; humility,卑下も自慢のうち。,Too much humility is pride.,7,7,false
+582,研究室,けんきゅうしつ,N4,word,,laboratory; seminar room; professor's office,彼は自分の研究室で実験を行っている。,He is carrying out experiments in his laboratory.,10,9,true
+583,工場,こうじょう,N4,word,,factory; plant; mill,その工場は玩具を製造している。,The factory manufactures toys.,5,6,true
+584,紹介,しょうかい,N4,word,,introduction; presentation; referral,あなたを私の両親に紹介したい。,I want you to meet my parents.,9,9,false
+585,けれど,けれど,N4,word,,but; however; although,ちょっとお話ししたいのですけれど。,I'd like to speak to you for a moment.,,,false
+586,船,ふね,N4,word,,ship; boat; watercraft,彼らは船を岸に引き上げた。,They drew their boat on the beach.,7,6,false
+587,動く,うごく,N4,word,,to move; to stir; to shift,まだ動くうちに売ってしまわなきゃ。,I should sell it while it still runs.,4,3,true
+588,～(に) ついて,～(に) ついて,N4,grammar_pattern,suffix,about; concerning,,,,,false
+589,コンサート,コンサート,N4,word,,concert,コンサートはどうだった？,How did you enjoy the concert?,,,false
+590,虫,むし,N4,word,,insect; bug; cricket,鳥は虫を探していた。,The bird was looking for worms.,9,6,false
+591,優しい,やさしい,N4,word,,tender; kind; gentle,彼の優しい言葉で彼女の気持ちが和らいだ。,She melted at his kind words.,7,6,false
+592,コンピュータ,コンピュータ,N4,word,,computer,あ、またコンピューターが固まっちゃったよ。,Argh! My computer froze up again.,,,false
+593,植える,うえる,N4,word,,to plant; to grow; to raise,私は庭にバラを植えた。,I planted roses in the garden.,9,6,false
+594,両方,りょうほう,N4,word,,both; both sides; both parties,この手袋は両方がそろっていない。,Their gloves are not in pairs.,5,6,false
+595,汚れる,よごれる,N4,word,,to get dirty; to become dirty; to become sullied,この部屋の空気は汚れている。,The air in this room is foul.,9,8,false
+596,水泳,すいえい,N4,word,,swimming,水泳が私の楽しみの１つです。,Swimming is one thing I enjoy.,8,6,false
+597,経験,けいけん,N4,word,,experience,この仕事では経験がものを言う。,Experience counts in this job.,8,6,false
+598,勝つ,かつ,N4,word,,to win; to gain victory,この病気に勝てる人は少ない。,Not many survive this disease.,7,6,false
+599,砂,すな,N4,word,,sand; grit; fine gravel,後ろ足で砂をかけるようなことをした。,He raised his heel against me.,9,8,false
+600,警察,けいさつ,N4,word,,police; police officer; police station,その場合には警察を呼びなさい。,"In that case, call the police.",9,8,false
+601,取り替える,とりかえる,N4,word,,to exchange; to swap; to barter,これを青いのと取り替えてください。,Please change this for a blue one.,8,6,false
+602,急ぐ,いそぐ,N4,word,,to hurry; to rush; to hasten,ニックはバスに間に合うように急いだ。,Nick hurried to catch the bus.,7,6,true
+603,簡単,かんたん,N4,word,,simple; easy; uncomplicated,テニスをすることは私には簡単だ。,Playing tennis is easy for me.,10,8,false
+604,参る,まいる,N4,word,,to go; to come; to call,本当に参りましたね。,I'm really confused.,7,6,false
+605,全然,ぜんぜん,N4,word,,(not) at all; (not) in the slightest; wholly,あなたの作文は全然だめだというわけではない。,Your composition is not altogether bad.,7,6,false
+606,特別,とくべつ,N4,word,,special; particular; extraordinary,特別価格の見積りです。,We have quoted special prices.,8,6,true
+607,復習,ふくしゅう,N4,word,,review (of learned material); revision,その課の復習をしましたか。,Have you gone over the lesson?,10,7,false
+608,間に合う,まにあう,N4,word,,"to be in time (for); to serve (suit, meet) the purpose; to be good enough",これで当分は間に合うでしょう。,This will do for the time being.,3,3,false
+609,役に立つ,やくにたつ,N4,word,,to be helpful; to be useful,それ以上はお役に立てません。,Beyond that I cannot help you.,5,6,false
+610,もう直ぐ,もうすぐ,N4,word,,soon; shortly; before long,もうすぐ雨が降りそうだ。,It is going to rain very soon.,7,5,false
+611,真中,まなか,N4,word,,middle; centre; center,ケーキが膨らまなかった。,My cake didn't rise.,4,5,false
+612,戻る,もどる,N4,word,,to turn back (e.g. half-way); to return; to go back,やってしまったことは元に戻らない。,What is done cannot be undone.,9,8,false
+613,研究,けんきゅう,N4,word,,research; study; investigation,私はエイズの研究に従事している。,I am engaged in AIDS research.,10,8,true
+614,ケーキ,ケーキ,N4,word,,cake,ケイトはケーキの作り方を知っています。,Kate knows how to make a cake.,,,false
+615,草,くさ,N4,word,,grass; weed; herb,月には草が生えて無い。,There is no grass on the moon.,9,5,false
+616,込む,こむ,N4,word,,to be crowded; to be packed; to be congested,今晩は列車がとても込んでいる。,The train is very crowded this evening.,4,5,false
+617,この頃,このごろ,N4,word,,these days; nowadays; now,このごろ少しも見ないです。,I have seen nothing of him lately.,9,8,false
+618,訪ねる,たずねる,N4,word,,to visit; to call on; to pay a visit to,いつでも私のオフィスを訪ねなさい。,Call at my office at any time.,9,9,false
+619,下げる,さげる,N4,word,,to hang; to suspend; to wear (e.g. decoration),ラジオの音を下げてくれませんか。,Could you turn down the radio?,2,3,false
+620,花見,はなみ,N4,word,,cherry blossom viewing; flower viewing,お花見に行きませんか？,Why don't we go and see the cherry blossoms?,5,5,false
+621,途中,とちゅう,N4,word,,on the way; en route; in the middle of,途中であきらめるな。,Don't give up halfway.,7,6,false
+622,入院,にゅういん,N4,word,,hospitalization; hospitalisation,入院の受付窓口はどこですか。,Where is the admission's office?,5,6,false
+623,乗り換える,のりかえる,N4,word,,"to transfer (trains); to change (bus, train); to change (to another ideology, party, company, etc.)",東京駅で列車を乗り換えなさい。,Change trains at Tokyo Station.,9,7,false
+624,別れる,わかれる,N4,word,,to part (usu. of people); to part from; to part with,あなたが彼女と別れるのは賢明である。,You will do well to leave her.,7,5,true
+625,～町,～ちょう,N4,grammar_pattern,suffix,the town of ~,,,,,false
+626,安全,あんぜん,N4,word,,safety; security,君は自分の安全にもっと気を配るべきだ。,You should be more thoughtful of your safety.,5,6,false
+627,看護婦,かんごふ,N4,word,,(female) nurse,なぜ看護婦になりたいのですか。,Why do you want to be a nurse?,10,9,false
+628,見物,けんぶつ,N4,word,,sightseeing; watching; viewing,私達は横浜を見物した。,We did the sights of Yokohama.,3,3,false
+629,相談,そうだん,N4,word,,consultation; discussion; discussing,彼女は弁護士と相談した。,She conferred with her lawyer.,8,6,false
+630,ガソリンスタンド,ガソリンスタンド,N4,word,,gas station; petrol station; filling station,この辺にガソリンスタンドはありますか。,Is there a gas station around here?,,,false
+631,テニス,テニス,N4,word,,tennis,１日中テニスをしていたのだから。,He was playing tennis all day.,,,false
+632,眠る,ねむる,N4,word,,to sleep; to die; to rest (in peace),彼は今地下に眠っている。,He is dead and buried now.,9,8,false
+633,上がる,あがる,N4,word,,to rise; to go up; to come up,明日それをいただきに上がります。,I will call for it tomorrow.,2,3,false
+634,翻訳,ほんやく,N4,word,,translation; deciphering; decoding,彼女はそれを一語一語翻訳した。,She translated it word for word.,10,8,false
+635,食事,しょくじ,N4,word,,"meal (e.g. lunch, dinner); diet",彼女はやせるために食事を制限した。,She went on a reducing diet.,4,5,false
+636,お陰,おかげ,N4,word,,grace (of God); benevolence (of Buddha); blessing,私が今日あるのは両親のおかげである。,I owe what I am to my parents.,9,6,false
+637,嬢,じょう,N4,word,,unmarried woman; Miss; -ess,田中嬢は長年アメリカにいたので英語を話すのが非常にうまい。,"Having been in America for many years, Miss Tanaka is a very good speaker of English.",9,9,false
+638,湯,ゆ,N4,word,,hot water; hot bath; hot spring,砂糖は湯に入れると溶ける。,Sugar dissolves in hot water.,9,8,false
+639,競争,きょうそう,N4,word,,competition; contest; rivalry,十中八九、彼が競争に勝つでしょう。,"In nine cases out of ten, he will win the race.",9,7,false
+640,会議,かいぎ,N4,word,,meeting; conference; session,会議に彼は現れましたか。,Did he show up at the meeting?,5,6,false
+641,湖,みずうみ,N4,word,,lake,湖の深さはどのくらいですか。,What is the depth of the lake?,9,8,false
+642,集まる,あつまる,N4,word,,to gather; to collect; to assemble,私達は先生の前に集まった。,We gathered around the teacher.,4,5,true
+643,～にくい,～にくい,N4,grammar_pattern,suffix,difficult to do ~,,,,,false
+644,生活,せいかつ,N4,word,,life; living; livelihood,収入に応じた生活をするように。,You should try to live within your means.,4,5,false
+645,糸,いと,N4,word,,thread; yarn; string,おばあちゃんは身をかがめて糸の付いた針を拾った。,My grandma stooped down and picked up a needle and thread.,9,6,false
+646,関係,かんけい,N4,word,,relation; relationship; connection,これとあれはどういう関係があるの。,How is this connected to that?,7,6,false
+647,ピアノ,ピアノ,N4,word,,piano (instrument); piano (dynamic),誰かがピアノを弾いている。,Somebody is playing the piano.,,,false
+648,～目,～め,N4,grammar_pattern,suffix,number ~ sequence; ~nd; ~th,,,,,false
+649,番組,ばんぐみ,N4,word,,program (e.g. TV); programme,今晩どんな番組がありますか。,What's on the air this evening?,7,7,false
+650,急,きゅう,N4,word,,sudden; abrupt; unexpected,この川の流れは急だ。,The current of this river is rapid.,7,6,true
+651,棚,たな,N4,word,,shelf; ledge; rack,その本はいちばん上の棚に置いてください。,Put the book on the top shelf.,9,9,false
+652,木綿,もめん,N4,word,,cotton (material); red silk-cotton tree (Bombax ceiba),このブラウスは木綿製です。,This blouse is cotton.,8,7,false
+653,輸出,ゆしゅつ,N4,word,,export; exportation; efferent,オーストラリアは多くの羊毛を輸出している。,Australia exports a lot of wool.,7,6,false
+654,タイプ,タイプ,N4,word,,type; kind; sort,こういうタイプの人はおもしろくない。,That type of person is dull.,,,false
+655,修理,しゅうり,N4,word,,repair; mending; fixing,その車は修理する価値がない。,The car isn't worth repairing.,8,6,false
+656,嬉しい,うれしい,N4,word,,happy; glad; pleased,あなたに再会できてうれしい。,I am pleased to see you again.,9,9,false
+657,アルコール,アルコール,N4,word,,alcohol; alcoholic drink; alcohol,このビールはアルコール分が５％だ。,This beer contains 5% alcohol.,,,false
+658,ソフト,ソフト,N4,word,,soft; software; soft hat,スミスさんはソフトな語り口の人物です。,Mr Smith is a softly-spoken person.,,,false
+659,神社,じんじゃ,N4,word,,Shinto shrine,京都には多くの神社がある。,There are many shrines in Kyoto.,5,5,false
+660,大分,だいぶ,N4,word,,considerably; greatly; a lot,だいぶ痛みがなくなりました。,The pain has mostly gone away.,3,3,false
+661,楽しみ,たのしみ,N4,word,,enjoyment; pleasure; amusement,お便り楽しみにお待ちしております。,I am looking forward to hearing from you.,7,6,true
+662,趣味,しゅみ,N4,word,,hobby; pastime; tastes,趣味については話しましたか？,Did you talk about your hobby?,8,8,false
+663,電報,でんぽう,N4,word,,telegram,私は、彼女から電報を受け取った。,I received a telegram from her.,7,5,false
+664,家内,かない,N4,word,,(my) wife; inside the home; one's family,家内は海外旅行中で、よく電話をかけてくる。,"My wife often rings me up, while she travels abroad.",4,4,false
+665,指,ゆび,N4,word,,finger; toe; digit,ドアに指をはさみました。,I caught my finger in the door.,4,5,false
+666,此れから,これから,N4,word,,from now on; after this; in the future,これからは決してうそをつきません。,I will never tell a lie from now on.,9,9,false
+667,偶に,たまに,N4,word,,occasionally; once in a while; now and then,たまには会いに来て下さい。,Come and see me once in a while.,9,8,false
+668,社会,しゃかい,N4,word,,society; public; community,彼の一生は社会の下積みで終わった。,He lived and died in obscurity.,4,5,true

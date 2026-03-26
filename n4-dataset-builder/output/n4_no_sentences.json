@@ -1,0 +1,598 @@
+[
+  {
+    "id": 117,
+    "word": "パート (タイム)",
+    "all_forms": [
+      "パート (タイム)"
+    ],
+    "reading": "パート (タイム)",
+    "all_readings": [
+      "パート (タイム)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "part time (esp. female part time employees)"
+    ],
+    "all_meanings": [
+      "part time (esp. female part time employees)"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 125,
+    "word": "建て",
+    "all_forms": [
+      "建て"
+    ],
+    "reading": "だて",
+    "all_readings": [
+      "～だて"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "indicates storeys, structures, or materials used in a building",
+      "indicates denomination"
+    ],
+    "all_meanings": [
+      "indicates storeys, structures, or materials used in a building",
+      "indicates denomination"
+    ],
+    "senses": [
+      {
+        "pos": [],
+        "meanings": [
+          "indicates storeys, structures, or materials used in a building"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [],
+        "meanings": [
+          "indicates denomination"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 155,
+    "word": "けんかする",
+    "all_forms": [
+      "けんかする"
+    ],
+    "reading": "けんかする",
+    "all_readings": [
+      "けんかする"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "quarrel"
+    ],
+    "all_meanings": [
+      "quarrel"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 220,
+    "word": "お祭り",
+    "all_forms": [
+      "お祭り"
+    ],
+    "reading": "おまつり",
+    "all_readings": [
+      "おまつり"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "festival",
+      "feast",
+      "carnival"
+    ],
+    "all_meanings": [
+      "festival",
+      "feast",
+      "carnival",
+      "matsuri"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "festival",
+          "feast",
+          "carnival",
+          "matsuri"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 246,
+    "word": "けがする",
+    "all_forms": [
+      "けがする"
+    ],
+    "reading": "けがする",
+    "all_readings": [
+      "けがする"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "injury (to animate object)",
+      "hurt"
+    ],
+    "all_meanings": [
+      "injury (to animate object)",
+      "hurt"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 288,
+    "word": "お祝い",
+    "all_forms": [
+      "お祝い"
+    ],
+    "reading": "おいわい",
+    "all_readings": [
+      "おいわい"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "congratulation",
+      "congratulations",
+      "celebration"
+    ],
+    "all_meanings": [
+      "congratulation",
+      "congratulations",
+      "celebration",
+      "festival",
+      "congratulatory gift",
+      "present"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "congratulation",
+          "congratulations",
+          "celebration",
+          "festival"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "congratulatory gift",
+          "present"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 315,
+    "word": "チェックする",
+    "all_forms": [
+      "チェックする"
+    ],
+    "reading": "チェックする",
+    "all_readings": [
+      "チェックする"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "check"
+    ],
+    "all_meanings": [
+      "check"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 338,
+    "word": "気持ち",
+    "all_forms": [
+      "気持ち"
+    ],
+    "reading": "きもち",
+    "all_readings": [
+      "きもち"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "feeling",
+      "sensation",
+      "mood"
+    ],
+    "all_meanings": [
+      "feeling",
+      "sensation",
+      "mood",
+      "state of mind",
+      "preparedness",
+      "readiness",
+      "attitude",
+      "thought",
+      "sentiment",
+      "consideration",
+      "solicitude",
+      "gratitude",
+      "slightly",
+      "a bit",
+      "a little"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "feeling",
+          "sensation",
+          "mood",
+          "state of mind"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "preparedness",
+          "readiness",
+          "attitude"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "thought",
+          "sentiment",
+          "consideration",
+          "solicitude",
+          "gratitude"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [
+          "noun",
+          "adverb"
+        ],
+        "meanings": [
+          "slightly",
+          "a bit",
+          "a little"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 392,
+    "word": "びっくりする",
+    "all_forms": [
+      "びっくりする"
+    ],
+    "reading": "びっくりする",
+    "all_readings": [
+      "びっくりする"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "to be surprised"
+    ],
+    "all_meanings": [
+      "to be surprised"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 448,
+    "word": "堅",
+    "all_forms": [
+      "堅",
+      "硬",
+      "固い"
+    ],
+    "reading": "けん",
+    "all_readings": [
+      "かたい"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "strength",
+      "solidity",
+      "firmness"
+    ],
+    "all_meanings": [
+      "strength",
+      "solidity",
+      "firmness",
+      "armour",
+      "armor"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "strength",
+          "solidity",
+          "firmness"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "armour",
+          "armor"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 459,
+    "word": "専門",
+    "all_forms": [
+      "専門"
+    ],
+    "reading": "せんもん",
+    "all_readings": [
+      "せんもん"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "speciality",
+      "specialty",
+      "special subject of study"
+    ],
+    "all_meanings": [
+      "speciality",
+      "specialty",
+      "special subject of study",
+      "area of expertise",
+      "(one's) field",
+      "(one's) major",
+      "sole interest",
+      "single focus",
+      "concentrating exclusively on",
+      "doing exclusively",
+      "sticking to"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "speciality",
+          "specialty",
+          "special subject of study",
+          "area of expertise",
+          "(one's) field",
+          "(one's) major"
+        ],
+        "examples": []
+      },
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "sole interest",
+          "single focus",
+          "concentrating exclusively on",
+          "doing exclusively",
+          "sticking to"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 476,
+    "word": "昼休み",
+    "all_forms": [
+      "昼休み"
+    ],
+    "reading": "ひるやすみ",
+    "all_readings": [
+      "ひるやすみ"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "lunch break",
+      "noon recess",
+      "noon rest period"
+    ],
+    "all_meanings": [
+      "lunch break",
+      "noon recess",
+      "noon rest period"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun",
+          "adverb"
+        ],
+        "meanings": [
+          "lunch break",
+          "noon recess",
+          "noon rest period"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 562,
+    "word": "回る、回す",
+    "all_forms": [
+      "回る、回す"
+    ],
+    "reading": "まわる、まわす",
+    "all_readings": [
+      "まわる、まわす"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "to go around",
+      "to revolve"
+    ],
+    "all_meanings": [
+      "to go around",
+      "to revolve"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 568,
+    "word": "スーパー (マーケット)",
+    "all_forms": [
+      "スーパー (マーケット)"
+    ],
+    "reading": "スーパー (マーケット)",
+    "all_readings": [
+      "スーパー (マーケット)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "supermarket"
+    ],
+    "all_meanings": [
+      "supermarket"
+    ],
+    "senses": [],
+    "sentences": []
+  },
+  {
+    "id": 585,
+    "word": "けれど",
+    "all_forms": [
+      "けれど",
+      "けれども"
+    ],
+    "reading": "けれど",
+    "all_readings": [
+      "けれど",
+      "けれども"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "but",
+      "however",
+      "although"
+    ],
+    "all_meanings": [
+      "but",
+      "however",
+      "although"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "conjunction",
+          "particle"
+        ],
+        "meanings": [
+          "but",
+          "however",
+          "although"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  },
+  {
+    "id": 611,
+    "word": "真中",
+    "all_forms": [
+      "真中"
+    ],
+    "reading": "まなか",
+    "all_readings": [
+      "まんなか"
+    ],
+    "level": "N4",
+    "type": "word",
+    "primary_meanings": [
+      "middle",
+      "centre",
+      "center"
+    ],
+    "all_meanings": [
+      "middle",
+      "centre",
+      "center",
+      "midpoint",
+      "heart"
+    ],
+    "senses": [
+      {
+        "pos": [
+          "noun"
+        ],
+        "meanings": [
+          "middle",
+          "centre",
+          "center",
+          "midpoint",
+          "heart"
+        ],
+        "examples": []
+      }
+    ],
+    "sentences": []
+  }
+]

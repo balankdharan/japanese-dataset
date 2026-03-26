@@ -10,7 +10,7 @@
 const fs = require("fs");
 
 const INPUT_FILE = "./output/n5_complete.json";
-const KANJI_FILE = "./jlpt-kanji.json";
+const KANJI_FILE = "../jlpt-kanji.json";
 const OUTPUT_FILE = "./output/n5_final.json";
 
 // ── Extract kanji characters from a string ────────────

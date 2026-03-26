@@ -1,0 +1,11726 @@
+[
+  {
+    "id": 1,
+    "word": "踏む",
+    "all_forms": [
+      "踏む"
+    ],
+    "reading": "ふむ",
+    "all_readings": [
+      "ふむ"
+    ],
+    "meanings": [
+      "to step on",
+      "to tread on"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 2,
+    "word": "～区",
+    "all_forms": [
+      "～区"
+    ],
+    "reading": "～く",
+    "all_readings": [
+      "～く"
+    ],
+    "meanings": [
+      "~ district",
+      "~ ward",
+      "~ borough"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 3,
+    "word": "すっと",
+    "all_forms": [
+      "すっと"
+    ],
+    "reading": "すっと",
+    "all_readings": [
+      "すっと"
+    ],
+    "meanings": [
+      "straight",
+      "quickly"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 4,
+    "word": "盗む",
+    "all_forms": [
+      "盗む"
+    ],
+    "reading": "ぬすむ",
+    "all_readings": [
+      "ぬすむ"
+    ],
+    "meanings": [
+      "to steal; to rob"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 5,
+    "word": "大抵",
+    "all_forms": [
+      "大抵"
+    ],
+    "reading": "たいてい",
+    "all_readings": [
+      "たいてい"
+    ],
+    "meanings": [
+      "generally",
+      "usually"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 6,
+    "word": "とうとう",
+    "all_forms": [
+      "とうとう"
+    ],
+    "reading": "とうとう",
+    "all_readings": [
+      "とうとう"
+    ],
+    "meanings": [
+      "finally",
+      "at last"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 7,
+    "word": "ガソリン",
+    "all_forms": [
+      "ガソリン"
+    ],
+    "reading": "ガソリン",
+    "all_readings": [
+      "ガソリン"
+    ],
+    "meanings": [
+      "gasoline",
+      "petrol"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 8,
+    "word": "鳴る",
+    "all_forms": [
+      "鳴る"
+    ],
+    "reading": "なる",
+    "all_readings": [
+      "なる"
+    ],
+    "meanings": [
+      "to sound",
+      "to ring (v.i.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 9,
+    "word": "しっかり",
+    "all_forms": [
+      "しっかり"
+    ],
+    "reading": "しっかり",
+    "all_readings": [
+      "しっかり"
+    ],
+    "meanings": [
+      "firmly",
+      "steady"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 10,
+    "word": "生きる",
+    "all_forms": [
+      "生きる"
+    ],
+    "reading": "いきる",
+    "all_readings": [
+      "いきる"
+    ],
+    "meanings": [
+      "to live"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 11,
+    "word": "苦い",
+    "all_forms": [
+      "苦い"
+    ],
+    "reading": "にがい",
+    "all_readings": [
+      "にがい"
+    ],
+    "meanings": [
+      "bitter"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 12,
+    "word": "沸く",
+    "all_forms": [
+      "沸く"
+    ],
+    "reading": "わく",
+    "all_readings": [
+      "わく"
+    ],
+    "meanings": [
+      "to boil",
+      "to grow hot"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 13,
+    "word": "意見",
+    "all_forms": [
+      "意見"
+    ],
+    "reading": "いけん",
+    "all_readings": [
+      "いけん"
+    ],
+    "meanings": [
+      "opinion",
+      "view",
+      "idea"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 14,
+    "word": "やはり",
+    "all_forms": [
+      "やはり",
+      "やっぱり"
+    ],
+    "reading": "やはり",
+    "all_readings": [
+      "やはり",
+      "やっぱり"
+    ],
+    "meanings": [
+      "as I thought",
+      "absolutely"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 15,
+    "word": "漫画",
+    "all_forms": [
+      "漫画"
+    ],
+    "reading": "まんが",
+    "all_readings": [
+      "まんが"
+    ],
+    "meanings": [
+      "comic (book)",
+      "cartoon"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 16,
+    "word": "ステレオ",
+    "all_forms": [
+      "ステレオ"
+    ],
+    "reading": "ステレオ",
+    "all_readings": [
+      "ステレオ"
+    ],
+    "meanings": [
+      "stereo"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 17,
+    "word": "医学",
+    "all_forms": [
+      "医学"
+    ],
+    "reading": "いがく",
+    "all_readings": [
+      "いがく"
+    ],
+    "meanings": [
+      "medical science"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 18,
+    "word": "テキスト",
+    "all_forms": [
+      "テキスト"
+    ],
+    "reading": "テキスト",
+    "all_readings": [
+      "テキスト"
+    ],
+    "meanings": [
+      "text; text book"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 19,
+    "word": "～月",
+    "all_forms": [
+      "～月"
+    ],
+    "reading": "～つき",
+    "all_readings": [
+      "～つき"
+    ],
+    "meanings": [
+      "month"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 20,
+    "word": "折る",
+    "all_forms": [
+      "折る"
+    ],
+    "reading": "おる",
+    "all_readings": [
+      "おる"
+    ],
+    "meanings": [
+      "to snap",
+      "to break; to bend"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 21,
+    "word": "～会",
+    "all_forms": [
+      "～会"
+    ],
+    "reading": "～かい",
+    "all_readings": [
+      "～かい"
+    ],
+    "meanings": [
+      "~ meeting"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 22,
+    "word": "うかがう",
+    "all_forms": [
+      "うかがう"
+    ],
+    "reading": "うかがう",
+    "all_readings": [
+      "うかがう"
+    ],
+    "meanings": [
+      "to ask"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 23,
+    "word": "聞こえる",
+    "all_forms": [
+      "聞こえる"
+    ],
+    "reading": "きこえる",
+    "all_readings": [
+      "きこえる"
+    ],
+    "meanings": [
+      "to be heard",
+      "to be audible"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 24,
+    "word": "僕",
+    "all_forms": [
+      "僕"
+    ],
+    "reading": "ぼく",
+    "all_readings": [
+      "ぼく"
+    ],
+    "meanings": [
+      "I (used by men towards those of equal or lower status)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 25,
+    "word": "必ず",
+    "all_forms": [
+      "必ず"
+    ],
+    "reading": "かならず",
+    "all_readings": [
+      "かならず"
+    ],
+    "meanings": [
+      "surely",
+      "certainly"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 26,
+    "word": "壊す",
+    "all_forms": [
+      "壊す"
+    ],
+    "reading": "こわす",
+    "all_readings": [
+      "こわす"
+    ],
+    "meanings": [
+      "to break",
+      "to break down"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 27,
+    "word": "怒る",
+    "all_forms": [
+      "怒る"
+    ],
+    "reading": "おこる",
+    "all_readings": [
+      "おこる"
+    ],
+    "meanings": [
+      "to get angry; to scold angrily"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 28,
+    "word": "床屋",
+    "all_forms": [
+      "床屋"
+    ],
+    "reading": "とこや",
+    "all_readings": [
+      "とこや"
+    ],
+    "meanings": [
+      "barber's (shop)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 29,
+    "word": "オートバイ",
+    "all_forms": [
+      "オートバイ"
+    ],
+    "reading": "オートバイ",
+    "all_readings": [
+      "オートバイ"
+    ],
+    "meanings": [
+      "motorcycle (lit: auto-bi(ke))"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 30,
+    "word": "運動",
+    "all_forms": [
+      "運動"
+    ],
+    "reading": "うんどうする",
+    "all_readings": [
+      "うんどうする"
+    ],
+    "meanings": [
+      "exercise"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 31,
+    "word": "止む",
+    "all_forms": [
+      "止む"
+    ],
+    "reading": "やむ",
+    "all_readings": [
+      "やむ"
+    ],
+    "meanings": [
+      "to cease",
+      "to stop"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 32,
+    "word": "もし",
+    "all_forms": [
+      "もし"
+    ],
+    "reading": "もし",
+    "all_readings": [
+      "もし"
+    ],
+    "meanings": [
+      "if"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 33,
+    "word": "表",
+    "all_forms": [
+      "表"
+    ],
+    "reading": "おもて",
+    "all_readings": [
+      "おもて"
+    ],
+    "meanings": [
+      "surface; front; outside"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 34,
+    "word": "大学生",
+    "all_forms": [
+      "大学生"
+    ],
+    "reading": "だいがくせい",
+    "all_readings": [
+      "だいがくせい"
+    ],
+    "meanings": [
+      "college student",
+      "university student"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 35,
+    "word": "運転手",
+    "all_forms": [
+      "運転手"
+    ],
+    "reading": "うんてんしゅ",
+    "all_readings": [
+      "うんてんしゅ"
+    ],
+    "meanings": [
+      "driver (by occupation)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 36,
+    "word": "予習",
+    "all_forms": [
+      "予習"
+    ],
+    "reading": "よしゅう",
+    "all_readings": [
+      "よしゅう"
+    ],
+    "meanings": [
+      "preparation of lessons (for class)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 37,
+    "word": "心配",
+    "all_forms": [
+      "心配"
+    ],
+    "reading": "しんぱいする",
+    "all_readings": [
+      "しんぱいする"
+    ],
+    "meanings": [
+      "worry",
+      "concern"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 38,
+    "word": "別",
+    "all_forms": [
+      "別"
+    ],
+    "reading": "べつ",
+    "all_readings": [
+      "べつ"
+    ],
+    "meanings": [
+      "distinction",
+      "different"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 39,
+    "word": "非常に",
+    "all_forms": [
+      "非常に"
+    ],
+    "reading": "ひじょうに",
+    "all_readings": [
+      "ひじょうに"
+    ],
+    "meanings": [
+      "extremely; very"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 40,
+    "word": "お宅",
+    "all_forms": [
+      "お宅"
+    ],
+    "reading": "おたく",
+    "all_readings": [
+      "おたく"
+    ],
+    "meanings": [
+      "(someone else's) house; home -- polite word for 家 (いえ) --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 41,
+    "word": "柔らかい",
+    "all_forms": [
+      "柔らかい"
+    ],
+    "reading": "やわらかい",
+    "all_readings": [
+      "やわらかい"
+    ],
+    "meanings": [
+      "soft (in reference to texture)",
+      "tender"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 42,
+    "word": "拾う",
+    "all_forms": [
+      "拾う"
+    ],
+    "reading": "ひろう",
+    "all_readings": [
+      "ひろう"
+    ],
+    "meanings": [
+      "to pick up (something)",
+      "to find"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 43,
+    "word": "～ございます",
+    "all_forms": [
+      "～ございます"
+    ],
+    "reading": "～ございます",
+    "all_readings": [
+      "～ございます"
+    ],
+    "meanings": [
+      "to be (polite)",
+      "to exist"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 44,
+    "word": "気",
+    "all_forms": [
+      "気"
+    ],
+    "reading": "き",
+    "all_readings": [
+      "き"
+    ],
+    "meanings": [
+      "spirit",
+      "mood"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 45,
+    "word": "比べる",
+    "all_forms": [
+      "比べる"
+    ],
+    "reading": "くらべる",
+    "all_readings": [
+      "くらべる"
+    ],
+    "meanings": [
+      "to compare"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 46,
+    "word": "ほとんど",
+    "all_forms": [
+      "ほとんど"
+    ],
+    "reading": "ほとんど",
+    "all_readings": [
+      "ほとんど"
+    ],
+    "meanings": [
+      "mostly",
+      "almost"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 47,
+    "word": "つもり",
+    "all_forms": [
+      "つもり"
+    ],
+    "reading": "つもり",
+    "all_readings": [
+      "つもり"
+    ],
+    "meanings": [
+      "intention",
+      "plan"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 48,
+    "word": "郊外",
+    "all_forms": [
+      "郊外"
+    ],
+    "reading": "こうがい",
+    "all_readings": [
+      "こうがい"
+    ],
+    "meanings": [
+      "suburb",
+      "outskirts"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 49,
+    "word": "だめ",
+    "all_forms": [
+      "だめ"
+    ],
+    "reading": "だめ",
+    "all_readings": [
+      "だめ"
+    ],
+    "meanings": [
+      "useless",
+      "no good",
+      "hopeless"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 50,
+    "word": "売り場",
+    "all_forms": [
+      "売り場"
+    ],
+    "reading": "うりば",
+    "all_readings": [
+      "うりば"
+    ],
+    "meanings": [
+      "place where things are sold"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 51,
+    "word": "正月",
+    "all_forms": [
+      "正月"
+    ],
+    "reading": "しょうがつ",
+    "all_readings": [
+      "しょうがつ"
+    ],
+    "meanings": [
+      "New Year",
+      "New Year's Day"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 52,
+    "word": "規則",
+    "all_forms": [
+      "規則"
+    ],
+    "reading": "きそく",
+    "all_readings": [
+      "きそく"
+    ],
+    "meanings": [
+      "rule",
+      "regulation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 53,
+    "word": "うん",
+    "all_forms": [
+      "うん"
+    ],
+    "reading": "うん",
+    "all_readings": [
+      "うん"
+    ],
+    "meanings": [
+      "yes (informal)",
+      "all right (ok)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 54,
+    "word": "発音",
+    "all_forms": [
+      "発音"
+    ],
+    "reading": "はつおん",
+    "all_readings": [
+      "はつおん"
+    ],
+    "meanings": [
+      "pronunciation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 55,
+    "word": "焼く",
+    "all_forms": [
+      "焼く"
+    ],
+    "reading": "やく",
+    "all_readings": [
+      "やく"
+    ],
+    "meanings": [
+      "to bake",
+      "to grill"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 56,
+    "word": "屋上",
+    "all_forms": [
+      "屋上"
+    ],
+    "reading": "おくじょう",
+    "all_readings": [
+      "おくじょう"
+    ],
+    "meanings": [
+      "rooftop"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 57,
+    "word": "失礼",
+    "all_forms": [
+      "失礼"
+    ],
+    "reading": "しつれい",
+    "all_readings": [
+      "しつれい"
+    ],
+    "meanings": [
+      "discourtesy",
+      "impoliteness; Excuse me"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 58,
+    "word": "ごみ",
+    "all_forms": [
+      "ごみ"
+    ],
+    "reading": "ごみ",
+    "all_readings": [
+      "ごみ"
+    ],
+    "meanings": [
+      "trash",
+      "garbage"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 59,
+    "word": "アフリカ",
+    "all_forms": [
+      "アフリカ"
+    ],
+    "reading": "アフリカ",
+    "all_readings": [
+      "アフリカ"
+    ],
+    "meanings": [
+      "Africa"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 60,
+    "word": "点",
+    "all_forms": [
+      "点"
+    ],
+    "reading": "てん",
+    "all_readings": [
+      "てん"
+    ],
+    "meanings": [
+      "mark",
+      "score",
+      "grade; point",
+      "dot"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 61,
+    "word": "一生懸命",
+    "all_forms": [
+      "一生懸命"
+    ],
+    "reading": "いっしょうけんめい",
+    "all_readings": [
+      "いっしょうけんめい"
+    ],
+    "meanings": [
+      "very hard (as in to work hard)",
+      "with utmost effort"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 62,
+    "word": "今度",
+    "all_forms": [
+      "今度"
+    ],
+    "reading": "こんど",
+    "all_readings": [
+      "こんど"
+    ],
+    "meanings": [
+      "now",
+      "this time",
+      "near future",
+      "one of these days",
+      "next time"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 63,
+    "word": "機会",
+    "all_forms": [
+      "機会"
+    ],
+    "reading": "きかい",
+    "all_readings": [
+      "きかい"
+    ],
+    "meanings": [
+      "chance",
+      "opportunity"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 64,
+    "word": "建てる",
+    "all_forms": [
+      "建てる"
+    ],
+    "reading": "たてる",
+    "all_readings": [
+      "たてる"
+    ],
+    "meanings": [
+      "to build"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 65,
+    "word": "複雑",
+    "all_forms": [
+      "複雑"
+    ],
+    "reading": "ふくざつ",
+    "all_readings": [
+      "ふくざつ"
+    ],
+    "meanings": [
+      "complexity",
+      "complication"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 66,
+    "word": "彼",
+    "all_forms": [
+      "彼"
+    ],
+    "reading": "かれ",
+    "all_readings": [
+      "かれ"
+    ],
+    "meanings": [
+      "he",
+      "boyfriend"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 67,
+    "word": "いらっしゃる",
+    "all_forms": [
+      "いらっしゃる"
+    ],
+    "reading": "いらっしゃる",
+    "all_readings": [
+      "いらっしゃる"
+    ],
+    "meanings": [
+      "-- honorific expression for いく",
+      "くる",
+      "and いる --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 68,
+    "word": "布団",
+    "all_forms": [
+      "布団"
+    ],
+    "reading": "ふとん",
+    "all_readings": [
+      "ふとん"
+    ],
+    "meanings": [
+      "futon"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 69,
+    "word": "大事",
+    "all_forms": [
+      "大事"
+    ],
+    "reading": "だいじ",
+    "all_readings": [
+      "だいじ"
+    ],
+    "meanings": [
+      "important",
+      "valuable",
+      "serious matter"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 70,
+    "word": "贈り物",
+    "all_forms": [
+      "贈り物"
+    ],
+    "reading": "おくりもの",
+    "all_readings": [
+      "おくりもの"
+    ],
+    "meanings": [
+      "a gift; a present"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 71,
+    "word": "泥棒",
+    "all_forms": [
+      "泥棒"
+    ],
+    "reading": "どろぼう",
+    "all_readings": [
+      "どろぼう"
+    ],
+    "meanings": [
+      "thief; burglar"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 72,
+    "word": "～製",
+    "all_forms": [
+      "～製"
+    ],
+    "reading": "～せい",
+    "all_readings": [
+      "～せい"
+    ],
+    "meanings": [
+      "made in ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 73,
+    "word": "注意",
+    "all_forms": [
+      "注意"
+    ],
+    "reading": "ちゅうい",
+    "all_readings": [
+      "ちゅうい"
+    ],
+    "meanings": [
+      "caution",
+      "attention"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 74,
+    "word": "台風",
+    "all_forms": [
+      "台風"
+    ],
+    "reading": "たいふう",
+    "all_readings": [
+      "たいふう"
+    ],
+    "meanings": [
+      "typhoon"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 75,
+    "word": "日",
+    "all_forms": [
+      "日"
+    ],
+    "reading": "ひ",
+    "all_readings": [
+      "ひ"
+    ],
+    "meanings": [
+      "sun",
+      "sunshine",
+      "day"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 76,
+    "word": "～軒",
+    "all_forms": [
+      "～軒"
+    ],
+    "reading": "～けん",
+    "all_readings": [
+      "～けん"
+    ],
+    "meanings": [
+      "counter for houses"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 77,
+    "word": "そう",
+    "all_forms": [
+      "そう"
+    ],
+    "reading": "そう",
+    "all_readings": [
+      "そう"
+    ],
+    "meanings": [
+      "really",
+      "(is that) so; yes",
+      "right"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 78,
+    "word": "通る",
+    "all_forms": [
+      "通る"
+    ],
+    "reading": "とおる",
+    "all_readings": [
+      "とおる"
+    ],
+    "meanings": [
+      "to pass (by)",
+      "to go through"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 79,
+    "word": "過ぎる",
+    "all_forms": [
+      "過ぎる"
+    ],
+    "reading": "すぎる",
+    "all_readings": [
+      "すぎる"
+    ],
+    "meanings": [
+      "to exceed",
+      "to go beyond"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 80,
+    "word": "レポート",
+    "all_forms": [
+      "レポート",
+      "リポート"
+    ],
+    "reading": "レポート",
+    "all_readings": [
+      "レポート",
+      "リポート"
+    ],
+    "meanings": [
+      "report"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 81,
+    "word": "葉",
+    "all_forms": [
+      "葉"
+    ],
+    "reading": "は",
+    "all_readings": [
+      "は"
+    ],
+    "meanings": [
+      "leaf"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 82,
+    "word": "必要",
+    "all_forms": [
+      "必要"
+    ],
+    "reading": "ひつよう",
+    "all_readings": [
+      "ひつよう"
+    ],
+    "meanings": [
+      "necessary"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 83,
+    "word": "課長",
+    "all_forms": [
+      "課長"
+    ],
+    "reading": "かちょう",
+    "all_readings": [
+      "かちょう"
+    ],
+    "meanings": [
+      "section manager"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 84,
+    "word": "地震",
+    "all_forms": [
+      "地震"
+    ],
+    "reading": "じしん",
+    "all_readings": [
+      "じしん"
+    ],
+    "meanings": [
+      "earthquake"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 85,
+    "word": "すると",
+    "all_forms": [
+      "すると"
+    ],
+    "reading": "すると",
+    "all_readings": [
+      "すると"
+    ],
+    "meanings": [
+      "and",
+      "then"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 86,
+    "word": "止める",
+    "all_forms": [
+      "止める"
+    ],
+    "reading": "やめる",
+    "all_readings": [
+      "やめる"
+    ],
+    "meanings": [
+      "to end",
+      "to stop"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 87,
+    "word": "ガラス",
+    "all_forms": [
+      "ガラス"
+    ],
+    "reading": "ガラス",
+    "all_readings": [
+      "ガラス"
+    ],
+    "meanings": [
+      "glass",
+      "pane"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 88,
+    "word": "～学部",
+    "all_forms": [
+      "～学部"
+    ],
+    "reading": "～がくぶ",
+    "all_readings": [
+      "～がくぶ"
+    ],
+    "meanings": [
+      "department of a university"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 89,
+    "word": "厳しい",
+    "all_forms": [
+      "厳しい"
+    ],
+    "reading": "きびしい",
+    "all_readings": [
+      "きびしい"
+    ],
+    "meanings": [
+      "hard; rigorous; strict"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 90,
+    "word": "エスカレーター",
+    "all_forms": [
+      "エスカレーター"
+    ],
+    "reading": "エスカレーター",
+    "all_readings": [
+      "エスカレーター"
+    ],
+    "meanings": [
+      "escalator"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 91,
+    "word": "人口",
+    "all_forms": [
+      "人口"
+    ],
+    "reading": "じんこう",
+    "all_readings": [
+      "じんこう"
+    ],
+    "meanings": [
+      "population"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 92,
+    "word": "月",
+    "all_forms": [
+      "月"
+    ],
+    "reading": "つき",
+    "all_readings": [
+      "つき"
+    ],
+    "meanings": [
+      "moon"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 93,
+    "word": "絹",
+    "all_forms": [
+      "絹"
+    ],
+    "reading": "きぬ",
+    "all_readings": [
+      "きぬ"
+    ],
+    "meanings": [
+      "silk"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 94,
+    "word": "ちっとも",
+    "all_forms": [
+      "ちっとも"
+    ],
+    "reading": "ちっとも",
+    "all_readings": [
+      "ちっとも"
+    ],
+    "meanings": [
+      "not at all (neg. verb)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 95,
+    "word": "深い",
+    "all_forms": [
+      "深い"
+    ],
+    "reading": "ふかい",
+    "all_readings": [
+      "ふかい"
+    ],
+    "meanings": [
+      "deep",
+      "profound"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 96,
+    "word": "壊れる",
+    "all_forms": [
+      "壊れる"
+    ],
+    "reading": "こわれる",
+    "all_readings": [
+      "こわれる"
+    ],
+    "meanings": [
+      "to be broken",
+      "to break"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 97,
+    "word": "揺れる",
+    "all_forms": [
+      "揺れる"
+    ],
+    "reading": "ゆれる",
+    "all_readings": [
+      "ゆれる"
+    ],
+    "meanings": [
+      "to shake",
+      "to sway"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 98,
+    "word": "落る",
+    "all_forms": [
+      "落る"
+    ],
+    "reading": "おちる",
+    "all_readings": [
+      "おちる"
+    ],
+    "meanings": [
+      "to fall",
+      "to drop"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 99,
+    "word": "できるだけ",
+    "all_forms": [
+      "できるだけ"
+    ],
+    "reading": "できるだけ",
+    "all_readings": [
+      "できるだけ"
+    ],
+    "meanings": [
+      "if at all possible",
+      "as much as possible"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 100,
+    "word": "悲しい",
+    "all_forms": [
+      "悲しい"
+    ],
+    "reading": "かなしい",
+    "all_readings": [
+      "かなしい"
+    ],
+    "meanings": [
+      "sad",
+      "sorrowful"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 101,
+    "word": "中学校",
+    "all_forms": [
+      "中学校"
+    ],
+    "reading": "ちゅうがっこう",
+    "all_readings": [
+      "ちゅうがっこう"
+    ],
+    "meanings": [
+      "junior high school pupil"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 102,
+    "word": "ガス",
+    "all_forms": [
+      "ガス"
+    ],
+    "reading": "ガス",
+    "all_readings": [
+      "ガス"
+    ],
+    "meanings": [
+      "gas"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 103,
+    "word": "祈る",
+    "all_forms": [
+      "祈る"
+    ],
+    "reading": "いのる",
+    "all_readings": [
+      "いのる"
+    ],
+    "meanings": [
+      "to pray; to wish"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 104,
+    "word": "盛ん",
+    "all_forms": [
+      "盛ん"
+    ],
+    "reading": "さかん",
+    "all_readings": [
+      "さかん"
+    ],
+    "meanings": [
+      "prosperous",
+      "active",
+      "thriving"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 105,
+    "word": "アルバイト",
+    "all_forms": [
+      "アルバイト"
+    ],
+    "reading": "アルバイト",
+    "all_readings": [
+      "アルバイト"
+    ],
+    "meanings": [
+      "part-time job"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 106,
+    "word": "起こす",
+    "all_forms": [
+      "起こす"
+    ],
+    "reading": "おこす",
+    "all_readings": [
+      "おこす"
+    ],
+    "meanings": [
+      "to wake (someone) up"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 107,
+    "word": "致す",
+    "all_forms": [
+      "致す"
+    ],
+    "reading": "いたす",
+    "all_readings": [
+      "いたす"
+    ],
+    "meanings": [
+      "-- extra-modest expression for する --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 108,
+    "word": "噛む",
+    "all_forms": [
+      "噛む"
+    ],
+    "reading": "かむ",
+    "all_readings": [
+      "かむ"
+    ],
+    "meanings": [
+      "to bite",
+      "to chew"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 109,
+    "word": "赤ちゃん",
+    "all_forms": [
+      "赤ちゃん"
+    ],
+    "reading": "あかちゃん",
+    "all_readings": [
+      "あかちゃん"
+    ],
+    "meanings": [
+      "baby",
+      "infant"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 110,
+    "word": "浅い",
+    "all_forms": [
+      "浅い"
+    ],
+    "reading": "あさい",
+    "all_readings": [
+      "あさい"
+    ],
+    "meanings": [
+      "shallow",
+      "superficial"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 111,
+    "word": "嘘",
+    "all_forms": [
+      "嘘"
+    ],
+    "reading": "うそ",
+    "all_readings": [
+      "うそ"
+    ],
+    "meanings": [
+      "lie"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 112,
+    "word": "小説",
+    "all_forms": [
+      "小説"
+    ],
+    "reading": "しょうせつ",
+    "all_readings": [
+      "しょうせつ"
+    ],
+    "meanings": [
+      "novel"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 113,
+    "word": "親",
+    "all_forms": [
+      "親"
+    ],
+    "reading": "おや",
+    "all_readings": [
+      "おや"
+    ],
+    "meanings": [
+      "a parent"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 114,
+    "word": "それに",
+    "all_forms": [
+      "それに"
+    ],
+    "reading": "それに",
+    "all_readings": [
+      "それに"
+    ],
+    "meanings": [
+      "moreover; besides"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 115,
+    "word": "西洋",
+    "all_forms": [
+      "西洋"
+    ],
+    "reading": "せいよう",
+    "all_readings": [
+      "せいよう"
+    ],
+    "meanings": [
+      "the West",
+      "Western countries"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 116,
+    "word": "思う",
+    "all_forms": [
+      "思う"
+    ],
+    "reading": "おもう",
+    "all_readings": [
+      "おもう"
+    ],
+    "meanings": [
+      "to think",
+      "to feel"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 117,
+    "word": "パート (タイム)",
+    "all_forms": [
+      "パート (タイム)"
+    ],
+    "reading": "パート (タイム)",
+    "all_readings": [
+      "パート (タイム)"
+    ],
+    "meanings": [
+      "part time (esp. female part time employees)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 118,
+    "word": "時代",
+    "all_forms": [
+      "時代"
+    ],
+    "reading": "じだい",
+    "all_readings": [
+      "じだい"
+    ],
+    "meanings": [
+      "age",
+      "period",
+      "epoch",
+      "era"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 119,
+    "word": "申し上げる",
+    "all_forms": [
+      "申し上げる"
+    ],
+    "reading": "もうしあげる",
+    "all_readings": [
+      "もうしあげる"
+    ],
+    "meanings": [
+      "(humble)to say",
+      "to tell"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 120,
+    "word": "～式",
+    "all_forms": [
+      "～式"
+    ],
+    "reading": "～しき",
+    "all_readings": [
+      "～しき"
+    ],
+    "meanings": [
+      "~ ceremony; ~ style"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 121,
+    "word": "出席",
+    "all_forms": [
+      "出席"
+    ],
+    "reading": "しゅっせきする",
+    "all_readings": [
+      "しゅっせきする"
+    ],
+    "meanings": [
+      "attendance"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 122,
+    "word": "～家",
+    "all_forms": [
+      "～家"
+    ],
+    "reading": "～か",
+    "all_readings": [
+      "～か"
+    ],
+    "meanings": [
+      "person who is specialized in ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 123,
+    "word": "迎える",
+    "all_forms": [
+      "迎える"
+    ],
+    "reading": "むかえる",
+    "all_readings": [
+      "むかえる"
+    ],
+    "meanings": [
+      "to welcome; to meet; to greet"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 124,
+    "word": "触る",
+    "all_forms": [
+      "触る"
+    ],
+    "reading": "さわる",
+    "all_readings": [
+      "さわる"
+    ],
+    "meanings": [
+      "to touch",
+      "to feel"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 125,
+    "word": "建て",
+    "all_forms": [
+      "建て"
+    ],
+    "reading": "～だて",
+    "all_readings": [
+      "～だて"
+    ],
+    "meanings": [
+      "~ storied",
+      "separate housing"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 126,
+    "word": "社長",
+    "all_forms": [
+      "社長"
+    ],
+    "reading": "しゃちょう",
+    "all_readings": [
+      "しゃちょう"
+    ],
+    "meanings": [
+      "president of a company"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 127,
+    "word": "動物園",
+    "all_forms": [
+      "動物園"
+    ],
+    "reading": "どうぶつえん",
+    "all_readings": [
+      "どうぶつえん"
+    ],
+    "meanings": [
+      "zoo"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 128,
+    "word": "捕まえる",
+    "all_forms": [
+      "捕まえる"
+    ],
+    "reading": "つかまえる",
+    "all_readings": [
+      "つかまえる"
+    ],
+    "meanings": [
+      "to catch",
+      "to arrest"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 129,
+    "word": "季節",
+    "all_forms": [
+      "季節"
+    ],
+    "reading": "きせつ",
+    "all_readings": [
+      "きせつ"
+    ],
+    "meanings": [
+      "season (in reference to weather)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 130,
+    "word": "寄る",
+    "all_forms": [
+      "寄る"
+    ],
+    "reading": "よる",
+    "all_readings": [
+      "よる"
+    ],
+    "meanings": [
+      "to stop by"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 131,
+    "word": "決まる",
+    "all_forms": [
+      "決まる"
+    ],
+    "reading": "きまる",
+    "all_readings": [
+      "きまる"
+    ],
+    "meanings": [
+      "to be set; fixed (v.i.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 132,
+    "word": "開く",
+    "all_forms": [
+      "開く"
+    ],
+    "reading": "ひらく",
+    "all_readings": [
+      "ひらく"
+    ],
+    "meanings": [
+      "to open; to hold (an event)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 133,
+    "word": "逃げる",
+    "all_forms": [
+      "逃げる"
+    ],
+    "reading": "にげる",
+    "all_readings": [
+      "にげる"
+    ],
+    "meanings": [
+      "to escape",
+      "to run away"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 134,
+    "word": "だから",
+    "all_forms": [
+      "だから"
+    ],
+    "reading": "だから",
+    "all_readings": [
+      "だから"
+    ],
+    "meanings": [
+      "so; therefore"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 135,
+    "word": "残念",
+    "all_forms": [
+      "残念"
+    ],
+    "reading": "ざんねん",
+    "all_readings": [
+      "ざんねん"
+    ],
+    "meanings": [
+      "regret; regrettable"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 136,
+    "word": "畳",
+    "all_forms": [
+      "畳"
+    ],
+    "reading": "たたみ",
+    "all_readings": [
+      "たたみ"
+    ],
+    "meanings": [
+      "tatami mat (Japanese straw mat)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 137,
+    "word": "丁寧",
+    "all_forms": [
+      "丁寧"
+    ],
+    "reading": "ていねい",
+    "all_readings": [
+      "ていねい"
+    ],
+    "meanings": [
+      "polite",
+      "courteous",
+      "careful"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 138,
+    "word": "地理",
+    "all_forms": [
+      "地理"
+    ],
+    "reading": "ちり",
+    "all_readings": [
+      "ちり"
+    ],
+    "meanings": [
+      "geography"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 139,
+    "word": "さっき",
+    "all_forms": [
+      "さっき"
+    ],
+    "reading": "さっき",
+    "all_readings": [
+      "さっき"
+    ],
+    "meanings": [
+      "a little while ago"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 140,
+    "word": "怖い",
+    "all_forms": [
+      "怖い"
+    ],
+    "reading": "こわい",
+    "all_readings": [
+      "こわい"
+    ],
+    "meanings": [
+      "scary",
+      "frightening"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 141,
+    "word": "包む",
+    "all_forms": [
+      "包む"
+    ],
+    "reading": "つつむ",
+    "all_readings": [
+      "つつむ"
+    ],
+    "meanings": [
+      "to wrap",
+      "to cover"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 142,
+    "word": "なるべく",
+    "all_forms": [
+      "なるべく"
+    ],
+    "reading": "なるべく",
+    "all_readings": [
+      "なるべく"
+    ],
+    "meanings": [
+      "if possible",
+      "as much as possible"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 143,
+    "word": "無理",
+    "all_forms": [
+      "無理"
+    ],
+    "reading": "むり",
+    "all_readings": [
+      "むり"
+    ],
+    "meanings": [
+      "unreasonable",
+      "impossible"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 144,
+    "word": "サンドイッチ",
+    "all_forms": [
+      "サンドイッチ"
+    ],
+    "reading": "サンドイッチ",
+    "all_readings": [
+      "サンドイッチ"
+    ],
+    "meanings": [
+      "sandwich"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 145,
+    "word": "会議室",
+    "all_forms": [
+      "会議室"
+    ],
+    "reading": "かいぎしつ",
+    "all_readings": [
+      "かいぎしつ"
+    ],
+    "meanings": [
+      "conference room"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 146,
+    "word": "品物",
+    "all_forms": [
+      "品物"
+    ],
+    "reading": "しなもの",
+    "all_readings": [
+      "しなもの"
+    ],
+    "meanings": [
+      "goods"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 147,
+    "word": "人形",
+    "all_forms": [
+      "人形"
+    ],
+    "reading": "にんぎょう",
+    "all_readings": [
+      "にんぎょう"
+    ],
+    "meanings": [
+      "doll",
+      "figure"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 148,
+    "word": "利用",
+    "all_forms": [
+      "利用"
+    ],
+    "reading": "りよう",
+    "all_readings": [
+      "りよう"
+    ],
+    "meanings": [
+      "use",
+      "utilization"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 149,
+    "word": "飾る",
+    "all_forms": [
+      "飾る"
+    ],
+    "reading": "かざる",
+    "all_readings": [
+      "かざる"
+    ],
+    "meanings": [
+      "to decorate",
+      "to adorn"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 150,
+    "word": "止める",
+    "all_forms": [
+      "止める"
+    ],
+    "reading": "とめる",
+    "all_readings": [
+      "とめる"
+    ],
+    "meanings": [
+      "to stop (something)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 151,
+    "word": "恥ずかしい",
+    "all_forms": [
+      "恥ずかしい"
+    ],
+    "reading": "はずかしい",
+    "all_readings": [
+      "はずかしい"
+    ],
+    "meanings": [
+      "ashamed",
+      "embarrassed"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 152,
+    "word": "いくら～ても",
+    "all_forms": [
+      "いくら～ても"
+    ],
+    "reading": "いくら～ても",
+    "all_readings": [
+      "いくら～ても"
+    ],
+    "meanings": [
+      "however much one may ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 153,
+    "word": "用事",
+    "all_forms": [
+      "用事"
+    ],
+    "reading": "ようじ",
+    "all_readings": [
+      "ようじ"
+    ],
+    "meanings": [
+      "business to take care of; tasks; errands"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 154,
+    "word": "ビル",
+    "all_forms": [
+      "ビル"
+    ],
+    "reading": "ビル",
+    "all_readings": [
+      "ビル"
+    ],
+    "meanings": [
+      "(abbr.) building"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 155,
+    "word": "けんかする",
+    "all_forms": [
+      "けんかする"
+    ],
+    "reading": "けんかする",
+    "all_readings": [
+      "けんかする"
+    ],
+    "meanings": [
+      "quarrel"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 156,
+    "word": "頑張る",
+    "all_forms": [
+      "頑張る"
+    ],
+    "reading": "がんばる",
+    "all_readings": [
+      "がんばる"
+    ],
+    "meanings": [
+      "to try one's best",
+      "to try hard",
+      "to persist"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 157,
+    "word": "投げる",
+    "all_forms": [
+      "投げる"
+    ],
+    "reading": "なげる",
+    "all_readings": [
+      "なげる"
+    ],
+    "meanings": [
+      "to pitch",
+      "to cast away"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 158,
+    "word": "故障",
+    "all_forms": [
+      "故障"
+    ],
+    "reading": "こしょうする",
+    "all_readings": [
+      "こしょうする"
+    ],
+    "meanings": [
+      "breakdown"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 159,
+    "word": "力",
+    "all_forms": [
+      "力"
+    ],
+    "reading": "ちから",
+    "all_readings": [
+      "ちから"
+    ],
+    "meanings": [
+      "strength",
+      "power"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 160,
+    "word": "受ける",
+    "all_forms": [
+      "受ける"
+    ],
+    "reading": "うける",
+    "all_readings": [
+      "うける"
+    ],
+    "meanings": [
+      "to take (an examination",
+      "interview",
+      "etc.); to receive"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 161,
+    "word": "気分",
+    "all_forms": [
+      "気分"
+    ],
+    "reading": "きぶん",
+    "all_readings": [
+      "きぶん"
+    ],
+    "meanings": [
+      "feeling",
+      "mood"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 162,
+    "word": "間違える",
+    "all_forms": [
+      "間違える"
+    ],
+    "reading": "まちがえる",
+    "all_readings": [
+      "まちがえる"
+    ],
+    "meanings": [
+      "to make a mistake"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 163,
+    "word": "そんな",
+    "all_forms": [
+      "そんな"
+    ],
+    "reading": "そんな",
+    "all_readings": [
+      "そんな"
+    ],
+    "meanings": [
+      "such",
+      "like that",
+      "that sort of"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 164,
+    "word": "星",
+    "all_forms": [
+      "星"
+    ],
+    "reading": "ほし",
+    "all_readings": [
+      "ほし"
+    ],
+    "meanings": [
+      "star"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 165,
+    "word": "場合",
+    "all_forms": [
+      "場合"
+    ],
+    "reading": "ばあい",
+    "all_readings": [
+      "ばあい"
+    ],
+    "meanings": [
+      "case",
+      "situation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 166,
+    "word": "やっと",
+    "all_forms": [
+      "やっと"
+    ],
+    "reading": "やっと",
+    "all_readings": [
+      "やっと"
+    ],
+    "meanings": [
+      "at last",
+      "finally"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 167,
+    "word": "足りる",
+    "all_forms": [
+      "足りる"
+    ],
+    "reading": "たりる",
+    "all_readings": [
+      "たりる"
+    ],
+    "meanings": [
+      "to be sufficient; to be enough"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 168,
+    "word": "行う",
+    "all_forms": [
+      "行う"
+    ],
+    "reading": "おこなう",
+    "all_readings": [
+      "おこなう"
+    ],
+    "meanings": [
+      "to carry out; to conduct (typically used in written language)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 169,
+    "word": "ぶどう",
+    "all_forms": [
+      "ぶどう"
+    ],
+    "reading": "ぶどう",
+    "all_readings": [
+      "ぶどう"
+    ],
+    "meanings": [
+      "grapes"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 170,
+    "word": "無くなる",
+    "all_forms": [
+      "無くなる"
+    ],
+    "reading": "なくなる",
+    "all_readings": [
+      "なくなる"
+    ],
+    "meanings": [
+      "to disappear",
+      "to get lost"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 171,
+    "word": "準備",
+    "all_forms": [
+      "準備"
+    ],
+    "reading": "じゅんびする",
+    "all_readings": [
+      "じゅんびする"
+    ],
+    "meanings": [
+      "prepare"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 172,
+    "word": "世界",
+    "all_forms": [
+      "世界"
+    ],
+    "reading": "せかい",
+    "all_readings": [
+      "せかい"
+    ],
+    "meanings": [
+      "world"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 173,
+    "word": "住所",
+    "all_forms": [
+      "住所"
+    ],
+    "reading": "じゅうしょ",
+    "all_readings": [
+      "じゅうしょ"
+    ],
+    "meanings": [
+      "address; place of residence"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 174,
+    "word": "再来月",
+    "all_forms": [
+      "再来月"
+    ],
+    "reading": "さらいげつ",
+    "all_readings": [
+      "さらいげつ"
+    ],
+    "meanings": [
+      "the month after next"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 175,
+    "word": "林",
+    "all_forms": [
+      "林"
+    ],
+    "reading": "はやし",
+    "all_readings": [
+      "はやし"
+    ],
+    "meanings": [
+      "woods",
+      "forest"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 176,
+    "word": "倍",
+    "all_forms": [
+      "倍"
+    ],
+    "reading": "ばい",
+    "all_readings": [
+      "ばい"
+    ],
+    "meanings": [
+      "double"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 177,
+    "word": "痩せる",
+    "all_forms": [
+      "痩せる"
+    ],
+    "reading": "やせる",
+    "all_readings": [
+      "やせる"
+    ],
+    "meanings": [
+      "to lose weight"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 178,
+    "word": "線",
+    "all_forms": [
+      "線"
+    ],
+    "reading": "せん",
+    "all_readings": [
+      "せん"
+    ],
+    "meanings": [
+      "line",
+      "wire"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 179,
+    "word": "戦争",
+    "all_forms": [
+      "戦争"
+    ],
+    "reading": "せんそう",
+    "all_readings": [
+      "せんそう"
+    ],
+    "meanings": [
+      "war"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 180,
+    "word": "決める",
+    "all_forms": [
+      "決める"
+    ],
+    "reading": "きめる",
+    "all_readings": [
+      "きめる"
+    ],
+    "meanings": [
+      "to decide (v.t.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 181,
+    "word": "調べる",
+    "all_forms": [
+      "調べる"
+    ],
+    "reading": "しらべる",
+    "all_readings": [
+      "しらべる"
+    ],
+    "meanings": [
+      "to check; to look up; to inquire; to search"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 182,
+    "word": "寝坊",
+    "all_forms": [
+      "寝坊"
+    ],
+    "reading": "ねぼう",
+    "all_readings": [
+      "ねぼう"
+    ],
+    "meanings": [
+      "sleeping in late"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 183,
+    "word": "パパ",
+    "all_forms": [
+      "パパ"
+    ],
+    "reading": "パパ",
+    "all_readings": [
+      "パパ"
+    ],
+    "meanings": [
+      "papa",
+      "daddy"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 184,
+    "word": "光る",
+    "all_forms": [
+      "光る"
+    ],
+    "reading": "ひかる",
+    "all_readings": [
+      "ひかる"
+    ],
+    "meanings": [
+      "to shine",
+      "to glitter"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 185,
+    "word": "夫",
+    "all_forms": [
+      "夫"
+    ],
+    "reading": "おっと",
+    "all_readings": [
+      "おっと"
+    ],
+    "meanings": [
+      "husband"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 186,
+    "word": "雲",
+    "all_forms": [
+      "雲"
+    ],
+    "reading": "くも",
+    "all_readings": [
+      "くも"
+    ],
+    "meanings": [
+      "cloud"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 187,
+    "word": "坂",
+    "all_forms": [
+      "坂"
+    ],
+    "reading": "さか",
+    "all_readings": [
+      "さか"
+    ],
+    "meanings": [
+      "slope",
+      "hill"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 188,
+    "word": "～(て) しまう",
+    "all_forms": [
+      "～(て) しまう"
+    ],
+    "reading": "～(て) しまう",
+    "all_readings": [
+      "～(て) しまう"
+    ],
+    "meanings": [
+      "to end up ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 189,
+    "word": "飛行場",
+    "all_forms": [
+      "飛行場"
+    ],
+    "reading": "ひこうじょう",
+    "all_readings": [
+      "ひこうじょう"
+    ],
+    "meanings": [
+      "airport"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 190,
+    "word": "柔道",
+    "all_forms": [
+      "柔道"
+    ],
+    "reading": "じゅうどう",
+    "all_readings": [
+      "じゅうどう"
+    ],
+    "meanings": [
+      "judo"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 191,
+    "word": "決して",
+    "all_forms": [
+      "決して"
+    ],
+    "reading": "けっして",
+    "all_readings": [
+      "けっして"
+    ],
+    "meanings": [
+      "never"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 192,
+    "word": "事務所",
+    "all_forms": [
+      "事務所"
+    ],
+    "reading": "じむしょ",
+    "all_readings": [
+      "じむしょ"
+    ],
+    "meanings": [
+      "office"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 193,
+    "word": "連絡",
+    "all_forms": [
+      "連絡"
+    ],
+    "reading": "れんらく",
+    "all_readings": [
+      "れんらく"
+    ],
+    "meanings": [
+      "communication",
+      "contact",
+      "connection"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 194,
+    "word": "小学校",
+    "all_forms": [
+      "小学校"
+    ],
+    "reading": "しょうがっこう",
+    "all_readings": [
+      "しょうがっこう"
+    ],
+    "meanings": [
+      "elementary school"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 195,
+    "word": "客",
+    "all_forms": [
+      "客"
+    ],
+    "reading": "きゃく",
+    "all_readings": [
+      "きゃく"
+    ],
+    "meanings": [
+      "guest",
+      "customer"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 196,
+    "word": "昔",
+    "all_forms": [
+      "昔"
+    ],
+    "reading": "むかし",
+    "all_readings": [
+      "むかし"
+    ],
+    "meanings": [
+      "old days; past"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 197,
+    "word": "美しい",
+    "all_forms": [
+      "美しい"
+    ],
+    "reading": "うつくしい",
+    "all_readings": [
+      "うつくしい"
+    ],
+    "meanings": [
+      "beautiful",
+      "lovely"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 198,
+    "word": "捨てる",
+    "all_forms": [
+      "捨てる"
+    ],
+    "reading": "すてる",
+    "all_readings": [
+      "すてる"
+    ],
+    "meanings": [
+      "throw away (trash)",
+      "dump",
+      "discard"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 199,
+    "word": "なさる",
+    "all_forms": [
+      "なさる"
+    ],
+    "reading": "なさる",
+    "all_readings": [
+      "なさる"
+    ],
+    "meanings": [
+      "-- honorific expression for する --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 200,
+    "word": "事",
+    "all_forms": [
+      "事"
+    ],
+    "reading": "こと",
+    "all_readings": [
+      "こと"
+    ],
+    "meanings": [
+      "thing(s)",
+      "matter(s)",
+      "fact"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 201,
+    "word": "どんどん",
+    "all_forms": [
+      "どんどん"
+    ],
+    "reading": "どんどん",
+    "all_readings": [
+      "どんどん"
+    ],
+    "meanings": [
+      "quickly and steadily; at a rapid pace"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 202,
+    "word": "試合",
+    "all_forms": [
+      "試合"
+    ],
+    "reading": "しあい",
+    "all_readings": [
+      "しあい"
+    ],
+    "meanings": [
+      "match",
+      "game",
+      "competition"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 203,
+    "word": "適当",
+    "all_forms": [
+      "適当"
+    ],
+    "reading": "てきとう",
+    "all_readings": [
+      "てきとう"
+    ],
+    "meanings": [
+      "fitness",
+      "suitability"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 204,
+    "word": "素晴らしい",
+    "all_forms": [
+      "素晴らしい"
+    ],
+    "reading": "すばらしい",
+    "all_readings": [
+      "すばらしい"
+    ],
+    "meanings": [
+      "wonderful; terrific"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 205,
+    "word": "美術館",
+    "all_forms": [
+      "美術館"
+    ],
+    "reading": "びじゅつかん",
+    "all_readings": [
+      "びじゅつかん"
+    ],
+    "meanings": [
+      "art gallery",
+      "art museum"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 206,
+    "word": "文法",
+    "all_forms": [
+      "文法"
+    ],
+    "reading": "ぶんぽう",
+    "all_readings": [
+      "ぶんぽう"
+    ],
+    "meanings": [
+      "grammar"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 207,
+    "word": "終わり",
+    "all_forms": [
+      "終わり"
+    ],
+    "reading": "おわり",
+    "all_readings": [
+      "おわり"
+    ],
+    "meanings": [
+      "end"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 208,
+    "word": "壁",
+    "all_forms": [
+      "壁"
+    ],
+    "reading": "かべ",
+    "all_readings": [
+      "かべ"
+    ],
+    "meanings": [
+      "wall"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 209,
+    "word": "一度",
+    "all_forms": [
+      "一度"
+    ],
+    "reading": "いちど",
+    "all_readings": [
+      "いちど"
+    ],
+    "meanings": [
+      "once",
+      "one time"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 210,
+    "word": "お礼",
+    "all_forms": [
+      "お礼"
+    ],
+    "reading": "おれい",
+    "all_readings": [
+      "おれい"
+    ],
+    "meanings": [
+      "expression of gratitude; thanking; gift of appreciation; bow"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 211,
+    "word": "親切",
+    "all_forms": [
+      "親切"
+    ],
+    "reading": "しんせつ",
+    "all_readings": [
+      "しんせつ"
+    ],
+    "meanings": [
+      "kindness"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 212,
+    "word": "知らせる",
+    "all_forms": [
+      "知らせる"
+    ],
+    "reading": "しらせる",
+    "all_readings": [
+      "しらせる"
+    ],
+    "meanings": [
+      "to notify"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 213,
+    "word": "歯医者",
+    "all_forms": [
+      "歯医者"
+    ],
+    "reading": "はいしゃ",
+    "all_readings": [
+      "はいしゃ"
+    ],
+    "meanings": [
+      "dentist"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 214,
+    "word": "熱心",
+    "all_forms": [
+      "熱心"
+    ],
+    "reading": "ねっしん",
+    "all_readings": [
+      "ねっしん"
+    ],
+    "meanings": [
+      "enthusiasm"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 215,
+    "word": "始める",
+    "all_forms": [
+      "始める"
+    ],
+    "reading": "はじめる",
+    "all_readings": [
+      "はじめる"
+    ],
+    "meanings": [
+      "to start",
+      "to begin"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 216,
+    "word": "もらう",
+    "all_forms": [
+      "もらう"
+    ],
+    "reading": "もらう",
+    "all_readings": [
+      "もらう"
+    ],
+    "meanings": [
+      "to receive"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 217,
+    "word": "泣く",
+    "all_forms": [
+      "泣く"
+    ],
+    "reading": "なく",
+    "all_readings": [
+      "なく"
+    ],
+    "meanings": [
+      "to cry"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 218,
+    "word": "治る",
+    "all_forms": [
+      "治る"
+    ],
+    "reading": "なおる",
+    "all_readings": [
+      "なおる"
+    ],
+    "meanings": [
+      "to get better; to recover from illness (v.i.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 219,
+    "word": "熱",
+    "all_forms": [
+      "熱"
+    ],
+    "reading": "ねつ",
+    "all_readings": [
+      "ねつ"
+    ],
+    "meanings": [
+      "fever",
+      "temperature"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 220,
+    "word": "お祭り",
+    "all_forms": [
+      "お祭り"
+    ],
+    "reading": "おまつり",
+    "all_readings": [
+      "おまつり"
+    ],
+    "meanings": [
+      "festival"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 221,
+    "word": "水道",
+    "all_forms": [
+      "水道"
+    ],
+    "reading": "すいどう",
+    "all_readings": [
+      "すいどう"
+    ],
+    "meanings": [
+      "water service",
+      "water line"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 222,
+    "word": "匂い",
+    "all_forms": [
+      "匂い"
+    ],
+    "reading": "におい",
+    "all_readings": [
+      "におい"
+    ],
+    "meanings": [
+      "odor",
+      "smell"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 223,
+    "word": "ベル",
+    "all_forms": [
+      "ベル"
+    ],
+    "reading": "ベル",
+    "all_readings": [
+      "ベル"
+    ],
+    "meanings": [
+      "bell"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 224,
+    "word": "赤ん坊",
+    "all_forms": [
+      "赤ん坊"
+    ],
+    "reading": "あかんぼう",
+    "all_readings": [
+      "あかんぼう"
+    ],
+    "meanings": [
+      "baby"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 225,
+    "word": "おかしい",
+    "all_forms": [
+      "おかしい"
+    ],
+    "reading": "おかしい",
+    "all_readings": [
+      "おかしい"
+    ],
+    "meanings": [
+      "strange; odd; funny"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 226,
+    "word": "事故",
+    "all_forms": [
+      "事故"
+    ],
+    "reading": "じこ",
+    "all_readings": [
+      "じこ"
+    ],
+    "meanings": [
+      "accident"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 227,
+    "word": "変",
+    "all_forms": [
+      "変"
+    ],
+    "reading": "へん",
+    "all_readings": [
+      "へん"
+    ],
+    "meanings": [
+      "strange",
+      "odd"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 228,
+    "word": "辞典",
+    "all_forms": [
+      "辞典"
+    ],
+    "reading": "じてん",
+    "all_readings": [
+      "じてん"
+    ],
+    "meanings": [
+      "encyclopedia",
+      "reference book"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 229,
+    "word": "残る",
+    "all_forms": [
+      "残る"
+    ],
+    "reading": "のこる",
+    "all_readings": [
+      "のこる"
+    ],
+    "meanings": [
+      "to remain (v.i.)",
+      "to be left"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 230,
+    "word": "立てる",
+    "all_forms": [
+      "立てる"
+    ],
+    "reading": "たてる",
+    "all_readings": [
+      "たてる"
+    ],
+    "meanings": [
+      "to stand (something) up",
+      "to erect (something)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 231,
+    "word": "くれる",
+    "all_forms": [
+      "くれる"
+    ],
+    "reading": "くれる",
+    "all_readings": [
+      "くれる"
+    ],
+    "meanings": [
+      "to give",
+      "to do for"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 232,
+    "word": "～員",
+    "all_forms": [
+      "～員"
+    ],
+    "reading": "～いん",
+    "all_readings": [
+      "～いん"
+    ],
+    "meanings": [
+      "member of ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 233,
+    "word": "原因",
+    "all_forms": [
+      "原因"
+    ],
+    "reading": "げんいん",
+    "all_readings": [
+      "げんいん"
+    ],
+    "meanings": [
+      "cause",
+      "origin",
+      "source"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 234,
+    "word": "驚く",
+    "all_forms": [
+      "驚く"
+    ],
+    "reading": "おどろく",
+    "all_readings": [
+      "おどろく"
+    ],
+    "meanings": [
+      "to be surprised",
+      "to be astonished"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 235,
+    "word": "いただく",
+    "all_forms": [
+      "いただく"
+    ],
+    "reading": "頂く",
+    "all_readings": [
+      "頂く"
+    ],
+    "meanings": [
+      "-- extra-modest expression for たべる and のむ; humble expression for もらう --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 236,
+    "word": "祖母",
+    "all_forms": [
+      "祖母"
+    ],
+    "reading": "そぼ",
+    "all_readings": [
+      "そぼ"
+    ],
+    "meanings": [
+      "grandmother"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 237,
+    "word": "場所",
+    "all_forms": [
+      "場所"
+    ],
+    "reading": "ばしょ",
+    "all_readings": [
+      "ばしょ"
+    ],
+    "meanings": [
+      "place",
+      "location"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 238,
+    "word": "答",
+    "all_forms": [
+      "答"
+    ],
+    "reading": "こたえ",
+    "all_readings": [
+      "こたえ"
+    ],
+    "meanings": [
+      "answer",
+      "response"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 239,
+    "word": "もちろん",
+    "all_forms": [
+      "もちろん"
+    ],
+    "reading": "もちろん",
+    "all_readings": [
+      "もちろん"
+    ],
+    "meanings": [
+      "certainly",
+      "of course"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 240,
+    "word": "漬ける",
+    "all_forms": [
+      "漬ける"
+    ],
+    "reading": "つける",
+    "all_readings": [
+      "つける"
+    ],
+    "meanings": [
+      "to soak",
+      "to moisten",
+      "to pickle"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 241,
+    "word": "受付",
+    "all_forms": [
+      "受付"
+    ],
+    "reading": "うけつけ",
+    "all_readings": [
+      "うけつけ"
+    ],
+    "meanings": [
+      "reception(ist) desk"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 242,
+    "word": "内",
+    "all_forms": [
+      "内"
+    ],
+    "reading": "うち",
+    "all_readings": [
+      "うち"
+    ],
+    "meanings": [
+      "within",
+      "inside"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 243,
+    "word": "スクリーン",
+    "all_forms": [
+      "スクリーン"
+    ],
+    "reading": "スクリーン",
+    "all_readings": [
+      "スクリーン"
+    ],
+    "meanings": [
+      "screen"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 244,
+    "word": "増える",
+    "all_forms": [
+      "増える"
+    ],
+    "reading": "ふえる",
+    "all_readings": [
+      "ふえる"
+    ],
+    "meanings": [
+      "to increase",
+      "to multiply"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 245,
+    "word": "または",
+    "all_forms": [
+      "または"
+    ],
+    "reading": "または",
+    "all_readings": [
+      "または"
+    ],
+    "meanings": [
+      "or",
+      "otherwise"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 246,
+    "word": "けがする",
+    "all_forms": [
+      "けがする"
+    ],
+    "reading": "けがする",
+    "all_readings": [
+      "けがする"
+    ],
+    "meanings": [
+      "injury (to animate object)",
+      "hurt"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 247,
+    "word": "以下",
+    "all_forms": [
+      "以下"
+    ],
+    "reading": "いか",
+    "all_readings": [
+      "いか"
+    ],
+    "meanings": [
+      "less than",
+      "below"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 248,
+    "word": "選ぶ",
+    "all_forms": [
+      "選ぶ"
+    ],
+    "reading": "えらぶ",
+    "all_readings": [
+      "えらぶ"
+    ],
+    "meanings": [
+      "to choose; to select"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 249,
+    "word": "～ばかり",
+    "all_forms": [
+      "～ばかり"
+    ],
+    "reading": "～ばかり",
+    "all_readings": [
+      "～ばかり"
+    ],
+    "meanings": [
+      "just did ~",
+      "only"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 250,
+    "word": "心",
+    "all_forms": [
+      "心"
+    ],
+    "reading": "こころ",
+    "all_readings": [
+      "こころ"
+    ],
+    "meanings": [
+      "heart",
+      "mind"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 251,
+    "word": "～だす",
+    "all_forms": [
+      "～だす"
+    ],
+    "reading": "～だす",
+    "all_readings": [
+      "～だす"
+    ],
+    "meanings": [
+      "to start doing ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 252,
+    "word": "サラダ",
+    "all_forms": [
+      "サラダ"
+    ],
+    "reading": "サラダ",
+    "all_readings": [
+      "サラダ"
+    ],
+    "meanings": [
+      "salad"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 253,
+    "word": "届ける",
+    "all_forms": [
+      "届ける"
+    ],
+    "reading": "とどける",
+    "all_readings": [
+      "とどける"
+    ],
+    "meanings": [
+      "to deliver (v.t.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 254,
+    "word": "挨拶",
+    "all_forms": [
+      "挨拶"
+    ],
+    "reading": "あいさつする",
+    "all_readings": [
+      "あいさつする"
+    ],
+    "meanings": [
+      "greet(ing)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 255,
+    "word": "景色",
+    "all_forms": [
+      "景色"
+    ],
+    "reading": "けしき",
+    "all_readings": [
+      "けしき"
+    ],
+    "meanings": [
+      "scenery",
+      "landscape"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 256,
+    "word": "確か",
+    "all_forms": [
+      "確か"
+    ],
+    "reading": "たしか",
+    "all_readings": [
+      "たしか"
+    ],
+    "meanings": [
+      "if I remember correctly; certain",
+      "definite"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 257,
+    "word": "ステーキ",
+    "all_forms": [
+      "ステーキ"
+    ],
+    "reading": "ステーキ",
+    "all_readings": [
+      "ステーキ"
+    ],
+    "meanings": [
+      "steak"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 258,
+    "word": "食料品",
+    "all_forms": [
+      "食料品"
+    ],
+    "reading": "しょくりょうひん",
+    "all_readings": [
+      "しょくりょうひん"
+    ],
+    "meanings": [
+      "foodstuff",
+      "groceries"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 259,
+    "word": "森",
+    "all_forms": [
+      "森"
+    ],
+    "reading": "もり",
+    "all_readings": [
+      "もり"
+    ],
+    "meanings": [
+      "forest"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 260,
+    "word": "以内",
+    "all_forms": [
+      "以内"
+    ],
+    "reading": "いない",
+    "all_readings": [
+      "いない"
+    ],
+    "meanings": [
+      "within",
+      "less (no more) than"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 261,
+    "word": "予定",
+    "all_forms": [
+      "予定"
+    ],
+    "reading": "よてい",
+    "all_readings": [
+      "よてい"
+    ],
+    "meanings": [
+      "plans",
+      "arrangement",
+      "schedule"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 262,
+    "word": "オーバー",
+    "all_forms": [
+      "オーバー"
+    ],
+    "reading": "オーバー",
+    "all_readings": [
+      "オーバー"
+    ],
+    "meanings": [
+      "overcoat; over",
+      "exceeding",
+      "exaggeration"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 263,
+    "word": "乾く",
+    "all_forms": [
+      "乾く"
+    ],
+    "reading": "かわく",
+    "all_readings": [
+      "かわく"
+    ],
+    "meanings": [
+      "to get dry"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 264,
+    "word": "石",
+    "all_forms": [
+      "石"
+    ],
+    "reading": "いし",
+    "all_readings": [
+      "いし"
+    ],
+    "meanings": [
+      "stone"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 265,
+    "word": "思い出す",
+    "all_forms": [
+      "思い出す"
+    ],
+    "reading": "おもいだす",
+    "all_readings": [
+      "おもいだす"
+    ],
+    "meanings": [
+      "to recall",
+      "to remember"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 266,
+    "word": "踊る",
+    "all_forms": [
+      "踊る"
+    ],
+    "reading": "おどる",
+    "all_readings": [
+      "おどる"
+    ],
+    "meanings": [
+      "to dance"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 267,
+    "word": "細かい",
+    "all_forms": [
+      "細かい"
+    ],
+    "reading": "こまかい",
+    "all_readings": [
+      "こまかい"
+    ],
+    "meanings": [
+      "small; fine",
+      "minute"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 268,
+    "word": "塗る",
+    "all_forms": [
+      "塗る"
+    ],
+    "reading": "ぬる",
+    "all_readings": [
+      "ぬる"
+    ],
+    "meanings": [
+      "to paint",
+      "to plaster"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 269,
+    "word": "ご主人",
+    "all_forms": [
+      "ご主人"
+    ],
+    "reading": "ごしゅじん",
+    "all_readings": [
+      "ごしゅじん"
+    ],
+    "meanings": [
+      "(your",
+      "her) husband"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 270,
+    "word": "珍しい",
+    "all_forms": [
+      "珍しい"
+    ],
+    "reading": "めずらしい",
+    "all_readings": [
+      "めずらしい"
+    ],
+    "meanings": [
+      "unusual",
+      "rare"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 271,
+    "word": "用",
+    "all_forms": [
+      "用"
+    ],
+    "reading": "よう",
+    "all_readings": [
+      "よう"
+    ],
+    "meanings": [
+      "errand",
+      "task",
+      "business (to take care of)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 272,
+    "word": "公務員",
+    "all_forms": [
+      "公務員"
+    ],
+    "reading": "こうむいん",
+    "all_readings": [
+      "こうむいん"
+    ],
+    "meanings": [
+      "government worker",
+      "public servant"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 273,
+    "word": "お嬢さん",
+    "all_forms": [
+      "お嬢さん"
+    ],
+    "reading": "おじょうさん",
+    "all_readings": [
+      "おじょうさん"
+    ],
+    "meanings": [
+      "(someone's) daughter (polite)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 274,
+    "word": "用意",
+    "all_forms": [
+      "用意"
+    ],
+    "reading": "ようい",
+    "all_readings": [
+      "ようい"
+    ],
+    "meanings": [
+      "preparation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 275,
+    "word": "探す",
+    "all_forms": [
+      "探す"
+    ],
+    "reading": "さがす",
+    "all_readings": [
+      "さがす"
+    ],
+    "meanings": [
+      "to search",
+      "to seek",
+      "to look for"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 276,
+    "word": "形",
+    "all_forms": [
+      "形"
+    ],
+    "reading": "かたち",
+    "all_readings": [
+      "かたち"
+    ],
+    "meanings": [
+      "shape"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 277,
+    "word": "運転",
+    "all_forms": [
+      "運転"
+    ],
+    "reading": "うんてんする",
+    "all_readings": [
+      "うんてんする"
+    ],
+    "meanings": [
+      "driving"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 278,
+    "word": "すっかり",
+    "all_forms": [
+      "すっかり"
+    ],
+    "reading": "すっかり",
+    "all_readings": [
+      "すっかり"
+    ],
+    "meanings": [
+      "all",
+      "completely"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 279,
+    "word": "アナウンサー",
+    "all_forms": [
+      "アナウンサー"
+    ],
+    "reading": "アナウンサー",
+    "all_readings": [
+      "アナウンサー"
+    ],
+    "meanings": [
+      "announcer"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 280,
+    "word": "お土産",
+    "all_forms": [
+      "お土産"
+    ],
+    "reading": "おみやげ",
+    "all_readings": [
+      "おみやげ"
+    ],
+    "meanings": [
+      "souvenir"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 281,
+    "word": "消しゴム",
+    "all_forms": [
+      "消しゴム"
+    ],
+    "reading": "けしゴム",
+    "all_readings": [
+      "けしゴム"
+    ],
+    "meanings": [
+      "eraser"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 282,
+    "word": "旅館",
+    "all_forms": [
+      "旅館"
+    ],
+    "reading": "りょかん",
+    "all_readings": [
+      "りょかん"
+    ],
+    "meanings": [
+      "a Japanese inn"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 283,
+    "word": "海岸",
+    "all_forms": [
+      "海岸"
+    ],
+    "reading": "かいがん",
+    "all_readings": [
+      "かいがん"
+    ],
+    "meanings": [
+      "coast",
+      "seashore"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 284,
+    "word": "寂しい",
+    "all_forms": [
+      "寂しい"
+    ],
+    "reading": "さびしい",
+    "all_readings": [
+      "さびしい"
+    ],
+    "meanings": [
+      "lonely",
+      "lonesome"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 285,
+    "word": "火",
+    "all_forms": [
+      "火"
+    ],
+    "reading": "ひ",
+    "all_readings": [
+      "ひ"
+    ],
+    "meanings": [
+      "fire"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 286,
+    "word": "育てる",
+    "all_forms": [
+      "育てる"
+    ],
+    "reading": "そだてる",
+    "all_readings": [
+      "そだてる"
+    ],
+    "meanings": [
+      "to raise (v.t.); to bring up"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 287,
+    "word": "味噌",
+    "all_forms": [
+      "味噌"
+    ],
+    "reading": "みそ",
+    "all_readings": [
+      "みそ"
+    ],
+    "meanings": [
+      "miso",
+      "bean paste"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 288,
+    "word": "お祝い",
+    "all_forms": [
+      "お祝い"
+    ],
+    "reading": "おいわい",
+    "all_readings": [
+      "おいわい"
+    ],
+    "meanings": [
+      "congratulation",
+      "celebration"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 289,
+    "word": "乗り物",
+    "all_forms": [
+      "乗り物"
+    ],
+    "reading": "のりもの",
+    "all_readings": [
+      "のりもの"
+    ],
+    "meanings": [
+      "vehicle"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 290,
+    "word": "案内",
+    "all_forms": [
+      "案内"
+    ],
+    "reading": "あんないする",
+    "all_readings": [
+      "あんないする"
+    ],
+    "meanings": [
+      "information",
+      "guidance"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 291,
+    "word": "通う",
+    "all_forms": [
+      "通う"
+    ],
+    "reading": "かよう",
+    "all_readings": [
+      "かよう"
+    ],
+    "meanings": [
+      "to go back and forth; to commute"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 292,
+    "word": "連れる",
+    "all_forms": [
+      "連れる"
+    ],
+    "reading": "つれる",
+    "all_readings": [
+      "つれる"
+    ],
+    "meanings": [
+      "to lead",
+      "to take (a person)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 293,
+    "word": "技術",
+    "all_forms": [
+      "技術"
+    ],
+    "reading": "ぎじゅつ",
+    "all_readings": [
+      "ぎじゅつ"
+    ],
+    "meanings": [
+      "technique",
+      "technology",
+      "skill"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 294,
+    "word": "小鳥",
+    "all_forms": [
+      "小鳥"
+    ],
+    "reading": "ことり",
+    "all_readings": [
+      "ことり"
+    ],
+    "meanings": [
+      "small bird"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 295,
+    "word": "下宿",
+    "all_forms": [
+      "下宿"
+    ],
+    "reading": "げしゅく",
+    "all_readings": [
+      "げしゅく"
+    ],
+    "meanings": [
+      "lodging",
+      "boarding house"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 296,
+    "word": "ジャム",
+    "all_forms": [
+      "ジャム"
+    ],
+    "reading": "ジャム",
+    "all_readings": [
+      "ジャム"
+    ],
+    "meanings": [
+      "jam"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 297,
+    "word": "招待",
+    "all_forms": [
+      "招待"
+    ],
+    "reading": "しょうたいする",
+    "all_readings": [
+      "しょうたいする"
+    ],
+    "meanings": [
+      "invitation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 298,
+    "word": "鏡",
+    "all_forms": [
+      "鏡"
+    ],
+    "reading": "かがみ",
+    "all_readings": [
+      "かがみ"
+    ],
+    "meanings": [
+      "mirror"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 299,
+    "word": "はず",
+    "all_forms": [
+      "はず"
+    ],
+    "reading": "はず",
+    "all_readings": [
+      "はず"
+    ],
+    "meanings": [
+      "it should be so"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 300,
+    "word": "法律",
+    "all_forms": [
+      "法律"
+    ],
+    "reading": "ほうりつ",
+    "all_readings": [
+      "ほうりつ"
+    ],
+    "meanings": [
+      "law"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 301,
+    "word": "進む",
+    "all_forms": [
+      "進む"
+    ],
+    "reading": "すすむ",
+    "all_readings": [
+      "すすむ"
+    ],
+    "meanings": [
+      "to advance",
+      "to proceed"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 302,
+    "word": "楽む",
+    "all_forms": [
+      "楽む"
+    ],
+    "reading": "たのしむ",
+    "all_readings": [
+      "たのしむ"
+    ],
+    "meanings": [
+      "to enjoy"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 303,
+    "word": "貿易",
+    "all_forms": [
+      "貿易"
+    ],
+    "reading": "ぼうえき",
+    "all_readings": [
+      "ぼうえき"
+    ],
+    "meanings": [
+      "trade"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 304,
+    "word": "反対",
+    "all_forms": [
+      "反対"
+    ],
+    "reading": "はんたい",
+    "all_readings": [
+      "はんたい"
+    ],
+    "meanings": [
+      "oppose",
+      "opposition",
+      "resistance"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 305,
+    "word": "おる",
+    "all_forms": [
+      "おる"
+    ],
+    "reading": "おる",
+    "all_readings": [
+      "おる"
+    ],
+    "meanings": [
+      "-- extra-modest expression for いる --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 306,
+    "word": "申す",
+    "all_forms": [
+      "申す"
+    ],
+    "reading": "もうす",
+    "all_readings": [
+      "もうす"
+    ],
+    "meanings": [
+      "-- extra-modest (humble) expression for 言う (いう) --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 307,
+    "word": "試験",
+    "all_forms": [
+      "試験"
+    ],
+    "reading": "しけん",
+    "all_readings": [
+      "しけん"
+    ],
+    "meanings": [
+      "an exam"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 308,
+    "word": "真面目",
+    "all_forms": [
+      "真面目"
+    ],
+    "reading": "まじめ",
+    "all_readings": [
+      "まじめ"
+    ],
+    "meanings": [
+      "diligent",
+      "serious"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 309,
+    "word": "ごらんになる",
+    "all_forms": [
+      "ごらんになる"
+    ],
+    "reading": "",
+    "all_readings": [
+      ""
+    ],
+    "meanings": [
+      "-- honorific expression for みる --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 310,
+    "word": "店員",
+    "all_forms": [
+      "店員"
+    ],
+    "reading": "てんいん",
+    "all_readings": [
+      "てんいん"
+    ],
+    "meanings": [
+      "clerk; shop-employee"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 311,
+    "word": "泊まる",
+    "all_forms": [
+      "泊まる"
+    ],
+    "reading": "とまる",
+    "all_readings": [
+      "とまる"
+    ],
+    "meanings": [
+      "to stay (over night) (v.i.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 312,
+    "word": "よろしい",
+    "all_forms": [
+      "よろしい"
+    ],
+    "reading": "よろしい",
+    "all_readings": [
+      "よろしい"
+    ],
+    "meanings": [
+      "(hon.) good",
+      "OK",
+      "all right"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 313,
+    "word": "今夜",
+    "all_forms": [
+      "今夜"
+    ],
+    "reading": "こんや",
+    "all_readings": [
+      "こんや"
+    ],
+    "meanings": [
+      "this evening",
+      "tonight"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 314,
+    "word": "おつり",
+    "all_forms": [
+      "おつり"
+    ],
+    "reading": "おつり",
+    "all_readings": [
+      "おつり"
+    ],
+    "meanings": [
+      "change; balance of money returned to the purchaser"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 315,
+    "word": "チェックする",
+    "all_forms": [
+      "チェックする"
+    ],
+    "reading": "チェックする",
+    "all_readings": [
+      "チェックする"
+    ],
+    "meanings": [
+      "check"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 316,
+    "word": "会話",
+    "all_forms": [
+      "会話"
+    ],
+    "reading": "かいわ",
+    "all_readings": [
+      "かいわ"
+    ],
+    "meanings": [
+      "conversation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 317,
+    "word": "空気",
+    "all_forms": [
+      "空気"
+    ],
+    "reading": "くうき",
+    "all_readings": [
+      "くうき"
+    ],
+    "meanings": [
+      "air",
+      "atmosphere"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 318,
+    "word": "交通",
+    "all_forms": [
+      "交通"
+    ],
+    "reading": "こうつう",
+    "all_readings": [
+      "こうつう"
+    ],
+    "meanings": [
+      "traffic",
+      "transportation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 319,
+    "word": "ワープロ",
+    "all_forms": [
+      "ワープロ"
+    ],
+    "reading": "ワープロ",
+    "all_readings": [
+      "ワープロ"
+    ],
+    "meanings": [
+      "word processor"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 320,
+    "word": "喜ぶ",
+    "all_forms": [
+      "喜ぶ"
+    ],
+    "reading": "よろこぶ",
+    "all_readings": [
+      "よろこぶ"
+    ],
+    "meanings": [
+      "to rejoice",
+      "to be delighted",
+      "to be glad"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 321,
+    "word": "急行",
+    "all_forms": [
+      "急行"
+    ],
+    "reading": "きゅうこう",
+    "all_readings": [
+      "きゅうこう"
+    ],
+    "meanings": [
+      "express train or bus"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 322,
+    "word": "皆",
+    "all_forms": [
+      "皆"
+    ],
+    "reading": "みな",
+    "all_readings": [
+      "みな"
+    ],
+    "meanings": [
+      "everyone"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 323,
+    "word": "味",
+    "all_forms": [
+      "味"
+    ],
+    "reading": "あじ",
+    "all_readings": [
+      "あじ"
+    ],
+    "meanings": [
+      "flavor",
+      "taste"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 324,
+    "word": "空港",
+    "all_forms": [
+      "空港"
+    ],
+    "reading": "くうこう",
+    "all_readings": [
+      "くうこう"
+    ],
+    "meanings": [
+      "airport"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 325,
+    "word": "手袋",
+    "all_forms": [
+      "手袋"
+    ],
+    "reading": "てぶくろ",
+    "all_readings": [
+      "てぶくろ"
+    ],
+    "meanings": [
+      "glove(s)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 326,
+    "word": "校長",
+    "all_forms": [
+      "校長"
+    ],
+    "reading": "こうちょう",
+    "all_readings": [
+      "こうちょう"
+    ],
+    "meanings": [
+      "principal",
+      "headmaster"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 327,
+    "word": "ごちそう",
+    "all_forms": [
+      "ごちそう"
+    ],
+    "reading": "ごちそう",
+    "all_readings": [
+      "ごちそう"
+    ],
+    "meanings": [
+      "feast",
+      "treating (someone)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 328,
+    "word": "踊り",
+    "all_forms": [
+      "踊り"
+    ],
+    "reading": "おどり",
+    "all_readings": [
+      "おどり"
+    ],
+    "meanings": [
+      "dance"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 329,
+    "word": "興味",
+    "all_forms": [
+      "興味"
+    ],
+    "reading": "きょうみ",
+    "all_readings": [
+      "きょうみ"
+    ],
+    "meanings": [
+      "interest (in something)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 330,
+    "word": "引っ越す",
+    "all_forms": [
+      "引っ越す"
+    ],
+    "reading": "ひっこす",
+    "all_readings": [
+      "ひっこす"
+    ],
+    "meanings": [
+      "to move to a new place of residence"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 331,
+    "word": "冷房",
+    "all_forms": [
+      "冷房"
+    ],
+    "reading": "れいぼう",
+    "all_readings": [
+      "れいぼう"
+    ],
+    "meanings": [
+      "cooling",
+      "air conditioning"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 332,
+    "word": "都合",
+    "all_forms": [
+      "都合"
+    ],
+    "reading": "つごう",
+    "all_readings": [
+      "つごう"
+    ],
+    "meanings": [
+      "circumstances",
+      "convenience"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 333,
+    "word": "遠慮",
+    "all_forms": [
+      "遠慮"
+    ],
+    "reading": "えんりょする",
+    "all_readings": [
+      "えんりょする"
+    ],
+    "meanings": [
+      "restraint",
+      "reserve",
+      "hesitate"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 334,
+    "word": "亡くなる",
+    "all_forms": [
+      "亡くなる"
+    ],
+    "reading": "なくなる",
+    "all_readings": [
+      "なくなる"
+    ],
+    "meanings": [
+      "to pass away"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 335,
+    "word": "科学",
+    "all_forms": [
+      "科学"
+    ],
+    "reading": "かがく",
+    "all_readings": [
+      "かがく"
+    ],
+    "meanings": [
+      "science"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 336,
+    "word": "はっきり",
+    "all_forms": [
+      "はっきり"
+    ],
+    "reading": "はっきり",
+    "all_readings": [
+      "はっきり"
+    ],
+    "meanings": [
+      "clearly",
+      "distinctly"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 337,
+    "word": "差し上げる",
+    "all_forms": [
+      "差し上げる"
+    ],
+    "reading": "さしあげる",
+    "all_readings": [
+      "さしあげる"
+    ],
+    "meanings": [
+      "-- humble expression for あげる --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 338,
+    "word": "気持ち",
+    "all_forms": [
+      "気持ち"
+    ],
+    "reading": "きもち",
+    "all_readings": [
+      "きもち"
+    ],
+    "meanings": [
+      "feeling",
+      "sensation",
+      "mood"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 339,
+    "word": "祖父",
+    "all_forms": [
+      "祖父"
+    ],
+    "reading": "そふ",
+    "all_readings": [
+      "そふ"
+    ],
+    "meanings": [
+      "grandfather"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 340,
+    "word": "港",
+    "all_forms": [
+      "港"
+    ],
+    "reading": "みなと",
+    "all_readings": [
+      "みなと"
+    ],
+    "meanings": [
+      "harbor",
+      "port"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 341,
+    "word": "予約",
+    "all_forms": [
+      "予約"
+    ],
+    "reading": "よやく",
+    "all_readings": [
+      "よやく"
+    ],
+    "meanings": [
+      "reservation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 342,
+    "word": "凄い",
+    "all_forms": [
+      "凄い"
+    ],
+    "reading": "すごい",
+    "all_readings": [
+      "すごい"
+    ],
+    "meanings": [
+      "terrific",
+      "great"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 343,
+    "word": "入学",
+    "all_forms": [
+      "入学"
+    ],
+    "reading": "にゅうがくする",
+    "all_readings": [
+      "にゅうがくする"
+    ],
+    "meanings": [
+      "entry to school or university"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 344,
+    "word": "片付ける",
+    "all_forms": [
+      "片付ける"
+    ],
+    "reading": "かたづける",
+    "all_readings": [
+      "かたづける"
+    ],
+    "meanings": [
+      "to (clean) tidy up (v.t.)",
+      "to put away"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 345,
+    "word": "写す",
+    "all_forms": [
+      "写す"
+    ],
+    "reading": "うつす",
+    "all_readings": [
+      "うつす"
+    ],
+    "meanings": [
+      "to copy (v.t.); to photograph"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 346,
+    "word": "パソコン",
+    "all_forms": [
+      "パソコン"
+    ],
+    "reading": "パソコン",
+    "all_readings": [
+      "パソコン"
+    ],
+    "meanings": [
+      "(personal) computer"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 347,
+    "word": "部長",
+    "all_forms": [
+      "部長"
+    ],
+    "reading": "ぶちょう",
+    "all_readings": [
+      "ぶちょう"
+    ],
+    "meanings": [
+      "department (division) manager"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 348,
+    "word": "火事",
+    "all_forms": [
+      "火事"
+    ],
+    "reading": "かじ",
+    "all_readings": [
+      "かじ"
+    ],
+    "meanings": [
+      "fire"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 349,
+    "word": "足す",
+    "all_forms": [
+      "足す"
+    ],
+    "reading": "たす",
+    "all_readings": [
+      "たす"
+    ],
+    "meanings": [
+      "to add (numbers)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 350,
+    "word": "教会",
+    "all_forms": [
+      "教会"
+    ],
+    "reading": "きょうかい",
+    "all_readings": [
+      "きょうかい"
+    ],
+    "meanings": [
+      "church"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 351,
+    "word": "彼ら",
+    "all_forms": [
+      "彼ら"
+    ],
+    "reading": "かれら",
+    "all_readings": [
+      "かれら"
+    ],
+    "meanings": [
+      "they (usually male)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 352,
+    "word": "一杯",
+    "all_forms": [
+      "一杯"
+    ],
+    "reading": "いっぱい",
+    "all_readings": [
+      "いっぱい"
+    ],
+    "meanings": [
+      "full",
+      "to the utmost"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 353,
+    "word": "アメリカ",
+    "all_forms": [
+      "アメリカ"
+    ],
+    "reading": "アメリカ",
+    "all_readings": [
+      "アメリカ"
+    ],
+    "meanings": [
+      "America",
+      "U.S.A."
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 354,
+    "word": "男性",
+    "all_forms": [
+      "男性"
+    ],
+    "reading": "だんせい",
+    "all_readings": [
+      "だんせい"
+    ],
+    "meanings": [
+      "man; male"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 355,
+    "word": "理由",
+    "all_forms": [
+      "理由"
+    ],
+    "reading": "りゆう",
+    "all_readings": [
+      "りゆう"
+    ],
+    "meanings": [
+      "reason"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 356,
+    "word": "生産",
+    "all_forms": [
+      "生産"
+    ],
+    "reading": "せいさんする",
+    "all_readings": [
+      "せいさんする"
+    ],
+    "meanings": [
+      "production; to produce"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 357,
+    "word": "着物",
+    "all_forms": [
+      "着物"
+    ],
+    "reading": "きもの",
+    "all_readings": [
+      "きもの"
+    ],
+    "meanings": [
+      "kimono; Japanese traditional dress"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 358,
+    "word": "おもちゃ",
+    "all_forms": [
+      "おもちゃ"
+    ],
+    "reading": "おもちゃ",
+    "all_readings": [
+      "おもちゃ"
+    ],
+    "meanings": [
+      "a toy"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 359,
+    "word": "暮れる",
+    "all_forms": [
+      "暮れる"
+    ],
+    "reading": "くれる",
+    "all_readings": [
+      "くれる"
+    ],
+    "meanings": [
+      "to get dark",
+      "to come to an end"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 360,
+    "word": "釣る",
+    "all_forms": [
+      "釣る"
+    ],
+    "reading": "つる",
+    "all_readings": [
+      "つる"
+    ],
+    "meanings": [
+      "to fish"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 361,
+    "word": "～ちゃん",
+    "all_forms": [
+      "～ちゃん"
+    ],
+    "reading": "～ちゃん",
+    "all_readings": [
+      "～ちゃん"
+    ],
+    "meanings": [
+      "suffix for familiar (female) person"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 362,
+    "word": "打つ",
+    "all_forms": [
+      "打つ"
+    ],
+    "reading": "うつ",
+    "all_readings": [
+      "うつ"
+    ],
+    "meanings": [
+      "to hit",
+      "to strike"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 363,
+    "word": "あんな",
+    "all_forms": [
+      "あんな"
+    ],
+    "reading": "あんな",
+    "all_readings": [
+      "あんな"
+    ],
+    "meanings": [
+      "such",
+      "like that"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 364,
+    "word": "謝る",
+    "all_forms": [
+      "謝る"
+    ],
+    "reading": "あやまる",
+    "all_readings": [
+      "あやまる"
+    ],
+    "meanings": [
+      "to apologize"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 365,
+    "word": "昼間",
+    "all_forms": [
+      "昼間"
+    ],
+    "reading": "ひるま",
+    "all_readings": [
+      "ひるま"
+    ],
+    "meanings": [
+      "daytime",
+      "during the day"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 366,
+    "word": "教育",
+    "all_forms": [
+      "教育"
+    ],
+    "reading": "きょういく",
+    "all_readings": [
+      "きょういく"
+    ],
+    "meanings": [
+      "education"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 367,
+    "word": "女性",
+    "all_forms": [
+      "女性"
+    ],
+    "reading": "じょせい",
+    "all_readings": [
+      "じょせい"
+    ],
+    "meanings": [
+      "woman"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 368,
+    "word": "米",
+    "all_forms": [
+      "米"
+    ],
+    "reading": "こめ",
+    "all_readings": [
+      "こめ"
+    ],
+    "meanings": [
+      "uncooked rice"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 369,
+    "word": "邪魔",
+    "all_forms": [
+      "邪魔"
+    ],
+    "reading": "じゃま",
+    "all_readings": [
+      "じゃま"
+    ],
+    "meanings": [
+      "hindrance",
+      "intrusion"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 370,
+    "word": "国際",
+    "all_forms": [
+      "国際"
+    ],
+    "reading": "こくさい",
+    "all_readings": [
+      "こくさい"
+    ],
+    "meanings": [
+      "international"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 371,
+    "word": "隅",
+    "all_forms": [
+      "隅"
+    ],
+    "reading": "すみ",
+    "all_readings": [
+      "すみ"
+    ],
+    "meanings": [
+      "corner"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 372,
+    "word": "伺う",
+    "all_forms": [
+      "伺う"
+    ],
+    "reading": "うかがう",
+    "all_readings": [
+      "うかがう"
+    ],
+    "meanings": [
+      "humble form of 行く (いく)",
+      "聞く (きく) and 来る (くる)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 373,
+    "word": "再来週",
+    "all_forms": [
+      "再来週"
+    ],
+    "reading": "さらいしゅう",
+    "all_readings": [
+      "さらいしゅう"
+    ],
+    "meanings": [
+      "the week after next"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 374,
+    "word": "夢",
+    "all_forms": [
+      "夢"
+    ],
+    "reading": "ゆめ",
+    "all_readings": [
+      "ゆめ"
+    ],
+    "meanings": [
+      "a dream"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 375,
+    "word": "喉",
+    "all_forms": [
+      "喉"
+    ],
+    "reading": "のど",
+    "all_readings": [
+      "のど"
+    ],
+    "meanings": [
+      "throat"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 376,
+    "word": "最近",
+    "all_forms": [
+      "最近"
+    ],
+    "reading": "さいきん",
+    "all_readings": [
+      "さいきん"
+    ],
+    "meanings": [
+      "recently",
+      "nowadays",
+      "in recent years",
+      "most recent",
+      "latest"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 377,
+    "word": "周り",
+    "all_forms": [
+      "周り"
+    ],
+    "reading": "まわり",
+    "all_readings": [
+      "まわり"
+    ],
+    "meanings": [
+      "surroundings"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 378,
+    "word": "歴史",
+    "all_forms": [
+      "歴史"
+    ],
+    "reading": "れきし",
+    "all_readings": [
+      "れきし"
+    ],
+    "meanings": [
+      "history"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 379,
+    "word": "不便",
+    "all_forms": [
+      "不便"
+    ],
+    "reading": "ふべん",
+    "all_readings": [
+      "ふべん"
+    ],
+    "meanings": [
+      "inconvenience"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 380,
+    "word": "血",
+    "all_forms": [
+      "血"
+    ],
+    "reading": "ち",
+    "all_readings": [
+      "ち"
+    ],
+    "meanings": [
+      "blood"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 381,
+    "word": "～続ける",
+    "all_forms": [
+      "～続ける"
+    ],
+    "reading": "～つづける",
+    "all_readings": [
+      "～つづける"
+    ],
+    "meanings": [
+      "to continue doing ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 382,
+    "word": "毛",
+    "all_forms": [
+      "毛"
+    ],
+    "reading": "け",
+    "all_readings": [
+      "け"
+    ],
+    "meanings": [
+      "hair",
+      "fur"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 383,
+    "word": "ひどい",
+    "all_forms": [
+      "ひどい"
+    ],
+    "reading": "ひどい",
+    "all_readings": [
+      "ひどい"
+    ],
+    "meanings": [
+      "terrible",
+      "awful",
+      "unfair",
+      "cruel"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 384,
+    "word": "例えば",
+    "all_forms": [
+      "例えば"
+    ],
+    "reading": "たとえば",
+    "all_readings": [
+      "たとえば"
+    ],
+    "meanings": [
+      "for example",
+      "e.g."
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 385,
+    "word": "中々",
+    "all_forms": [
+      "中々"
+    ],
+    "reading": "なかなか",
+    "all_readings": [
+      "なかなか"
+    ],
+    "meanings": [
+      "very",
+      "considerably",
+      "quite"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 386,
+    "word": "随分",
+    "all_forms": [
+      "随分"
+    ],
+    "reading": "ずいぶん",
+    "all_readings": [
+      "ずいぶん"
+    ],
+    "meanings": [
+      "extremely"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 387,
+    "word": "～やすい",
+    "all_forms": [
+      "～やすい"
+    ],
+    "reading": "～やすい",
+    "all_readings": [
+      "～やすい"
+    ],
+    "meanings": [
+      "easy to do ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 388,
+    "word": "押し入れ",
+    "all_forms": [
+      "押し入れ"
+    ],
+    "reading": "おしいれ",
+    "all_readings": [
+      "おしいれ"
+    ],
+    "meanings": [
+      "closet"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 389,
+    "word": "電灯",
+    "all_forms": [
+      "電灯"
+    ],
+    "reading": "でんとう",
+    "all_readings": [
+      "でんとう"
+    ],
+    "meanings": [
+      "electric light"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 390,
+    "word": "叱る",
+    "all_forms": [
+      "叱る"
+    ],
+    "reading": "しかる",
+    "all_readings": [
+      "しかる"
+    ],
+    "meanings": [
+      "to scold"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 391,
+    "word": "サンダル",
+    "all_forms": [
+      "サンダル"
+    ],
+    "reading": "サンダル",
+    "all_readings": [
+      "サンダル"
+    ],
+    "meanings": [
+      "sandal"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 392,
+    "word": "びっくりする",
+    "all_forms": [
+      "びっくりする"
+    ],
+    "reading": "びっくりする",
+    "all_readings": [
+      "びっくりする"
+    ],
+    "meanings": [
+      "to be surprised"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 393,
+    "word": "うまい",
+    "all_forms": [
+      "うまい"
+    ],
+    "reading": "うまい",
+    "all_readings": [
+      "うまい"
+    ],
+    "meanings": [
+      "delicious; skillful; fortunate"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 394,
+    "word": "変える",
+    "all_forms": [
+      "変える"
+    ],
+    "reading": "かえる",
+    "all_readings": [
+      "かえる"
+    ],
+    "meanings": [
+      "to change",
+      "to alter",
+      "to vary"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 395,
+    "word": "講堂",
+    "all_forms": [
+      "講堂"
+    ],
+    "reading": "こうどう",
+    "all_readings": [
+      "こうどう"
+    ],
+    "meanings": [
+      "auditorium"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 396,
+    "word": "子",
+    "all_forms": [
+      "子"
+    ],
+    "reading": "こ",
+    "all_readings": [
+      "こ"
+    ],
+    "meanings": [
+      "child"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 397,
+    "word": "沸かす",
+    "all_forms": [
+      "沸かす"
+    ],
+    "reading": "わかす",
+    "all_readings": [
+      "わかす"
+    ],
+    "meanings": [
+      "to boil"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 398,
+    "word": "レジ",
+    "all_forms": [
+      "レジ"
+    ],
+    "reading": "レジ",
+    "all_readings": [
+      "レジ"
+    ],
+    "meanings": [
+      "register"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 399,
+    "word": "しばらく",
+    "all_forms": [
+      "しばらく"
+    ],
+    "reading": "しばらく",
+    "all_readings": [
+      "しばらく"
+    ],
+    "meanings": [
+      "little while"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 400,
+    "word": "特に",
+    "all_forms": [
+      "特に"
+    ],
+    "reading": "とくに",
+    "all_readings": [
+      "とくに"
+    ],
+    "meanings": [
+      "particularly"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 401,
+    "word": "空く",
+    "all_forms": [
+      "空く"
+    ],
+    "reading": "あく",
+    "all_readings": [
+      "あく"
+    ],
+    "meanings": [
+      "to open",
+      "to become empty (vacant)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 402,
+    "word": "計画",
+    "all_forms": [
+      "計画"
+    ],
+    "reading": "けいかくする",
+    "all_readings": [
+      "けいかくする"
+    ],
+    "meanings": [
+      "plan",
+      "project",
+      "schedule"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 403,
+    "word": "通り",
+    "all_forms": [
+      "通り"
+    ],
+    "reading": "とおり",
+    "all_readings": [
+      "とおり"
+    ],
+    "meanings": [
+      "~ Street",
+      "~ Avenue"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 404,
+    "word": "下着",
+    "all_forms": [
+      "下着"
+    ],
+    "reading": "したぎ",
+    "all_readings": [
+      "したぎ"
+    ],
+    "meanings": [
+      "underwear"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 405,
+    "word": "経済",
+    "all_forms": [
+      "経済"
+    ],
+    "reading": "けいざい",
+    "all_readings": [
+      "けいざい"
+    ],
+    "meanings": [
+      "economics",
+      "finance",
+      "economy"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 406,
+    "word": "こう",
+    "all_forms": [
+      "こう"
+    ],
+    "reading": "こう",
+    "all_readings": [
+      "こう"
+    ],
+    "meanings": [
+      "like this",
+      "this way"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 407,
+    "word": "是非",
+    "all_forms": [
+      "是非"
+    ],
+    "reading": "ぜひ",
+    "all_readings": [
+      "ぜひ"
+    ],
+    "meanings": [
+      "certainly",
+      "by all means; without fail"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 408,
+    "word": "裏",
+    "all_forms": [
+      "裏"
+    ],
+    "reading": "うら",
+    "all_readings": [
+      "うら"
+    ],
+    "meanings": [
+      "reverse side",
+      "back"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 409,
+    "word": "為",
+    "all_forms": [
+      "為"
+    ],
+    "reading": "ため",
+    "all_readings": [
+      "ため"
+    ],
+    "meanings": [
+      "good",
+      "advantage",
+      "in order to"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 410,
+    "word": "おいでになる",
+    "all_forms": [
+      "おいでになる"
+    ],
+    "reading": "おいでになる",
+    "all_readings": [
+      "おいでになる"
+    ],
+    "meanings": [
+      "(hon.) to be"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 411,
+    "word": "変わる",
+    "all_forms": [
+      "変わる"
+    ],
+    "reading": "かわる",
+    "all_readings": [
+      "かわる"
+    ],
+    "meanings": [
+      "to change (v.i.)",
+      "to be transformed",
+      "to vary"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 412,
+    "word": "以外",
+    "all_forms": [
+      "以外"
+    ],
+    "reading": "いがい",
+    "all_readings": [
+      "いがい"
+    ],
+    "meanings": [
+      "other than",
+      "with the exception of",
+      "excepting"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 413,
+    "word": "済む",
+    "all_forms": [
+      "済む"
+    ],
+    "reading": "すむ",
+    "all_readings": [
+      "すむ"
+    ],
+    "meanings": [
+      "to finish",
+      "to end"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 414,
+    "word": "ハンバーグ",
+    "all_forms": [
+      "ハンバーグ"
+    ],
+    "reading": "ハンバーグ",
+    "all_readings": [
+      "ハンバーグ"
+    ],
+    "meanings": [
+      "hamburger steak"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 415,
+    "word": "市",
+    "all_forms": [
+      "市"
+    ],
+    "reading": "し",
+    "all_readings": [
+      "し"
+    ],
+    "meanings": [
+      "city"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 416,
+    "word": "引き出し",
+    "all_forms": [
+      "引き出し"
+    ],
+    "reading": "ひきだし",
+    "all_readings": [
+      "ひきだし"
+    ],
+    "meanings": [
+      "drawer"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 417,
+    "word": "遊び",
+    "all_forms": [
+      "遊び"
+    ],
+    "reading": "あそび",
+    "all_readings": [
+      "あそび"
+    ],
+    "meanings": [
+      "play"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 418,
+    "word": "支度",
+    "all_forms": [
+      "支度"
+    ],
+    "reading": "したくする",
+    "all_readings": [
+      "したくする"
+    ],
+    "meanings": [
+      "preparation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 419,
+    "word": "～始める",
+    "all_forms": [
+      "～始める"
+    ],
+    "reading": "～はじめる",
+    "all_readings": [
+      "～はじめる"
+    ],
+    "meanings": [
+      "to start doing ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 420,
+    "word": "見える",
+    "all_forms": [
+      "見える"
+    ],
+    "reading": "みえる",
+    "all_readings": [
+      "みえる"
+    ],
+    "meanings": [
+      "to be visible; -- polite verb meaning 来る (くる) --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 421,
+    "word": "十分",
+    "all_forms": [
+      "十分"
+    ],
+    "reading": "じゅうぶん",
+    "all_readings": [
+      "じゅうぶん"
+    ],
+    "meanings": [
+      "enough"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 422,
+    "word": "音",
+    "all_forms": [
+      "音"
+    ],
+    "reading": "おと",
+    "all_readings": [
+      "おと"
+    ],
+    "meanings": [
+      "sound",
+      "note"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 423,
+    "word": "きっと",
+    "all_forms": [
+      "きっと"
+    ],
+    "reading": "きっと",
+    "all_readings": [
+      "きっと"
+    ],
+    "meanings": [
+      "surely",
+      "definitely",
+      "undoubtedly",
+      "certainly"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 424,
+    "word": "まず",
+    "all_forms": [
+      "まず"
+    ],
+    "reading": "まず",
+    "all_readings": [
+      "まず"
+    ],
+    "meanings": [
+      "first (of all)",
+      "to start with"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 425,
+    "word": "遠く",
+    "all_forms": [
+      "遠く"
+    ],
+    "reading": "とおく",
+    "all_readings": [
+      "とおく"
+    ],
+    "meanings": [
+      "far away",
+      "distant"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 426,
+    "word": "大体",
+    "all_forms": [
+      "大体"
+    ],
+    "reading": "だいたい",
+    "all_readings": [
+      "だいたい"
+    ],
+    "meanings": [
+      "approximately; in most cases; in general; to begin with (same as もともと)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 427,
+    "word": "折れる",
+    "all_forms": [
+      "折れる"
+    ],
+    "reading": "おれる",
+    "all_readings": [
+      "おれる"
+    ],
+    "meanings": [
+      "to break",
+      "to be folded",
+      "to give in; to turn (a corner)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 428,
+    "word": "正しい",
+    "all_forms": [
+      "正しい"
+    ],
+    "reading": "ただしい",
+    "all_readings": [
+      "ただしい"
+    ],
+    "meanings": [
+      "correct"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 429,
+    "word": "輸入",
+    "all_forms": [
+      "輸入"
+    ],
+    "reading": "ゆにゅう",
+    "all_readings": [
+      "ゆにゅう"
+    ],
+    "meanings": [
+      "import"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 430,
+    "word": "返事",
+    "all_forms": [
+      "返事"
+    ],
+    "reading": "へんじ",
+    "all_readings": [
+      "へんじ"
+    ],
+    "meanings": [
+      "reply",
+      "answer"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 431,
+    "word": "都",
+    "all_forms": [
+      "都"
+    ],
+    "reading": "と",
+    "all_readings": [
+      "と"
+    ],
+    "meanings": [
+      "metropolitan"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 432,
+    "word": "産業",
+    "all_forms": [
+      "産業"
+    ],
+    "reading": "さんぎょう",
+    "all_readings": [
+      "さんぎょう"
+    ],
+    "meanings": [
+      "industry"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 433,
+    "word": "伝える",
+    "all_forms": [
+      "伝える"
+    ],
+    "reading": "つたえる",
+    "all_readings": [
+      "つたえる"
+    ],
+    "meanings": [
+      "to convey (a message); to tell",
+      "to report"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 434,
+    "word": "お金持ち",
+    "all_forms": [
+      "お金持ち"
+    ],
+    "reading": "かねもち",
+    "all_readings": [
+      "かねもち",
+      "おかねもち"
+    ],
+    "meanings": [
+      "rich person"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 435,
+    "word": "説明",
+    "all_forms": [
+      "説明"
+    ],
+    "reading": "せつめい",
+    "all_readings": [
+      "せつめい"
+    ],
+    "meanings": [
+      "explanation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 436,
+    "word": "島",
+    "all_forms": [
+      "島"
+    ],
+    "reading": "しま",
+    "all_readings": [
+      "しま"
+    ],
+    "meanings": [
+      "island"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 437,
+    "word": "道具",
+    "all_forms": [
+      "道具"
+    ],
+    "reading": "どうぐ",
+    "all_readings": [
+      "どうぐ"
+    ],
+    "meanings": [
+      "tool"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 438,
+    "word": "滑る",
+    "all_forms": [
+      "滑る"
+    ],
+    "reading": "すべる",
+    "all_readings": [
+      "すべる"
+    ],
+    "meanings": [
+      "to slide",
+      "to slip"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 439,
+    "word": "それほど",
+    "all_forms": [
+      "それほど"
+    ],
+    "reading": "それほど",
+    "all_readings": [
+      "それほど"
+    ],
+    "meanings": [
+      "to that degree; extent"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 440,
+    "word": "以上",
+    "all_forms": [
+      "以上"
+    ],
+    "reading": "いじょう",
+    "all_readings": [
+      "いじょう"
+    ],
+    "meanings": [
+      "more than; this is all"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 441,
+    "word": "～まま",
+    "all_forms": [
+      "～まま"
+    ],
+    "reading": "～まま",
+    "all_readings": [
+      "～まま"
+    ],
+    "meanings": [
+      "as it is"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 442,
+    "word": "特急",
+    "all_forms": [
+      "特急"
+    ],
+    "reading": "とっきゅう",
+    "all_readings": [
+      "とっきゅう"
+    ],
+    "meanings": [
+      "limited express (train faster than an express)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 443,
+    "word": "プレゼント",
+    "all_forms": [
+      "プレゼント"
+    ],
+    "reading": "プレゼント",
+    "all_readings": [
+      "プレゼント"
+    ],
+    "meanings": [
+      "present",
+      "gift"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 444,
+    "word": "～(に) よると",
+    "all_forms": [
+      "～(に) よると"
+    ],
+    "reading": "～(に) よると",
+    "all_readings": [
+      "～(に) よると"
+    ],
+    "meanings": [
+      "according to ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 445,
+    "word": "妻",
+    "all_forms": [
+      "妻"
+    ],
+    "reading": "つま",
+    "all_readings": [
+      "つま"
+    ],
+    "meanings": [
+      "wife (humble)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 446,
+    "word": "帰り",
+    "all_forms": [
+      "帰り"
+    ],
+    "reading": "かえり",
+    "all_readings": [
+      "かえり"
+    ],
+    "meanings": [
+      "return",
+      "coming back"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 447,
+    "word": "具合",
+    "all_forms": [
+      "具合"
+    ],
+    "reading": "ぐあい",
+    "all_readings": [
+      "ぐあい"
+    ],
+    "meanings": [
+      "condition",
+      "state",
+      "health"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 448,
+    "word": "堅",
+    "all_forms": [
+      "堅",
+      "硬",
+      "固い"
+    ],
+    "reading": "かたい",
+    "all_readings": [
+      "かたい"
+    ],
+    "meanings": [
+      "solid",
+      "hard",
+      "firm"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 449,
+    "word": "駐車場",
+    "all_forms": [
+      "駐車場"
+    ],
+    "reading": "ちゅうしゃじょう",
+    "all_readings": [
+      "ちゅうしゃじょう"
+    ],
+    "meanings": [
+      "parking lot"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 450,
+    "word": "スーツ",
+    "all_forms": [
+      "スーツ"
+    ],
+    "reading": "スーツ",
+    "all_readings": [
+      "スーツ"
+    ],
+    "meanings": [
+      "suit"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 451,
+    "word": "危険",
+    "all_forms": [
+      "危険"
+    ],
+    "reading": "きけん",
+    "all_readings": [
+      "きけん"
+    ],
+    "meanings": [
+      "danger",
+      "risk",
+      "hazard"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 452,
+    "word": "髪",
+    "all_forms": [
+      "髪"
+    ],
+    "reading": "かみ",
+    "all_readings": [
+      "かみ"
+    ],
+    "meanings": [
+      "hair"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 453,
+    "word": "天気予報",
+    "all_forms": [
+      "天気予報"
+    ],
+    "reading": "てんきよほう",
+    "all_readings": [
+      "てんきよほう"
+    ],
+    "meanings": [
+      "weather forecast"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 454,
+    "word": "彼女",
+    "all_forms": [
+      "彼女"
+    ],
+    "reading": "かのじょ",
+    "all_readings": [
+      "かのじょ"
+    ],
+    "meanings": [
+      "girlfriend; she"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 455,
+    "word": "間",
+    "all_forms": [
+      "間"
+    ],
+    "reading": "あいだ",
+    "all_readings": [
+      "あいだ"
+    ],
+    "meanings": [
+      "space",
+      "interval"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 456,
+    "word": "卒業",
+    "all_forms": [
+      "卒業"
+    ],
+    "reading": "そつぎょう",
+    "all_readings": [
+      "そつぎょう"
+    ],
+    "meanings": [
+      "graduation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 457,
+    "word": "それで",
+    "all_forms": [
+      "それで"
+    ],
+    "reading": "それで",
+    "all_readings": [
+      "それで"
+    ],
+    "meanings": [
+      "and (conj.)",
+      "thereupon",
+      "because of that"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 458,
+    "word": "枝",
+    "all_forms": [
+      "枝"
+    ],
+    "reading": "えだ",
+    "all_readings": [
+      "えだ"
+    ],
+    "meanings": [
+      "branch",
+      "twig"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 459,
+    "word": "専門",
+    "all_forms": [
+      "専門"
+    ],
+    "reading": "せんもん",
+    "all_readings": [
+      "せんもん"
+    ],
+    "meanings": [
+      "major; speciality"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 460,
+    "word": "そろそろ",
+    "all_forms": [
+      "そろそろ"
+    ],
+    "reading": "そろそろ",
+    "all_readings": [
+      "そろそろ"
+    ],
+    "meanings": [
+      "gradually",
+      "soon"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 461,
+    "word": "送る",
+    "all_forms": [
+      "送る"
+    ],
+    "reading": "おくる",
+    "all_readings": [
+      "おくる"
+    ],
+    "meanings": [
+      "to send",
+      "to dispatch"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 462,
+    "word": "あげる",
+    "all_forms": [
+      "あげる"
+    ],
+    "reading": "あげる",
+    "all_readings": [
+      "あげる"
+    ],
+    "meanings": [
+      "to give"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 463,
+    "word": "騒ぐ",
+    "all_forms": [
+      "騒ぐ"
+    ],
+    "reading": "さわぐ",
+    "all_readings": [
+      "さわぐ"
+    ],
+    "meanings": [
+      "to make noise",
+      "to clamor"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 464,
+    "word": "尋ねる",
+    "all_forms": [
+      "尋ねる"
+    ],
+    "reading": "たずねる",
+    "all_readings": [
+      "たずねる"
+    ],
+    "meanings": [
+      "to inquire (same as 質問する)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 465,
+    "word": "放送",
+    "all_forms": [
+      "放送"
+    ],
+    "reading": "ほうそうする",
+    "all_readings": [
+      "ほうそうする"
+    ],
+    "meanings": [
+      "broadcasting"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 466,
+    "word": "政治",
+    "all_forms": [
+      "政治"
+    ],
+    "reading": "せいじ",
+    "all_readings": [
+      "せいじ"
+    ],
+    "meanings": [
+      "politics"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 467,
+    "word": "市民",
+    "all_forms": [
+      "市民"
+    ],
+    "reading": "しみん",
+    "all_readings": [
+      "しみん"
+    ],
+    "meanings": [
+      "citizen"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 468,
+    "word": "ファックス",
+    "all_forms": [
+      "ファックス"
+    ],
+    "reading": "ファックス",
+    "all_readings": [
+      "ファックス"
+    ],
+    "meanings": [
+      "fax"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 469,
+    "word": "負ける",
+    "all_forms": [
+      "負ける"
+    ],
+    "reading": "まける",
+    "all_readings": [
+      "まける"
+    ],
+    "meanings": [
+      "to lose (a game) (v.i.)",
+      "to be defeated"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 470,
+    "word": "指輪",
+    "all_forms": [
+      "指輪"
+    ],
+    "reading": "ゆびわ",
+    "all_readings": [
+      "ゆびわ"
+    ],
+    "meanings": [
+      "(finger) ring"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 471,
+    "word": "田舎",
+    "all_forms": [
+      "田舎"
+    ],
+    "reading": "いなか",
+    "all_readings": [
+      "いなか"
+    ],
+    "meanings": [
+      "rural",
+      "countryside"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 472,
+    "word": "見つける",
+    "all_forms": [
+      "見つける"
+    ],
+    "reading": "みつける",
+    "all_readings": [
+      "みつける"
+    ],
+    "meanings": [
+      "to discover",
+      "to find (v.t.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 473,
+    "word": "高校生",
+    "all_forms": [
+      "高校生"
+    ],
+    "reading": "こうこうせい",
+    "all_readings": [
+      "こうこうせい"
+    ],
+    "meanings": [
+      "high school student"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 474,
+    "word": "講義",
+    "all_forms": [
+      "講義"
+    ],
+    "reading": "こうぎ",
+    "all_readings": [
+      "こうぎ"
+    ],
+    "meanings": [
+      "a lecture"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 475,
+    "word": "そんなに",
+    "all_forms": [
+      "そんなに"
+    ],
+    "reading": "そんなに",
+    "all_readings": [
+      "そんなに"
+    ],
+    "meanings": [
+      "so much",
+      "like that"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 476,
+    "word": "昼休み",
+    "all_forms": [
+      "昼休み"
+    ],
+    "reading": "ひるやすみ",
+    "all_readings": [
+      "ひるやすみ"
+    ],
+    "meanings": [
+      "lunch break",
+      "noon recess"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 477,
+    "word": "忘れ物",
+    "all_forms": [
+      "忘れ物"
+    ],
+    "reading": "わすれもの",
+    "all_readings": [
+      "わすれもの"
+    ],
+    "meanings": [
+      "lost article",
+      "something forgotten"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 478,
+    "word": "下りる",
+    "all_forms": [
+      "下りる"
+    ],
+    "reading": "おりる",
+    "all_readings": [
+      "おりる"
+    ],
+    "meanings": [
+      "to get down",
+      "to go; come down"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 479,
+    "word": "腕",
+    "all_forms": [
+      "腕"
+    ],
+    "reading": "うで",
+    "all_readings": [
+      "うで"
+    ],
+    "meanings": [
+      "arm (in reference to body)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 480,
+    "word": "訳",
+    "all_forms": [
+      "訳"
+    ],
+    "reading": "わけ",
+    "all_readings": [
+      "わけ"
+    ],
+    "meanings": [
+      "reason; explanation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 481,
+    "word": "承知",
+    "all_forms": [
+      "承知"
+    ],
+    "reading": "しょうちする",
+    "all_readings": [
+      "しょうちする"
+    ],
+    "meanings": [
+      "consent",
+      "acceptance"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 482,
+    "word": "日記",
+    "all_forms": [
+      "日記"
+    ],
+    "reading": "にっき",
+    "all_readings": [
+      "にっき"
+    ],
+    "meanings": [
+      "diary",
+      "journal"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 483,
+    "word": "高校",
+    "all_forms": [
+      "高校",
+      "高等学校"
+    ],
+    "reading": "こうこう",
+    "all_readings": [
+      "こうこう",
+      "こうとうがっこう"
+    ],
+    "meanings": [
+      "high school; senior high school"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 484,
+    "word": "似る",
+    "all_forms": [
+      "似る"
+    ],
+    "reading": "にる",
+    "all_readings": [
+      "にる"
+    ],
+    "meanings": [
+      "to resemble",
+      "to be similar"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 485,
+    "word": "～おわる",
+    "all_forms": [
+      "～おわる"
+    ],
+    "reading": "～おわる",
+    "all_readings": [
+      "～おわる"
+    ],
+    "meanings": [
+      "to finish doing ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 486,
+    "word": "暖房",
+    "all_forms": [
+      "暖房"
+    ],
+    "reading": "だんぼう",
+    "all_readings": [
+      "だんぼう"
+    ],
+    "meanings": [
+      "heating"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 487,
+    "word": "留守",
+    "all_forms": [
+      "留守"
+    ],
+    "reading": "るす",
+    "all_readings": [
+      "るす"
+    ],
+    "meanings": [
+      "absence; not at home"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 488,
+    "word": "割合",
+    "all_forms": [
+      "割合"
+    ],
+    "reading": "わりあい",
+    "all_readings": [
+      "わりあい"
+    ],
+    "meanings": [
+      "rate",
+      "ratio",
+      "percentage"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 489,
+    "word": "寺",
+    "all_forms": [
+      "寺"
+    ],
+    "reading": "てら",
+    "all_readings": [
+      "てら"
+    ],
+    "meanings": [
+      "Buddhist temple"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 490,
+    "word": "慣れる",
+    "all_forms": [
+      "慣れる"
+    ],
+    "reading": "なれる",
+    "all_readings": [
+      "なれる"
+    ],
+    "meanings": [
+      "to grow accustomed to"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 491,
+    "word": "普通",
+    "all_forms": [
+      "普通"
+    ],
+    "reading": "ふつう",
+    "all_readings": [
+      "ふつう"
+    ],
+    "meanings": [
+      "common; usual"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 492,
+    "word": "手伝う",
+    "all_forms": [
+      "手伝う"
+    ],
+    "reading": "てつだう",
+    "all_readings": [
+      "てつだう"
+    ],
+    "meanings": [
+      "to help"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 493,
+    "word": "なるほど",
+    "all_forms": [
+      "なるほど"
+    ],
+    "reading": "なるほど",
+    "all_readings": [
+      "なるほど"
+    ],
+    "meanings": [
+      "I see; I now understand"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 494,
+    "word": "くださる",
+    "all_forms": [
+      "くださる"
+    ],
+    "reading": "くださる",
+    "all_readings": [
+      "くださる"
+    ],
+    "meanings": [
+      "(hon.) to give",
+      "to confer"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 495,
+    "word": "息子",
+    "all_forms": [
+      "息子"
+    ],
+    "reading": "むすこ",
+    "all_readings": [
+      "むすこ"
+    ],
+    "meanings": [
+      "(humble) son"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 496,
+    "word": "お子さん",
+    "all_forms": [
+      "お子さん"
+    ],
+    "reading": "おこさん",
+    "all_readings": [
+      "おこさん"
+    ],
+    "meanings": [
+      "(someone else's) child (polite)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 497,
+    "word": "会場",
+    "all_forms": [
+      "会場"
+    ],
+    "reading": "かいじょう",
+    "all_readings": [
+      "かいじょう"
+    ],
+    "meanings": [
+      "venue",
+      "meeting place"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 498,
+    "word": "笑う",
+    "all_forms": [
+      "笑う"
+    ],
+    "reading": "わらう",
+    "all_readings": [
+      "わらう"
+    ],
+    "meanings": [
+      "to laugh",
+      "to smile"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 499,
+    "word": "運ぶ",
+    "all_forms": [
+      "運ぶ"
+    ],
+    "reading": "はこぶ",
+    "all_readings": [
+      "はこぶ"
+    ],
+    "meanings": [
+      "to transport",
+      "to carry"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 500,
+    "word": "文学",
+    "all_forms": [
+      "文学"
+    ],
+    "reading": "ぶんがく",
+    "all_readings": [
+      "ぶんがく"
+    ],
+    "meanings": [
+      "literature"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 501,
+    "word": "光",
+    "all_forms": [
+      "光"
+    ],
+    "reading": "ひかり",
+    "all_readings": [
+      "ひかり"
+    ],
+    "meanings": [
+      "light"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 502,
+    "word": "お見舞い",
+    "all_forms": [
+      "お見舞い"
+    ],
+    "reading": "おみまい",
+    "all_readings": [
+      "おみまい"
+    ],
+    "meanings": [
+      "calling on someone who is ill",
+      "visit"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 503,
+    "word": "席",
+    "all_forms": [
+      "席"
+    ],
+    "reading": "せき",
+    "all_readings": [
+      "せき"
+    ],
+    "meanings": [
+      "a seat"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 504,
+    "word": "～様",
+    "all_forms": [
+      "～様"
+    ],
+    "reading": "～さま",
+    "all_readings": [
+      "～さま"
+    ],
+    "meanings": [
+      "Mr.",
+      "Mrs.",
+      "Ms."
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 505,
+    "word": "ご存じ",
+    "all_forms": [
+      "ご存じ"
+    ],
+    "reading": "ごぞんじ",
+    "all_readings": [
+      "ごぞんじ"
+    ],
+    "meanings": [
+      "knowing",
+      "acquaintance"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 506,
+    "word": "下る",
+    "all_forms": [
+      "下る"
+    ],
+    "reading": "さがる",
+    "all_readings": [
+      "さがる"
+    ],
+    "meanings": [
+      "to descend",
+      "to drop",
+      "to fall"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 507,
+    "word": "字",
+    "all_forms": [
+      "字"
+    ],
+    "reading": "じ",
+    "all_readings": [
+      "じ"
+    ],
+    "meanings": [
+      "letter; character"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 508,
+    "word": "アジア",
+    "all_forms": [
+      "アジア"
+    ],
+    "reading": "アジア",
+    "all_readings": [
+      "アジア"
+    ],
+    "meanings": [
+      "Asia"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 509,
+    "word": "褒める",
+    "all_forms": [
+      "褒める"
+    ],
+    "reading": "ほめる",
+    "all_readings": [
+      "ほめる"
+    ],
+    "meanings": [
+      "to praise; to say nice things"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 510,
+    "word": "空く",
+    "all_forms": [
+      "空く"
+    ],
+    "reading": "すく",
+    "all_readings": [
+      "すく"
+    ],
+    "meanings": [
+      "to be empty (in reference to people)",
+      "to be less crowded"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 511,
+    "word": "あ",
+    "all_forms": [
+      "あ"
+    ],
+    "reading": "あ",
+    "all_readings": [
+      "あ"
+    ],
+    "meanings": [
+      "Ah"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 512,
+    "word": "最も",
+    "all_forms": [
+      "最も"
+    ],
+    "reading": "もっとも",
+    "all_readings": [
+      "もっとも"
+    ],
+    "meanings": [
+      "most"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 513,
+    "word": "合う",
+    "all_forms": [
+      "合う"
+    ],
+    "reading": "あう",
+    "all_readings": [
+      "あう"
+    ],
+    "meanings": [
+      "to fit",
+      "to match"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 514,
+    "word": "～代",
+    "all_forms": [
+      "～代"
+    ],
+    "reading": "～だい",
+    "all_readings": [
+      "～だい"
+    ],
+    "meanings": [
+      "~ age; period"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 515,
+    "word": "最後",
+    "all_forms": [
+      "最後"
+    ],
+    "reading": "さいご",
+    "all_readings": [
+      "さいご"
+    ],
+    "meanings": [
+      "last",
+      "end"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 516,
+    "word": "値段",
+    "all_forms": [
+      "値段"
+    ],
+    "reading": "ねだん",
+    "all_readings": [
+      "ねだん"
+    ],
+    "meanings": [
+      "price"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 517,
+    "word": "退院",
+    "all_forms": [
+      "退院"
+    ],
+    "reading": "たいいんする",
+    "all_readings": [
+      "たいいんする"
+    ],
+    "meanings": [
+      "leaving hospital"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 518,
+    "word": "展覧会",
+    "all_forms": [
+      "展覧会"
+    ],
+    "reading": "てんらんかい",
+    "all_readings": [
+      "てんらんかい"
+    ],
+    "meanings": [
+      "exhibition"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 519,
+    "word": "久しぶり",
+    "all_forms": [
+      "久しぶり"
+    ],
+    "reading": "ひさしぶり",
+    "all_readings": [
+      "ひさしぶり"
+    ],
+    "meanings": [
+      "it has been a long time; for the first time in a long time"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 520,
+    "word": "カーテン",
+    "all_forms": [
+      "カーテン"
+    ],
+    "reading": "カーテン",
+    "all_readings": [
+      "カーテン"
+    ],
+    "meanings": [
+      "curtain"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 521,
+    "word": "汽車",
+    "all_forms": [
+      "汽車"
+    ],
+    "reading": "きしゃ",
+    "all_readings": [
+      "きしゃ"
+    ],
+    "meanings": [
+      "train (steam)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 522,
+    "word": "遅れる",
+    "all_forms": [
+      "遅れる"
+    ],
+    "reading": "おくれる",
+    "all_readings": [
+      "おくれる"
+    ],
+    "meanings": [
+      "to (be) become late"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 523,
+    "word": "見つかる",
+    "all_forms": [
+      "見つかる"
+    ],
+    "reading": "みつかる",
+    "all_readings": [
+      "みつかる"
+    ],
+    "meanings": [
+      "to be found (v.i.)",
+      "to be discovered"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 524,
+    "word": "召し上がる",
+    "all_forms": [
+      "召し上がる"
+    ],
+    "reading": "めしあがる",
+    "all_readings": [
+      "めしあがる"
+    ],
+    "meanings": [
+      "-- honorific form of 食べる (たべる) and 飲む (のむ) --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 525,
+    "word": "太る",
+    "all_forms": [
+      "太る"
+    ],
+    "reading": "ふとる",
+    "all_readings": [
+      "ふとる"
+    ],
+    "meanings": [
+      "to gain weight"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 526,
+    "word": "注射",
+    "all_forms": [
+      "注射"
+    ],
+    "reading": "ちゅうしゃ",
+    "all_readings": [
+      "ちゅうしゃ"
+    ],
+    "meanings": [
+      "injection"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 527,
+    "word": "様",
+    "all_forms": [
+      "様"
+    ],
+    "reading": "よう",
+    "all_readings": [
+      "よう"
+    ],
+    "meanings": [
+      "way",
+      "manner",
+      "kind"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 528,
+    "word": "～おき",
+    "all_forms": [
+      "～おき"
+    ],
+    "reading": "～おき",
+    "all_readings": [
+      "～おき"
+    ],
+    "meanings": [
+      "after every ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 529,
+    "word": "最初",
+    "all_forms": [
+      "最初"
+    ],
+    "reading": "さいしょ",
+    "all_readings": [
+      "さいしょ"
+    ],
+    "meanings": [
+      "beginning",
+      "first"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 530,
+    "word": "御～",
+    "all_forms": [
+      "御～"
+    ],
+    "reading": "ご～",
+    "all_readings": [
+      "ご～"
+    ],
+    "meanings": [
+      "honorable ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 531,
+    "word": "安心",
+    "all_forms": [
+      "安心"
+    ],
+    "reading": "あんしん",
+    "all_readings": [
+      "あんしん"
+    ],
+    "meanings": [
+      "peace of mind",
+      "relief"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 532,
+    "word": "直る",
+    "all_forms": [
+      "直る"
+    ],
+    "reading": "なおる",
+    "all_readings": [
+      "なおる"
+    ],
+    "meanings": [
+      "to be fixed"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 533,
+    "word": "集める",
+    "all_forms": [
+      "集める"
+    ],
+    "reading": "あつめる",
+    "all_readings": [
+      "あつめる"
+    ],
+    "meanings": [
+      "to collect",
+      "to gather (v.t.)",
+      "to assemble"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 534,
+    "word": "直す",
+    "all_forms": [
+      "直す"
+    ],
+    "reading": "なおす",
+    "all_readings": [
+      "なおす"
+    ],
+    "meanings": [
+      "to correct (v.t.); to fix"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 535,
+    "word": "続く",
+    "all_forms": [
+      "続く"
+    ],
+    "reading": "つづく",
+    "all_readings": [
+      "つづく"
+    ],
+    "meanings": [
+      "to be continued"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 536,
+    "word": "先輩",
+    "all_forms": [
+      "先輩"
+    ],
+    "reading": "せんぱい",
+    "all_readings": [
+      "せんぱい"
+    ],
+    "meanings": [
+      "senior members of a group"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 537,
+    "word": "約束",
+    "all_forms": [
+      "約束"
+    ],
+    "reading": "やくそく",
+    "all_readings": [
+      "やくそく"
+    ],
+    "meanings": [
+      "arrangement",
+      "appointment",
+      "promise"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 538,
+    "word": "世話",
+    "all_forms": [
+      "世話"
+    ],
+    "reading": "せわする",
+    "all_readings": [
+      "せわする"
+    ],
+    "meanings": [
+      "looking after; to look after"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 539,
+    "word": "近所",
+    "all_forms": [
+      "近所"
+    ],
+    "reading": "きんじょ",
+    "all_readings": [
+      "きんじょ"
+    ],
+    "meanings": [
+      "neighborhood"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 540,
+    "word": "将来",
+    "all_forms": [
+      "将来"
+    ],
+    "reading": "しょうらい",
+    "all_readings": [
+      "しょうらい"
+    ],
+    "meanings": [
+      "(in the) future; prospects"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 541,
+    "word": "億",
+    "all_forms": [
+      "億"
+    ],
+    "reading": "おく",
+    "all_readings": [
+      "おく"
+    ],
+    "meanings": [
+      "hundred million"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 542,
+    "word": "数学",
+    "all_forms": [
+      "数学"
+    ],
+    "reading": "すうがく",
+    "all_readings": [
+      "すうがく"
+    ],
+    "meanings": [
+      "mathematics"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 543,
+    "word": "文化",
+    "all_forms": [
+      "文化"
+    ],
+    "reading": "ぶんか",
+    "all_readings": [
+      "ぶんか"
+    ],
+    "meanings": [
+      "culture"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 544,
+    "word": "払う",
+    "all_forms": [
+      "払う"
+    ],
+    "reading": "はらう",
+    "all_readings": [
+      "はらう"
+    ],
+    "meanings": [
+      "to pay"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 545,
+    "word": "習慣",
+    "all_forms": [
+      "習慣"
+    ],
+    "reading": "しゅうかん",
+    "all_readings": [
+      "しゅうかん"
+    ],
+    "meanings": [
+      "custom (in reference to culture)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 546,
+    "word": "焼ける",
+    "all_forms": [
+      "焼ける"
+    ],
+    "reading": "やける",
+    "all_readings": [
+      "やける"
+    ],
+    "meanings": [
+      "to burn",
+      "to be roasted"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 547,
+    "word": "君",
+    "all_forms": [
+      "君"
+    ],
+    "reading": "きみ",
+    "all_readings": [
+      "きみ"
+    ],
+    "meanings": [
+      "you (informal for men)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 548,
+    "word": "冷える",
+    "all_forms": [
+      "冷える"
+    ],
+    "reading": "ひえる",
+    "all_readings": [
+      "ひえる"
+    ],
+    "meanings": [
+      "to grow cold",
+      "to cool down"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 549,
+    "word": "点く",
+    "all_forms": [
+      "点く"
+    ],
+    "reading": "つく",
+    "all_readings": [
+      "つく"
+    ],
+    "meanings": [
+      "to be started",
+      "to be switched on"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 550,
+    "word": "この間",
+    "all_forms": [
+      "この間"
+    ],
+    "reading": "このあいだ",
+    "all_readings": [
+      "このあいだ"
+    ],
+    "meanings": [
+      "the other day",
+      "recently"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 551,
+    "word": "格好",
+    "all_forms": [
+      "格好"
+    ],
+    "reading": "かっこう",
+    "all_readings": [
+      "かっこう"
+    ],
+    "meanings": [
+      "appearance",
+      "manner",
+      "shape",
+      "form",
+      "posture"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 552,
+    "word": "かまう",
+    "all_forms": [
+      "かまう"
+    ],
+    "reading": "",
+    "all_readings": [
+      ""
+    ],
+    "meanings": [
+      "to mind",
+      "to care about",
+      "to be concerned about"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 553,
+    "word": "続ける",
+    "all_forms": [
+      "続ける"
+    ],
+    "reading": "つづける",
+    "all_readings": [
+      "つづける"
+    ],
+    "meanings": [
+      "to continue",
+      "to keep up"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 554,
+    "word": "落す",
+    "all_forms": [
+      "落す"
+    ],
+    "reading": "おとす",
+    "all_readings": [
+      "おとす"
+    ],
+    "meanings": [
+      "to drop",
+      "to lose"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 555,
+    "word": "明日",
+    "all_forms": [
+      "明日"
+    ],
+    "reading": "あす",
+    "all_readings": [
+      "あす"
+    ],
+    "meanings": [
+      "tomorrow"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 556,
+    "word": "出発",
+    "all_forms": [
+      "出発"
+    ],
+    "reading": "しゅっぱつする",
+    "all_readings": [
+      "しゅっぱつする"
+    ],
+    "meanings": [
+      "departure"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 557,
+    "word": "拝見",
+    "all_forms": [
+      "拝見"
+    ],
+    "reading": "はいけんする",
+    "all_readings": [
+      "はいけんする"
+    ],
+    "meanings": [
+      "(humble) (polite) seeing",
+      "look at"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 558,
+    "word": "割れる",
+    "all_forms": [
+      "割れる"
+    ],
+    "reading": "われる",
+    "all_readings": [
+      "われる"
+    ],
+    "meanings": [
+      "to break"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 559,
+    "word": "背中",
+    "all_forms": [
+      "背中"
+    ],
+    "reading": "せなか",
+    "all_readings": [
+      "せなか"
+    ],
+    "meanings": [
+      "back (of body)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 560,
+    "word": "新聞社",
+    "all_forms": [
+      "新聞社"
+    ],
+    "reading": "しんぶんしゃ",
+    "all_readings": [
+      "しんぶんしゃ"
+    ],
+    "meanings": [
+      "newspaper company"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 561,
+    "word": "いじめる",
+    "all_forms": [
+      "いじめる"
+    ],
+    "reading": "いじめる",
+    "all_readings": [
+      "いじめる"
+    ],
+    "meanings": [
+      "to bully",
+      "to torment"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 562,
+    "word": "回る、回す",
+    "all_forms": [
+      "回る、回す"
+    ],
+    "reading": "まわる、まわす",
+    "all_readings": [
+      "まわる、まわす"
+    ],
+    "meanings": [
+      "to go around",
+      "to revolve"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 563,
+    "word": "～君",
+    "all_forms": [
+      "～君"
+    ],
+    "reading": "～くん",
+    "all_readings": [
+      "～くん"
+    ],
+    "meanings": [
+      "Mr. (junior) ~",
+      "master ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 564,
+    "word": "おっしゃる",
+    "all_forms": [
+      "おっしゃる"
+    ],
+    "reading": "おっしゃる",
+    "all_readings": [
+      "おっしゃる"
+    ],
+    "meanings": [
+      "-- honorific expression for いう --"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 565,
+    "word": "眠い",
+    "all_forms": [
+      "眠い"
+    ],
+    "reading": "ねむい",
+    "all_readings": [
+      "ねむい"
+    ],
+    "meanings": [
+      "sleepy",
+      "drowsy"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 566,
+    "word": "濡れる",
+    "all_forms": [
+      "濡れる"
+    ],
+    "reading": "ぬれる",
+    "all_readings": [
+      "ぬれる"
+    ],
+    "meanings": [
+      "to get wet"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 567,
+    "word": "倒れる",
+    "all_forms": [
+      "倒れる"
+    ],
+    "reading": "たおれる",
+    "all_readings": [
+      "たおれる"
+    ],
+    "meanings": [
+      "to collapse",
+      "to break down"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 568,
+    "word": "スーパー (マーケット)",
+    "all_forms": [
+      "スーパー (マーケット)"
+    ],
+    "reading": "スーパー (マーケット)",
+    "all_readings": [
+      "スーパー (マーケット)"
+    ],
+    "meanings": [
+      "supermarket"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 569,
+    "word": "アクセサリー",
+    "all_forms": [
+      "アクセサリー"
+    ],
+    "reading": "アクセサリー",
+    "all_readings": [
+      "アクセサリー"
+    ],
+    "meanings": [
+      "accessory"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 570,
+    "word": "考える",
+    "all_forms": [
+      "考える"
+    ],
+    "reading": "かんがえる",
+    "all_readings": [
+      "かんがえる"
+    ],
+    "meanings": [
+      "to think (about); to consider"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 571,
+    "word": "向かう",
+    "all_forms": [
+      "向かう"
+    ],
+    "reading": "むかう",
+    "all_readings": [
+      "むかう"
+    ],
+    "meanings": [
+      "to face",
+      "to go towards"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 572,
+    "word": "自由",
+    "all_forms": [
+      "自由"
+    ],
+    "reading": "じゆう",
+    "all_readings": [
+      "じゆう"
+    ],
+    "meanings": [
+      "freedom"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 573,
+    "word": "仕方",
+    "all_forms": [
+      "仕方"
+    ],
+    "reading": "しかた",
+    "all_readings": [
+      "しかた"
+    ],
+    "meanings": [
+      "way (of doing something)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 574,
+    "word": "首",
+    "all_forms": [
+      "首"
+    ],
+    "reading": "くび",
+    "all_readings": [
+      "くび"
+    ],
+    "meanings": [
+      "neck"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 575,
+    "word": "程",
+    "all_forms": [
+      "程"
+    ],
+    "reading": "ほど",
+    "all_readings": [
+      "ほど"
+    ],
+    "meanings": [
+      "degree",
+      "extent"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 576,
+    "word": "代わり",
+    "all_forms": [
+      "代わり"
+    ],
+    "reading": "かわり",
+    "all_readings": [
+      "かわり"
+    ],
+    "meanings": [
+      "substitute",
+      "replacement"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 577,
+    "word": "失敗",
+    "all_forms": [
+      "失敗"
+    ],
+    "reading": "しっぱい",
+    "all_readings": [
+      "しっぱい"
+    ],
+    "meanings": [
+      "failure",
+      "mistake"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 578,
+    "word": "工業",
+    "all_forms": [
+      "工業"
+    ],
+    "reading": "こうぎょう",
+    "all_readings": [
+      "こうぎょう"
+    ],
+    "meanings": [
+      "(manufacturing) industry"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 579,
+    "word": "移る",
+    "all_forms": [
+      "移る"
+    ],
+    "reading": "うつる",
+    "all_readings": [
+      "うつる"
+    ],
+    "meanings": [
+      "to move (from a house); to transfer (from a department); to shift"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 580,
+    "word": "スーツケース",
+    "all_forms": [
+      "スーツケース"
+    ],
+    "reading": "スーツケース",
+    "all_readings": [
+      "スーツケース"
+    ],
+    "meanings": [
+      "suitcase"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 581,
+    "word": "ひげ",
+    "all_forms": [
+      "ひげ"
+    ],
+    "reading": "ひげ",
+    "all_readings": [
+      "ひげ"
+    ],
+    "meanings": [
+      "beard"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 582,
+    "word": "研究室",
+    "all_forms": [
+      "研究室"
+    ],
+    "reading": "けんきゅうしつ",
+    "all_readings": [
+      "けんきゅうしつ"
+    ],
+    "meanings": [
+      "the professor's office; laboratory"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 583,
+    "word": "工場",
+    "all_forms": [
+      "工場"
+    ],
+    "reading": "こうじょう",
+    "all_readings": [
+      "こうじょう"
+    ],
+    "meanings": [
+      "factory"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 584,
+    "word": "紹介",
+    "all_forms": [
+      "紹介"
+    ],
+    "reading": "しょうかい",
+    "all_readings": [
+      "しょうかい"
+    ],
+    "meanings": [
+      "an introduction"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 585,
+    "word": "けれど",
+    "all_forms": [
+      "けれど",
+      "けれども"
+    ],
+    "reading": "けれど",
+    "all_readings": [
+      "けれど",
+      "けれども"
+    ],
+    "meanings": [
+      "but",
+      "although"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 586,
+    "word": "舟",
+    "all_forms": [
+      "舟"
+    ],
+    "reading": "ふね",
+    "all_readings": [
+      "ふね"
+    ],
+    "meanings": [
+      "ship",
+      "boat"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 587,
+    "word": "動く",
+    "all_forms": [
+      "動く"
+    ],
+    "reading": "うごく",
+    "all_readings": [
+      "うごく"
+    ],
+    "meanings": [
+      "to move"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 588,
+    "word": "～(に) ついて",
+    "all_forms": [
+      "～(に) ついて"
+    ],
+    "reading": "～(に) ついて",
+    "all_readings": [
+      "～(に) ついて"
+    ],
+    "meanings": [
+      "about",
+      "concerning"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 589,
+    "word": "コンサート",
+    "all_forms": [
+      "コンサート"
+    ],
+    "reading": "コンサート",
+    "all_readings": [
+      "コンサート"
+    ],
+    "meanings": [
+      "concert"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 590,
+    "word": "虫",
+    "all_forms": [
+      "虫"
+    ],
+    "reading": "むし",
+    "all_readings": [
+      "むし"
+    ],
+    "meanings": [
+      "insect"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 591,
+    "word": "優しい",
+    "all_forms": [
+      "優しい"
+    ],
+    "reading": "やさしい",
+    "all_readings": [
+      "やさしい"
+    ],
+    "meanings": [
+      "kind (person)",
+      "gentle (person)",
+      "easy (problem)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 592,
+    "word": "コンピュータ",
+    "all_forms": [
+      "コンピュータ",
+      "コンピューター"
+    ],
+    "reading": "コンピュータ",
+    "all_readings": [
+      "コンピュータ",
+      "コンピューター"
+    ],
+    "meanings": [
+      "computer"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 593,
+    "word": "植える",
+    "all_forms": [
+      "植える"
+    ],
+    "reading": "うえる",
+    "all_readings": [
+      "うえる"
+    ],
+    "meanings": [
+      "to plant"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 594,
+    "word": "両方",
+    "all_forms": [
+      "両方"
+    ],
+    "reading": "りょうほう",
+    "all_readings": [
+      "りょうほう"
+    ],
+    "meanings": [
+      "both sides",
+      "both parties"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 595,
+    "word": "汚れる",
+    "all_forms": [
+      "汚れる"
+    ],
+    "reading": "よごれる",
+    "all_readings": [
+      "よごれる"
+    ],
+    "meanings": [
+      "to become dirty"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 596,
+    "word": "水泳",
+    "all_forms": [
+      "水泳"
+    ],
+    "reading": "すいえい",
+    "all_readings": [
+      "すいえい"
+    ],
+    "meanings": [
+      "swimming"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 597,
+    "word": "経験",
+    "all_forms": [
+      "経験"
+    ],
+    "reading": "けいけんする",
+    "all_readings": [
+      "けいけんする"
+    ],
+    "meanings": [
+      "experience"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 598,
+    "word": "勝つ",
+    "all_forms": [
+      "勝つ"
+    ],
+    "reading": "かつ",
+    "all_readings": [
+      "かつ"
+    ],
+    "meanings": [
+      "to win"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 599,
+    "word": "砂",
+    "all_forms": [
+      "砂"
+    ],
+    "reading": "すな",
+    "all_readings": [
+      "すな"
+    ],
+    "meanings": [
+      "sand"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 600,
+    "word": "警察",
+    "all_forms": [
+      "警察"
+    ],
+    "reading": "けいさつ",
+    "all_readings": [
+      "けいさつ"
+    ],
+    "meanings": [
+      "police; police station"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 601,
+    "word": "取り替える",
+    "all_forms": [
+      "取り替える"
+    ],
+    "reading": "とりかえる",
+    "all_readings": [
+      "とりかえる"
+    ],
+    "meanings": [
+      "to exchange",
+      "to replace"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 602,
+    "word": "急ぐ",
+    "all_forms": [
+      "急ぐ"
+    ],
+    "reading": "いそぐ",
+    "all_readings": [
+      "いそぐ"
+    ],
+    "meanings": [
+      "to hurry",
+      "to be in a hurry",
+      "to rush"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 603,
+    "word": "簡単",
+    "all_forms": [
+      "簡単"
+    ],
+    "reading": "かんたん",
+    "all_readings": [
+      "かんたん"
+    ],
+    "meanings": [
+      "simple"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 604,
+    "word": "参る",
+    "all_forms": [
+      "参る"
+    ],
+    "reading": "まいる",
+    "all_readings": [
+      "まいる"
+    ],
+    "meanings": [
+      "humble expression for 行く and 来る"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 605,
+    "word": "全然",
+    "all_forms": [
+      "全然"
+    ],
+    "reading": "ぜんぜん",
+    "all_readings": [
+      "ぜんぜん"
+    ],
+    "meanings": [
+      "not at all; wholly",
+      "entirely"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 606,
+    "word": "特別",
+    "all_forms": [
+      "特別"
+    ],
+    "reading": "とくべつ",
+    "all_readings": [
+      "とくべつ"
+    ],
+    "meanings": [
+      "special"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 607,
+    "word": "復習",
+    "all_forms": [
+      "復習"
+    ],
+    "reading": "ふくしゅう",
+    "all_readings": [
+      "ふくしゅう"
+    ],
+    "meanings": [
+      "review (of lessons)",
+      "revision"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 608,
+    "word": "間に合う",
+    "all_forms": [
+      "間に合う"
+    ],
+    "reading": "まにあう",
+    "all_readings": [
+      "まにあう"
+    ],
+    "meanings": [
+      "to be in time for"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 609,
+    "word": "役に立つ",
+    "all_forms": [
+      "役に立つ"
+    ],
+    "reading": "やくにたつ",
+    "all_readings": [
+      "やくにたつ"
+    ],
+    "meanings": [
+      "to be helpful",
+      "to be useful"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 610,
+    "word": "もうすぐ",
+    "all_forms": [
+      "もうすぐ"
+    ],
+    "reading": "もうすぐ",
+    "all_readings": [
+      "もうすぐ"
+    ],
+    "meanings": [
+      "very soon; in a few moments; days"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 611,
+    "word": "真中",
+    "all_forms": [
+      "真中"
+    ],
+    "reading": "まんなか",
+    "all_readings": [
+      "まんなか"
+    ],
+    "meanings": [
+      "middle",
+      "center"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 612,
+    "word": "戻る",
+    "all_forms": [
+      "戻る"
+    ],
+    "reading": "もどる",
+    "all_readings": [
+      "もどる"
+    ],
+    "meanings": [
+      "to return (v.i.); to come back"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 613,
+    "word": "研究",
+    "all_forms": [
+      "研究"
+    ],
+    "reading": "けんきゅう",
+    "all_readings": [
+      "けんきゅう"
+    ],
+    "meanings": [
+      "study",
+      "research",
+      "investigation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 614,
+    "word": "ケーキ",
+    "all_forms": [
+      "ケーキ"
+    ],
+    "reading": "ケーキ",
+    "all_readings": [
+      "ケーキ"
+    ],
+    "meanings": [
+      "cake"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 615,
+    "word": "草",
+    "all_forms": [
+      "草"
+    ],
+    "reading": "くさ",
+    "all_readings": [
+      "くさ"
+    ],
+    "meanings": [
+      "grass"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 616,
+    "word": "込む",
+    "all_forms": [
+      "込む"
+    ],
+    "reading": "こむ",
+    "all_readings": [
+      "こむ"
+    ],
+    "meanings": [
+      "to be crowded"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 617,
+    "word": "この頃",
+    "all_forms": [
+      "この頃"
+    ],
+    "reading": "このごろ",
+    "all_readings": [
+      "このごろ"
+    ],
+    "meanings": [
+      "these days",
+      "nowadays"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 618,
+    "word": "訪ねる",
+    "all_forms": [
+      "訪ねる"
+    ],
+    "reading": "たずねる",
+    "all_readings": [
+      "たずねる"
+    ],
+    "meanings": [
+      "to visit"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 619,
+    "word": "下げる",
+    "all_forms": [
+      "下げる"
+    ],
+    "reading": "さげる",
+    "all_readings": [
+      "さげる"
+    ],
+    "meanings": [
+      "to lower (v.t.); to hang"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 620,
+    "word": "花見",
+    "all_forms": [
+      "花見"
+    ],
+    "reading": "はなみ",
+    "all_readings": [
+      "はなみ"
+    ],
+    "meanings": [
+      "cherry-blossom viewing"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 621,
+    "word": "途中",
+    "all_forms": [
+      "途中"
+    ],
+    "reading": "とちゅう",
+    "all_readings": [
+      "とちゅう"
+    ],
+    "meanings": [
+      "on the way",
+      "midway"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 622,
+    "word": "入院",
+    "all_forms": [
+      "入院"
+    ],
+    "reading": "にゅういんする",
+    "all_readings": [
+      "にゅういんする"
+    ],
+    "meanings": [
+      "hospitalization"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 623,
+    "word": "乗り換える",
+    "all_forms": [
+      "乗り換える"
+    ],
+    "reading": "のりかえる",
+    "all_readings": [
+      "のりかえる"
+    ],
+    "meanings": [
+      "to transfer (trains)",
+      "to change (bus",
+      "train",
+      "etc.)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 624,
+    "word": "別れる",
+    "all_forms": [
+      "別れる"
+    ],
+    "reading": "わかれる",
+    "all_readings": [
+      "わかれる"
+    ],
+    "meanings": [
+      "to part from",
+      "to separate"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 625,
+    "word": "～町",
+    "all_forms": [
+      "～町"
+    ],
+    "reading": "～ちょう",
+    "all_readings": [
+      "～ちょう"
+    ],
+    "meanings": [
+      "the town of ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 626,
+    "word": "安全",
+    "all_forms": [
+      "安全"
+    ],
+    "reading": "あんぜん",
+    "all_readings": [
+      "あんぜん"
+    ],
+    "meanings": [
+      "safety",
+      "security"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 627,
+    "word": "看護婦",
+    "all_forms": [
+      "看護婦"
+    ],
+    "reading": "かんごふ",
+    "all_readings": [
+      "かんごふ"
+    ],
+    "meanings": [
+      "(female) nurse"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 628,
+    "word": "見物",
+    "all_forms": [
+      "見物"
+    ],
+    "reading": "けんぶつ",
+    "all_readings": [
+      "けんぶつ"
+    ],
+    "meanings": [
+      "sightseeing"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 629,
+    "word": "相談",
+    "all_forms": [
+      "相談"
+    ],
+    "reading": "そうだんする",
+    "all_readings": [
+      "そうだんする"
+    ],
+    "meanings": [
+      "consultation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 630,
+    "word": "ガソリンスタンド",
+    "all_forms": [
+      "ガソリンスタンド"
+    ],
+    "reading": "ガソリンスタンド",
+    "all_readings": [
+      "ガソリンスタンド"
+    ],
+    "meanings": [
+      "gas station",
+      "service station"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 631,
+    "word": "テニス",
+    "all_forms": [
+      "テニス"
+    ],
+    "reading": "テニス",
+    "all_readings": [
+      "テニス"
+    ],
+    "meanings": [
+      "tennis"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 632,
+    "word": "眠る",
+    "all_forms": [
+      "眠る"
+    ],
+    "reading": "ねむる",
+    "all_readings": [
+      "ねむる"
+    ],
+    "meanings": [
+      "to sleep"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 633,
+    "word": "上がる",
+    "all_forms": [
+      "上がる"
+    ],
+    "reading": "あがる",
+    "all_readings": [
+      "あがる"
+    ],
+    "meanings": [
+      "to rise",
+      "to go up"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 634,
+    "word": "翻訳",
+    "all_forms": [
+      "翻訳"
+    ],
+    "reading": "ほんやく",
+    "all_readings": [
+      "ほんやく"
+    ],
+    "meanings": [
+      "translation"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 635,
+    "word": "食事",
+    "all_forms": [
+      "食事"
+    ],
+    "reading": "しょくじする",
+    "all_readings": [
+      "しょくじする"
+    ],
+    "meanings": [
+      "meal"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 636,
+    "word": "お陰",
+    "all_forms": [
+      "お陰"
+    ],
+    "reading": "おかげ",
+    "all_readings": [
+      "おかげ"
+    ],
+    "meanings": [
+      "thanks or owing to"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 637,
+    "word": "娘",
+    "all_forms": [
+      "娘"
+    ],
+    "reading": "むすめ",
+    "all_readings": [
+      "むすめ"
+    ],
+    "meanings": [
+      "daughter (humble)"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 638,
+    "word": "湯",
+    "all_forms": [
+      "湯"
+    ],
+    "reading": "ゆ",
+    "all_readings": [
+      "ゆ"
+    ],
+    "meanings": [
+      "hot water"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 639,
+    "word": "競争",
+    "all_forms": [
+      "競争"
+    ],
+    "reading": "きょうそう",
+    "all_readings": [
+      "きょうそう"
+    ],
+    "meanings": [
+      "competition",
+      "contest"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 640,
+    "word": "会議",
+    "all_forms": [
+      "会議"
+    ],
+    "reading": "かいぎ",
+    "all_readings": [
+      "かいぎ"
+    ],
+    "meanings": [
+      "business meeting; conference"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 641,
+    "word": "湖",
+    "all_forms": [
+      "湖"
+    ],
+    "reading": "みずうみ",
+    "all_readings": [
+      "みずうみ"
+    ],
+    "meanings": [
+      "lake"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 642,
+    "word": "集まる",
+    "all_forms": [
+      "集まる"
+    ],
+    "reading": "あつまる",
+    "all_readings": [
+      "あつまる"
+    ],
+    "meanings": [
+      "to gather (v.i.)",
+      "to collect"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 643,
+    "word": "～にくい",
+    "all_forms": [
+      "～にくい"
+    ],
+    "reading": "～にくい",
+    "all_readings": [
+      "～にくい"
+    ],
+    "meanings": [
+      "difficult to do ~"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 644,
+    "word": "生活",
+    "all_forms": [
+      "生活"
+    ],
+    "reading": "せいかつする",
+    "all_readings": [
+      "せいかつする"
+    ],
+    "meanings": [
+      "living",
+      "life; to live"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 645,
+    "word": "糸",
+    "all_forms": [
+      "糸"
+    ],
+    "reading": "いと",
+    "all_readings": [
+      "いと"
+    ],
+    "meanings": [
+      "thread"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 646,
+    "word": "関係",
+    "all_forms": [
+      "関係"
+    ],
+    "reading": "かんけい",
+    "all_readings": [
+      "かんけい"
+    ],
+    "meanings": [
+      "relation(ship)",
+      "connection"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 647,
+    "word": "ピアノ",
+    "all_forms": [
+      "ピアノ"
+    ],
+    "reading": "ピアノ",
+    "all_readings": [
+      "ピアノ"
+    ],
+    "meanings": [
+      "piano"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 648,
+    "word": "～目",
+    "all_forms": [
+      "～目"
+    ],
+    "reading": "～め",
+    "all_readings": [
+      "～め"
+    ],
+    "meanings": [
+      "number ~ sequence",
+      "~nd; ~th"
+    ],
+    "level": "N4",
+    "type": "grammar_pattern",
+    "sentences": []
+  },
+  {
+    "id": 649,
+    "word": "番組",
+    "all_forms": [
+      "番組"
+    ],
+    "reading": "ばんぐみ",
+    "all_readings": [
+      "ばんぐみ"
+    ],
+    "meanings": [
+      "broadcast program"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 650,
+    "word": "急",
+    "all_forms": [
+      "急"
+    ],
+    "reading": "きゅう",
+    "all_readings": [
+      "きゅう"
+    ],
+    "meanings": [
+      "urgent",
+      "sudden; steep"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 651,
+    "word": "棚",
+    "all_forms": [
+      "棚"
+    ],
+    "reading": "たな",
+    "all_readings": [
+      "たな"
+    ],
+    "meanings": [
+      "shelves",
+      "rack"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 652,
+    "word": "木綿",
+    "all_forms": [
+      "木綿"
+    ],
+    "reading": "もめん",
+    "all_readings": [
+      "もめん"
+    ],
+    "meanings": [
+      "cotton"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 653,
+    "word": "輸出",
+    "all_forms": [
+      "輸出"
+    ],
+    "reading": "ゆしゅつする",
+    "all_readings": [
+      "ゆしゅつする"
+    ],
+    "meanings": [
+      "export"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 654,
+    "word": "タイプ",
+    "all_forms": [
+      "タイプ"
+    ],
+    "reading": "タイプ",
+    "all_readings": [
+      "タイプ"
+    ],
+    "meanings": [
+      "type",
+      "style"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 655,
+    "word": "すり",
+    "all_forms": [
+      "すり"
+    ],
+    "reading": "すり",
+    "all_readings": [
+      "すり"
+    ],
+    "meanings": [
+      "pickpocket"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 656,
+    "word": "嬉しい",
+    "all_forms": [
+      "嬉しい"
+    ],
+    "reading": "うれしい",
+    "all_readings": [
+      "うれしい"
+    ],
+    "meanings": [
+      "to be happy; to be glad"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 657,
+    "word": "アルコール",
+    "all_forms": [
+      "アルコール"
+    ],
+    "reading": "アルコール",
+    "all_readings": [
+      "アルコール"
+    ],
+    "meanings": [
+      "alcohol"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 658,
+    "word": "ソフト",
+    "all_forms": [
+      "ソフト"
+    ],
+    "reading": "ソフト",
+    "all_readings": [
+      "ソフト"
+    ],
+    "meanings": [
+      "soft; soft hat; software"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 659,
+    "word": "神社",
+    "all_forms": [
+      "神社"
+    ],
+    "reading": "じんじゃ",
+    "all_readings": [
+      "じんじゃ"
+    ],
+    "meanings": [
+      "Shinto shrine"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 660,
+    "word": "大分",
+    "all_forms": [
+      "大分"
+    ],
+    "reading": "だいぶ",
+    "all_readings": [
+      "だいぶ"
+    ],
+    "meanings": [
+      "fairly well",
+      "to a large extent",
+      "considerably",
+      "pretty much"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 661,
+    "word": "楽しみ",
+    "all_forms": [
+      "楽しみ"
+    ],
+    "reading": "たのしみ",
+    "all_readings": [
+      "たのしみ"
+    ],
+    "meanings": [
+      "pleasure",
+      "joy"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 662,
+    "word": "趣味",
+    "all_forms": [
+      "趣味"
+    ],
+    "reading": "しゅみ",
+    "all_readings": [
+      "しゅみ"
+    ],
+    "meanings": [
+      "hobby; pastime"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 663,
+    "word": "電報",
+    "all_forms": [
+      "電報"
+    ],
+    "reading": "でんぽう",
+    "all_readings": [
+      "でんぽう"
+    ],
+    "meanings": [
+      "telegram"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 664,
+    "word": "家内",
+    "all_forms": [
+      "家内"
+    ],
+    "reading": "かない",
+    "all_readings": [
+      "かない"
+    ],
+    "meanings": [
+      "(one's own) wife"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 665,
+    "word": "指",
+    "all_forms": [
+      "指"
+    ],
+    "reading": "ゆび",
+    "all_readings": [
+      "ゆび"
+    ],
+    "meanings": [
+      "finger"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 666,
+    "word": "これから",
+    "all_forms": [
+      "これから"
+    ],
+    "reading": "これから",
+    "all_readings": [
+      "これから"
+    ],
+    "meanings": [
+      "from now on",
+      "after this"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 667,
+    "word": "たまに",
+    "all_forms": [
+      "たまに"
+    ],
+    "reading": "たまに",
+    "all_readings": [
+      "たまに"
+    ],
+    "meanings": [
+      "occasionally"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  },
+  {
+    "id": 668,
+    "word": "社会",
+    "all_forms": [
+      "社会"
+    ],
+    "reading": "しゃかい",
+    "all_readings": [
+      "しゃかい"
+    ],
+    "meanings": [
+      "society"
+    ],
+    "level": "N4",
+    "type": "word",
+    "sentences": []
+  }
+]

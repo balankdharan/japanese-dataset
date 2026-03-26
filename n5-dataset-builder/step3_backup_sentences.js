@@ -11,8 +11,8 @@ const fs = require("fs");
 
 const NO_SENTENCES_FILE = "./output/n5_no_sentences.json";
 const WITH_SENTENCES_FILE = "./output/n5_with_sentences.json";
-const JPN_FILE = "./jpn.txt";
-const TATOEBA_FILE = "./sentences.csv";
+const JPN_FILE = "../jpn.txt";
+const TATOEBA_FILE = "../sentences.csv";
 const OUTPUT_FILE = "./output/n5_with_sentences.json";
 const REMAINING_FILE = "./output/n5_still_missing.json";
 

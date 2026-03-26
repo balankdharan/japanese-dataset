@@ -14,12 +14,12 @@ The raw data was collected from multiple open sources online, processed and enri
 
 ## 📦 Output Files
 
-| File                        | Description                                                   |
-| --------------------------- | ------------------------------------------------------------- |
-| `output/n5_vocabulary.csv`  | Main dataset — 718 entries in CSV format for Kaggle           |
-| `output/n5_vocabulary.json` | Same dataset in trimmed JSON format for Kaggle                |
-| `output/n5_final.json`      | Full dataset with all fields, sentences and senses for GitHub |
-| `n5_analysis.ipynb`         | Data analysis and visualization notebook                      |
+| File                         | Description                                                   |
+| ---------------------------- | ------------------------------------------------------------- |
+| `output/n5_vocabulary.csv`   | Main dataset — 718 entries in CSV format for Kaggle           |
+| `output/n5_vocabulary.json`  | Same dataset in trimmed JSON format for Kaggle                |
+| `output/n5_final.json`       | Full dataset with all fields, sentences and senses for GitHub |
+| `noteBook/n5_analysis.ipynb` | Data analysis and visualization notebook                      |
 
 ---
 
@@ -86,15 +86,18 @@ Output files will be saved in the `output/` folder.
 
 ## 📥 Required Source Files (not included due to size)
 
-Download these files and place them in the `n5-dataset-builder/` folder:
+Download these files and place them in the `root` folder:
 
-| File              | Source                                              |
-| ----------------- | --------------------------------------------------- |
-| `JMdict_e_examp`  | https://www.edrdg.org/jmdict                        |
-| `sentences.csv`   | https://tatoeba.org/downloads                       |
-| `jpn.txt`         | https://www.manythings.org/anki                     |
-| `jlpt-kanji.json` | https://github.com/AnchorI/jlpt-kanji-dictionary    |
-| `n5.csv`          | https://github.com/jamsinclair/open-anki-jlpt-decks |
+| File              | Source                                           |
+| ----------------- | ------------------------------------------------ |
+| `JMdict_e_examp`  | https://www.edrdg.org/jmdict                     |
+| `sentences.csv`   | https://tatoeba.org/downloads                    |
+| `jpn.txt`         | https://www.manythings.org/anki                  |
+| `jlpt-kanji.json` | https://github.com/AnchorI/jlpt-kanji-dictionary |
+
+Download this file and place them in the `n5-dataset-builder` folder:
+
+| `n5.csv` | https://github.com/jamsinclair/open-anki-jlpt-decks |
 
 ---
 

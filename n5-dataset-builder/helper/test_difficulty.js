@@ -5,7 +5,7 @@
 // ─────────────────────────────────────────────────────
 
 const fs = require("fs");
-const kanjiList = JSON.parse(fs.readFileSync("./jlpt-kanji.json", "utf-8"));
+const kanjiList = JSON.parse(fs.readFileSync("../../jlpt-kanji.json", "utf-8"));
 const kanjiMap = new Map();
 kanjiList.forEach((k) => kanjiMap.set(k.kanji, k));
 
