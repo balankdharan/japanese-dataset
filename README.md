@@ -27,6 +27,21 @@ DATASET/
 
 ---
 
+## 💻 Using it locally
+
+```bash
+git clone https://github.com/balankdharan/japanese-dataset.git
+cd japanese-dataset/n5-dataset-builder     # or n4-dataset-builder
+```
+
+- **Just the data:** the finished CSV and JSON are in `output/kaggle/`, ready to use.
+- **Explore it:** `pip install -r requirements.txt`, then open `noteBook/n5_analysis.ipynb` (or `n4_analysis.ipynb`) in Jupyter.
+- **Rebuild it:** download the source files below, then run the seven `node stepN_*.js` scripts in order with Node.js 18+. Step 4 needs a free Groq API key in `GROQ_API_KEY`.
+
+Each level's own README has the full steps.
+
+---
+
 ## 📥 Required Source Files (not included due to size)
 
 Download these files and place them in the respective level folder before running the pipeline:

@@ -10,7 +10,8 @@ const fs = require("fs");
 const MISSING_FILE = "./output/n5_still_missing.json";
 const WITH_SENTENCES = "./output/n5_with_sentences.json";
 const OUTPUT_FILE = "./output/n5_with_sentences.json";
-const GROQ_API_KEY = "FreeAPIKEY qroq"; // 👈 paste your Groq key
+// Free key from https://console.groq.com, e.g. GROQ_API_KEY=gsk_... node step4_ai_sentences.js
+const GROQ_API_KEY = process.env.GROQ_API_KEY;
 const DELAY_MS = 600;
 
 function sleep(ms) {
@@ -56,6 +57,10 @@ Requirements:
 }
 
 async function main() {
+  if (!GROQ_API_KEY) {
+    console.error("Set GROQ_API_KEY first, e.g. GROQ_API_KEY=gsk_... node step4_ai_sentences.js");
+    process.exit(1);
+  }
   const missing = JSON.parse(fs.readFileSync(MISSING_FILE, "utf-8"));
   const withSentences = JSON.parse(fs.readFileSync(WITH_SENTENCES, "utf-8"));
 

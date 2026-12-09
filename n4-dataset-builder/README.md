@@ -56,29 +56,37 @@ The raw data was collected from multiple open sources online, processed and enri
 
 ---
 
-## 🚀 Running the Pipeline
+## 🚀 Using it locally
 
-### 1. Install dependencies
+### Explore the data
+
+The finished dataset is already in `output/kaggle/` (`n4_vocabulary.csv` and `.json`), so you can open the analysis notebook straight away:
 
 ```bash
-uv pip install -r requirements.txt
+python -m venv venv
+source venv/bin/activate      # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+jupyter notebook noteBook/n4_analysis.ipynb
 ```
 
-### 2. Download required source files
+### Rebuild the dataset
 
-See the [Required Source Files](#-required-source-files) section below.
+The pipeline only needs Node.js 18+ (no `npm install`, it uses built-in modules).
 
-### 3. Run each step in order
+1. Download the source files listed below and put them in this folder.
+2. Run each step in order:
 
 ```bash
 node step1_fix_vocab.js
 node step2_parse_jmdict.js
 node step3_backup_sentences.js
-node step4_ai_sentences.js
+GROQ_API_KEY=gsk_your_key node step4_ai_sentences.js   # free key from console.groq.com
 node step5_combine.js
 node step6_difficulty.js
 node step7_export_kaggle.js
 ```
+
+Step 4 uses the Groq API to write example sentences for the few words that have none in Tatoeba or ManyThings. On Windows PowerShell, set the key first with `$env:GROQ_API_KEY="gsk_your_key"`.
 
 Output files will be saved in the `output/` folder.
 
